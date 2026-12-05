@@ -1,0 +1,1105 @@
+{
+  "schemaVersion": 1,
+  "id": "project-indian-village-night-opening",
+  "name": "Indian Village Night Story Opening",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "background": "#0a0a1a"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "name": "Root",
+      "length": 84,
+      "parentId": null,
+      "local": {
+        "x": 500,
+        "y": 480,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": [
+        "head-bone",
+        "left-arm-bone",
+        "right-arm-bone",
+        "left-leg-bone",
+        "right-leg-bone"
+      ]
+    },
+    {
+      "id": "head-bone",
+      "name": "Head",
+      "length": 72,
+      "parentId": "root",
+      "local": {
+        "x": 94,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "left-arm-bone",
+      "name": "Left Arm",
+      "length": 120,
+      "parentId": "root",
+      "local": {
+        "x": 48,
+        "y": -103,
+        "rotation": 3.141592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "right-arm-bone",
+      "name": "Right Arm",
+      "length": 120,
+      "parentId": "root",
+      "local": {
+        "x": 48,
+        "y": 103,
+        "rotation": 3.141592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "left-leg-bone",
+      "name": "Left Leg",
+      "length": 77,
+      "parentId": "root",
+      "local": {
+        "x": -30,
+        "y": -38,
+        "rotation": 3.141592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "right-leg-bone",
+      "name": "Right Leg",
+      "length": 77,
+      "parentId": "root",
+      "local": {
+        "x": -30,
+        "y": 38,
+        "rotation": 3.141592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    }
+  ],
+  "layers": [
+    {
+      "id": "character-ground",
+      "name": "Ground",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": true,
+      "zIndex": 0,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "ground",
+          "kind": "rect",
+          "x": 0,
+          "y": 520,
+          "width": 1280,
+          "height": 200,
+          "fill": "#1a2a1a"
+        },
+        {
+          "id": "ground-edge",
+          "kind": "rect",
+          "x": 0,
+          "y": 520,
+          "width": 1280,
+          "height": 4,
+          "fill": "#4a6a4a"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-shadow",
+      "name": "Character shadow",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": true,
+      "zIndex": 1,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "shadow",
+          "kind": "ellipse",
+          "x": 400,
+          "y": 438,
+          "radiusX": 96,
+          "radiusY": 12,
+          "fill": "#000000",
+          "opacity": 0.3
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-left-leg",
+      "name": "Left leg",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 2,
+      "boundBoneId": "left-leg-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "left-leg",
+          "kind": "rect",
+          "x": -14,
+          "y": 0,
+          "width": 28,
+          "height": 80,
+          "fill": "#426a82"
+        },
+        {
+          "id": "left-shoe",
+          "kind": "ellipse",
+          "x": -10,
+          "y": 77,
+          "radiusX": 38,
+          "radiusY": 13,
+          "fill": "#f1b866"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-right-leg",
+      "name": "Right leg",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 3,
+      "boundBoneId": "right-leg-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "right-leg",
+          "kind": "rect",
+          "x": -14,
+          "y": 0,
+          "width": 28,
+          "height": 80,
+          "fill": "#426a82"
+        },
+        {
+          "id": "right-shoe",
+          "kind": "ellipse",
+          "x": 10,
+          "y": 77,
+          "radiusX": 38,
+          "radiusY": 13,
+          "fill": "#f1b866"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-body",
+      "name": "Body",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 4,
+      "boundBoneId": "root",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "torso",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 104,
+          "radiusY": 112,
+          "fill": "#63c7b2",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "chest",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 12,
+          "radiusX": 52,
+          "radiusY": 40,
+          "fill": "#f1b866",
+          "opacity": 0.9
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-left-arm",
+      "name": "Left arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 5,
+      "boundBoneId": "left-arm-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "left-arm",
+          "kind": "rect",
+          "x": -15,
+          "y": 0,
+          "width": 30,
+          "height": 118,
+          "fill": "#63c7b2",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "left-hand",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 120,
+          "radiusX": 22,
+          "radiusY": 17,
+          "fill": "#f1b866"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-right-arm",
+      "name": "Right arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 6,
+      "boundBoneId": "right-arm-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "right-arm",
+          "kind": "rect",
+          "x": -15,
+          "y": 0,
+          "width": 30,
+          "height": 118,
+          "fill": "#63c7b2",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "right-hand",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 120,
+          "radiusX": 22,
+          "radiusY": 17,
+          "fill": "#f1b866"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-head",
+      "name": "Head",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 7,
+      "boundBoneId": "head-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "head",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -56,
+          "radiusX": 96,
+          "radiusY": 82,
+          "fill": "#63c7b2",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "ear-left",
+          "kind": "ellipse",
+          "x": -96,
+          "y": -56,
+          "radiusX": 20,
+          "radiusY": 30,
+          "fill": "#f1b866"
+        },
+        {
+          "id": "ear-right",
+          "kind": "ellipse",
+          "x": 96,
+          "y": -56,
+          "radiusX": 20,
+          "radiusY": 30,
+          "fill": "#f1b866"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-face",
+      "name": "Face",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 8,
+      "boundBoneId": "head-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "left-eye",
+          "kind": "ellipse",
+          "x": -35,
+          "y": -66,
+          "radiusX": 16,
+          "radiusY": 22,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "right-eye",
+          "kind": "ellipse",
+          "x": 35,
+          "y": -66,
+          "radiusX": 16,
+          "radiusY": 22,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "left-pupil",
+          "kind": "ellipse",
+          "x": -32,
+          "y": -62,
+          "radiusX": 7,
+          "radiusY": 11,
+          "fill": "#162431"
+        },
+        {
+          "id": "right-pupil",
+          "kind": "ellipse",
+          "x": 38,
+          "y": -62,
+          "radiusX": 7,
+          "radiusY": 11,
+          "fill": "#162431"
+        },
+        {
+          "id": "smile",
+          "kind": "path",
+          "d": "M -35 -19 Q 0 11 35 -19",
+          "fill": "none",
+          "stroke": "#162431",
+          "strokeWidth": 7
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "tree1",
+      "name": "Banyan Tree 1",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "shapes": [
+        {
+          "id": "tree1-shape-0",
+          "kind": "rect",
+          "x": 100,
+          "y": 400,
+          "width": 40,
+          "height": 120,
+          "fill": "#4a2a1a"
+        },
+        {
+          "id": "tree1-shape-1",
+          "kind": "ellipse",
+          "x": 120,
+          "y": 350,
+          "radiusX": 80,
+          "radiusY": 60,
+          "fill": "#1a3a1a"
+        }
+      ],
+      "zIndex": 0.5,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "boundBoneId": null,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "house",
+      "name": "Village House",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "shapes": [
+        {
+          "id": "house-shape-0",
+          "kind": "rect",
+          "x": 600,
+          "y": 350,
+          "width": 250,
+          "height": 170,
+          "fill": "#8b4513"
+        },
+        {
+          "id": "house-shape-1",
+          "kind": "path",
+          "d": "M 580 350 L 725 280 L 870 350 Z",
+          "fill": "#5a2a0a"
+        },
+        {
+          "id": "house-shape-2",
+          "kind": "rect",
+          "x": 700,
+          "y": 420,
+          "width": 50,
+          "height": 100,
+          "fill": "#3a1a0a"
+        },
+        {
+          "id": "house-shape-3",
+          "kind": "rect",
+          "x": 630,
+          "y": 380,
+          "width": 40,
+          "height": 40,
+          "fill": "#ffffaa",
+          "opacity": 0.8
+        }
+      ],
+      "zIndex": 1,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "boundBoneId": null,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "shapes": [
+        {
+          "id": "moon-shape-0",
+          "kind": "ellipse",
+          "x": 1100,
+          "y": 100,
+          "radiusX": 50,
+          "radiusY": 50,
+          "fill": "#ffffcc"
+        }
+      ],
+      "zIndex": -1,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "boundBoneId": null,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "tree2",
+      "name": "Tree 2",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "shapes": [
+        {
+          "id": "tree2-shape-0",
+          "kind": "rect",
+          "x": 900,
+          "y": 420,
+          "width": 30,
+          "height": 100,
+          "fill": "#3a2a1a"
+        },
+        {
+          "id": "tree2-shape-1",
+          "kind": "ellipse",
+          "x": 915,
+          "y": 380,
+          "radiusX": 60,
+          "radiusY": 50,
+          "fill": "#0a2a0a"
+        }
+      ],
+      "zIndex": 0.4,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "boundBoneId": null,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "shapes": [
+        {
+          "id": "lantern-shape-0",
+          "kind": "ellipse",
+          "x": 680,
+          "y": 400,
+          "radiusX": 15,
+          "radiusY": 20,
+          "fill": "#ffaa00",
+          "opacity": 0.9
+        },
+        {
+          "id": "lantern-shape-1",
+          "kind": "ellipse",
+          "x": 680,
+          "y": 400,
+          "radiusX": 30,
+          "radiusY": 35,
+          "fill": "#ffcc66",
+          "opacity": 0.3
+        }
+      ],
+      "zIndex": 2,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "boundBoneId": null,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "stars",
+      "name": "Stars",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "shapes": [
+        {
+          "id": "stars-shape-0",
+          "kind": "ellipse",
+          "x": 200,
+          "y": 50,
+          "radiusX": 2,
+          "radiusY": 2,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "stars-shape-1",
+          "kind": "ellipse",
+          "x": 400,
+          "y": 80,
+          "radiusX": 3,
+          "radiusY": 3,
+          "fill": "#ffffee"
+        },
+        {
+          "id": "stars-shape-2",
+          "kind": "ellipse",
+          "x": 800,
+          "y": 40,
+          "radiusX": 2,
+          "radiusY": 2,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "stars-shape-3",
+          "kind": "ellipse",
+          "x": 1000,
+          "y": 70,
+          "radiusX": 2,
+          "radiusY": 2,
+          "fill": "#ffffcc"
+        }
+      ],
+      "zIndex": -2,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "boundBoneId": null,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "tree3",
+      "name": "Tree Far Left",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "shapes": [
+        {
+          "id": "tree3-shape-0",
+          "kind": "rect",
+          "x": 50,
+          "y": 420,
+          "width": 25,
+          "height": 100,
+          "fill": "#5a3a2a"
+        },
+        {
+          "id": "tree3-shape-1",
+          "kind": "ellipse",
+          "x": 62,
+          "y": 380,
+          "radiusX": 55,
+          "radiusY": 45,
+          "fill": "#0d3a0d"
+        }
+      ],
+      "zIndex": 0.3,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "boundBoneId": null,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "well",
+      "name": "Village Well",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "shapes": [
+        {
+          "id": "well-shape-0",
+          "kind": "ellipse",
+          "x": 350,
+          "y": 500,
+          "radiusX": 40,
+          "radiusY": 15,
+          "fill": "#6a5a4a"
+        },
+        {
+          "id": "well-shape-1",
+          "kind": "rect",
+          "x": 320,
+          "y": 460,
+          "width": 60,
+          "height": 40,
+          "fill": "#8a7a6a"
+        }
+      ],
+      "zIndex": 0.6,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "boundBoneId": null,
+      "depth": 0,
+      "parallax": 1
+    }
+  ],
+  "bindings": [
+    {
+      "id": "binding-character-left-leg",
+      "layerId": "character-left-leg",
+      "imageId": "character-left-leg",
+      "boneId": "left-leg-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-right-leg",
+      "layerId": "character-right-leg",
+      "imageId": "character-right-leg",
+      "boneId": "right-leg-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-body",
+      "layerId": "character-body",
+      "imageId": "character-body",
+      "boneId": "root",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-left-arm",
+      "layerId": "character-left-arm",
+      "imageId": "character-left-arm",
+      "boneId": "left-arm-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-right-arm",
+      "layerId": "character-right-arm",
+      "imageId": "character-right-arm",
+      "boneId": "right-arm-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-head",
+      "layerId": "character-head",
+      "imageId": "character-head",
+      "boneId": "head-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-face",
+      "layerId": "character-face",
+      "imageId": "character-face",
+      "boneId": "head-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    }
+  ],
+  "animations": [
+    {
+      "id": "opening",
+      "name": "Opening",
+      "fps": 24,
+      "startFrame": 0,
+      "endFrame": 240,
+      "tracks": [
+        {
+          "id": "camX",
+          "targetId": "stage2d",
+          "property": "cameraX",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0,
+              "easing": "ease-in-out"
+            },
+            {
+              "frame": 80,
+              "value": -150,
+              "easing": "ease-in-out"
+            },
+            {
+              "frame": 160,
+              "value": 200,
+              "easing": "ease-in-out"
+            },
+            {
+              "frame": 240,
+              "value": 0,
+              "easing": "ease-in-out"
+            }
+          ]
+        },
+        {
+          "id": "camZoom",
+          "targetId": "stage2d",
+          "property": "zoom",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 1,
+              "easing": "ease-in-out"
+            },
+            {
+              "frame": 60,
+              "value": 1.15,
+              "easing": "ease-in-out"
+            },
+            {
+              "frame": 120,
+              "value": 0.85,
+              "easing": "ease-in-out"
+            },
+            {
+              "frame": 180,
+              "value": 1.2,
+              "easing": "ease-in-out"
+            },
+            {
+              "frame": 240,
+              "value": 1,
+              "easing": "ease-in-out"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "smartActions": [],
+  "actionLibrary": [],
+  "controllers": [],
+  "controllerInstances": [],
+  "lipSyncTracks": [],
+  "stage2d": {
+    "enabled": true,
+    "cameraX": 0,
+    "cameraY": 0,
+    "zoom": 1,
+    "perspective": 0,
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "projection": "perspective"
+  },
+  "cameras": [],
+  "characterViews": [],
+  "motionPaths": [],
+  "facialProfiles": [],
+  "headCreators": [],
+  "constraints": [],
+  "dynamics": {
+    "enabled": false,
+    "startFrame": 0,
+    "endFrame": 120,
+    "fps": 24,
+    "substeps": 4,
+    "gravityX": 0,
+    "gravityY": 420,
+    "windX": 0,
+    "windY": 0,
+    "windNoise": 0,
+    "seed": 1,
+    "bones": [],
+    "bodies": [],
+    "meshes": [],
+    "emitters": []
+  },
+  "cameraProduction": {
+    "stageMode": false,
+    "liveControl": {
+      "enabled": false,
+      "source": "pointer",
+      "sensitivity": 1,
+      "smoothing": 0.8
+    },
+    "shake": {
+      "enabled": false,
+      "amplitude": 0,
+      "frequency": 12,
+      "rotation": 0,
+      "seed": 1
+    },
+    "bookmarks": [],
+    "transitionPresets": [
+      {
+        "id": "cut",
+        "name": "Hard cut",
+        "duration": 0,
+        "easing": "step",
+        "kind": "cut"
+      },
+      {
+        "id": "dissolve",
+        "name": "Dissolve 12f",
+        "duration": 12,
+        "easing": "smooth",
+        "kind": "dissolve"
+      },
+      {
+        "id": "push",
+        "name": "Push 18f",
+        "duration": 18,
+        "easing": "ease-in-out",
+        "kind": "push"
+      },
+      {
+        "id": "whip",
+        "name": "Whip 8f",
+        "duration": 8,
+        "easing": "overshoot",
+        "kind": "whip"
+      },
+      {
+        "id": "zoom",
+        "name": "Zoom 12f",
+        "duration": 12,
+        "easing": "ease-in-out",
+        "kind": "zoom"
+      }
+    ],
+    "cameraRigs": [],
+    "defaultTransitionPresetId": "cut"
+  },
+  "groups": [],
+  "smartActionFolders": [],
+  "cameraView": "preview",
+  "timeline": {
+    "currentFrame": 0,
+    "currentTime": 0,
+    "isPlaying": false,
+    "loop": true,
+    "fps": 24,
+    "startFrame": 0,
+    "endFrame": 240,
+    "activeAnimationId": "opening"
+  },
+  "metadata": {
+    "createdBy": "character-studio-mcp",
+    "characterType": "rigid-bound vector character"
+  }
+}

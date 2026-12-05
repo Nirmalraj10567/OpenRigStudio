@@ -82,6 +82,73 @@ CHARACTER_STUDIO_MCP_TOKEN="$CHARACTER_STUDIO_MCP_AUTH_TOKEN" \
 node mcp/call.mjs list
 ```
 
+## Public endpoint
+
+The hosted deployment serves the studio at `https://openrigstudio.infinitrocyber.com/` and this MCP server at `https://mcpopenrigstudio.infinitrocyber.com/mcp`.
+
+Read the bearer token from the root-only environment file and paste it into any MCP client:
+
+```bash
+sudo grep CHARACTER_STUDIO_MCP_AUTH_TOKEN /etc/openrigstudio/mcp.env
+```
+
+Claude Desktop, Cursor, VS Code, and other MCP hosts accept the remote URL with an authorization header:
+
+```json
+{
+  "mcpServers": {
+    "openrig-studio": {
+      "type": "http",
+      "url": "https://mcpopenrigstudio.infinitrocyber.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <CHARACTER_STUDIO_MCP_AUTH_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+Check that the endpoint is live before connecting a client:
+
+```bash
+curl -s https://mcpopenrigstudio.infinitrocyber.com/healthz
+```
+
+ChatGPT connects to the streamable HTTP endpoint and sends `Authorization: Bearer <token>`. If a client cannot set custom headers, the same token is accepted as a query parameter:
+
+```
+https://mcpopenrigstudio.infinitrocyber.com/mcp?token=<CHARACTER_STUDIO_MCP_AUTH_TOKEN>
+```
+
+The legacy `/sse` and `/message?sessionId=...` endpoints stay available for older MCP hosts, but they are not used by ChatGPT: `/message` only accepts POSTs for a session that was already opened on the live `/sse` stream.
+
+The server runs as the `openrigstudio-mcp` PM2 app, started from `pm2.config.cjs`, and is reverse proxied by nginx with TLS termination and response buffering disabled so the event stream stays open. Requests without a valid bearer token are rejected with `401`.
+
+## Rendered artifact publishing
+
+Native render tools write their output inside the workspace and automatically publish a copy to the workspace `exports/` directory. Every render result carries a public download URL, and `list_exports` returns every published artifact with its URL:
+
+```bash
+curl -s "https://mcpopenrigstudio.infinitrocyber.com/mcp?token=$CHARACTER_STUDIO_MCP_AUTH_TOKEN" \
+  -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"list_exports","arguments":{}}}'
+```
+
+Set `CHARACTER_STUDIO_MCP_PUBLIC_URL` to the public base URL of the published directory, for example `https://openrigstudio.infinitrocyber.com/exports`. The directory must be served by the web server:
+
+```nginx
+location /exports/ {
+    alias /var/www/OpenRigStudio/exports/;
+    autoindex on;
+    add_header X-Content-Type-Options nosniff always;
+}
+```
+
+### Native render requirements
+
+- **Node.js 22 or later.** The native renderer uses the global `WebSocket` client, which is only available from Node 22. The pinned runtime version lives in `.nvmrc`.
+- **Google Chrome or Chromium.** Set `CHARACTER_STUDIO_CHROME_PATH` to the browser executable. Snap-packaged Chromium cannot use a custom `--user-data-dir`; a native Google Chrome build is required. When the service runs as root, Chrome is launched with `--no-sandbox` because Chrome refuses to start as root with its sandbox enabled.
+
 ## Built-in agent tools
 
 - `inspect_project` — summarize layers, bones, timeline, dynamics, and bodies.

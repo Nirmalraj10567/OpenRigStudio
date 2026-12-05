@@ -3,14 +3,12 @@ import { createServer as createHttpServer } from 'node:http';
 import { createServer as createHttpsServer } from 'node:https';
 import { readFile } from 'node:fs/promises';
 import { randomUUID, timingSafeEqual } from 'node:crypto';
-import { pathToFileURL } from 'node:url';
 import { createMcpRuntime } from './server-core.mjs';
 
 const DEFAULT_PORT = 8787;
 const DEFAULT_PATH = '/mcp';
 const MAX_BODY_BYTES = 8 * 1024 * 1024;
 
-function log(message) { process.stderr.write(`[character-studio-mcp-http] ${message}\n`); }
 function bool(value, fallback = false) { return value === undefined ? fallback : ['1', 'true', 'yes', 'on'].includes(String(value).toLowerCase()); }
 function isLoopback(host) { return ['127.0.0.1', 'localhost', '::1', '[::1]'].includes(host); }
 function tokenMatches(expected, received) {
@@ -25,6 +23,14 @@ function parseAuthorization(request) {
   if (typeof value !== 'string') return '';
   const match = value.match(/^Bearer\s+(.+)$/i);
   return match?.[1] ?? '';
+}
+
+function tokenFromQuery(url) {
+  for (const key of ['token', 'access_token', 'api_key']) {
+    const value = url.searchParams.get(key);
+    if (value) return value;
+  }
+  return '';
 }
 
 function requestOriginAllowed(request, allowedOrigin) {
@@ -96,8 +102,10 @@ export async function createMcpHttpServer(options = {}) {
   const sessions = new Map();
   let boundPort = configuredPort;
 
-  function authorized(request) {
-    return allowAnonymous || !authToken || tokenMatches(authToken, parseAuthorization(request));
+  function authorized(request, url) {
+    if (allowAnonymous || !authToken) return true;
+    if (tokenMatches(authToken, parseAuthorization(request))) return true;
+    return tokenMatches(authToken, tokenFromQuery(url));
   }
 
   function protocolHeaders(sessionId = '') {
@@ -168,7 +176,8 @@ export async function createMcpHttpServer(options = {}) {
   }
 
   async function requestHandler(request, response) {
-    const scheme = tls ? 'https' : 'http';
+    const forwardedProto = String(request.headers['x-forwarded-proto'] || '').split(',')[0].trim().toLowerCase();
+    const scheme = forwardedProto === 'https' || (forwardedProto !== 'http' && tls) ? 'https' : 'http';
     const url = new URL(request.url || '/', `${scheme}://${request.headers.host || 'localhost'}`);
     if (request.method === 'OPTIONS') {
       if (!requestOriginAllowed(request, corsOrigin)) { sendText(request, response, 403, 'Origin not allowed', corsOrigin); return; }
@@ -178,9 +187,14 @@ export async function createMcpHttpServer(options = {}) {
     }
     if (!requestOriginAllowed(request, corsOrigin)) { sendText(request, response, 403, 'Origin not allowed', corsOrigin); return; }
     if (url.pathname === '/healthz') {
-      sendJson(request, response, 200, { ok: true, name: runtime.serverName, version: runtime.version, protocolVersion: runtime.protocolVersion, transport: tls ? 'https' : 'http', tools: runtime.tools.size }, corsOrigin); return;
+      sendJson(request, response, 200, { ok: true, name: runtime.serverName, version: runtime.version, protocolVersion: runtime.protocolVersion, transport: scheme, tools: runtime.tools.size }, corsOrigin); return;
     }
-    if (!authorized(request)) { sendJson(request, response, 401, { error: 'Unauthorized', hint: 'Send Authorization: Bearer <CHARACTER_STUDIO_MCP_AUTH_TOKEN>' }, corsOrigin, { 'WWW-Authenticate': 'Bearer' }); return; }
+    const legacySsePath = endpointPath === '/mcp' ? '/sse' : `${endpointPath}/sse`;
+    const legacyMessagePath = endpointPath === '/mcp' ? '/message' : `${endpointPath}/message`;
+    const isMcpRoute = url.pathname === endpointPath || url.pathname === legacySsePath || url.pathname === legacyMessagePath;
+    if (isMcpRoute && !authorized(request, url)) {
+      sendJson(request, response, 401, { error: 'Unauthorized', hint: 'Send Authorization: Bearer <CHARACTER_STUDIO_MCP_AUTH_TOKEN> or append ?token=<token>' }, corsOrigin, { 'WWW-Authenticate': 'Bearer' }); return;
+    }
     const sessionId = sessionIdFrom(request, url);
     const session = sessionId ? sessions.get(sessionId) : null;
     if (sessionId && !session) { sendJson(request, response, 404, { error: 'Unknown MCP session' }, corsOrigin); return; }
@@ -196,15 +210,13 @@ export async function createMcpHttpServer(options = {}) {
       try { await handleRpc(request, response, await readBody(request), session); } catch (error) { sendJson(request, response, error.statusCode || 500, { error: error instanceof Error ? error.message : String(error) }, corsOrigin); }
       return;
     }
-    const legacySsePath = endpointPath === '/mcp' ? '/sse' : `${endpointPath}/sse`;
-    const legacyMessagePath = endpointPath === '/mcp' ? '/message' : `${endpointPath}/message`;
     if (url.pathname === legacySsePath && request.method === 'GET') { startSse(request, response, session || createSession(), true); return; }
     if (url.pathname === legacyMessagePath && request.method === 'POST') {
       if (!session) { sendJson(request, response, 404, { error: 'Unknown MCP session' }, corsOrigin); return; }
       try { await handleRpc(request, response, await readBody(request), session, true); } catch (error) { sendJson(request, response, error.statusCode || 500, { error: error instanceof Error ? error.message : String(error) }, corsOrigin); }
       return;
     }
-    if (url.pathname === '/' && request.method === 'GET') { sendJson(request, response, 200, { name: runtime.serverName, protocolVersion: runtime.protocolVersion, endpoint: endpointPath, tools: runtime.tools.size, secure: Boolean(tls) }, corsOrigin); return; }
+    if (url.pathname === '/' && request.method === 'GET') { sendJson(request, response, 200, { name: runtime.serverName, protocolVersion: runtime.protocolVersion, endpoint: endpointPath, tools: runtime.tools.size, secure: scheme === 'https' }, corsOrigin); return; }
     sendText(request, response, 404, 'Not found', corsOrigin);
   }
 
@@ -221,13 +233,4 @@ export async function createMcpHttpServer(options = {}) {
     close() { for (const id of sessions.keys()) closeSession(id); return new Promise((resolve, reject) => server.close(error => error ? reject(error) : resolve())); },
   };
   return api;
-}
-
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const api = await createMcpHttpServer();
-  await api.listen();
-  log(`ready · ${api.url} · ${api.runtime.tools.size} tools · workspace ${api.runtime.workspaceRoot}`);
-  const shutdown = async () => { try { await api.close(); } finally { process.exit(0); } };
-  process.once('SIGINT', shutdown);
-  process.once('SIGTERM', shutdown);
 }

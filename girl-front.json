@@ -1,0 +1,6108 @@
+{
+  "schemaVersion": 1,
+  "id": "project-girl-front",
+  "name": "Girl Front (Pavadai) - finger rig",
+  "canvas": {
+    "width": 800,
+    "height": 500,
+    "background": "#F6F2EA"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "length": 0,
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 400,
+        "y": 301.5
+      },
+      "name": "Root",
+      "parentId": null,
+      "childrenIds": [
+        "spine",
+        "left-leg",
+        "right-leg"
+      ]
+    },
+    {
+      "id": "spine",
+      "length": 134.09,
+      "local": {
+        "rotation": -1.570796,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "name": "Spine",
+      "parentId": "root",
+      "childrenIds": [
+        "neck",
+        "left-arm",
+        "right-arm"
+      ]
+    },
+    {
+      "id": "neck",
+      "length": 19.61,
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 134.09,
+        "y": 0
+      },
+      "name": "Neck",
+      "parentId": "spine",
+      "childrenIds": [
+        "head"
+      ]
+    },
+    {
+      "id": "head",
+      "length": 125.08,
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 19.61,
+        "y": 0
+      },
+      "name": "Head",
+      "parentId": "neck",
+      "childrenIds": []
+    },
+    {
+      "id": "left-arm",
+      "length": 56.07,
+      "local": {
+        "rotation": 3.01841,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 108.65,
+        "y": 44.52
+      },
+      "name": "Left Arm",
+      "parentId": "spine",
+      "childrenIds": [
+        "left-forearm"
+      ]
+    },
+    {
+      "id": "left-forearm",
+      "length": 40.1,
+      "local": {
+        "rotation": -0.009369,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 56.075,
+        "y": 0
+      },
+      "name": "Left Forearm",
+      "parentId": "left-arm",
+      "childrenIds": [
+        "left-hand"
+      ]
+    },
+    {
+      "id": "left-hand",
+      "length": 39.75,
+      "local": {
+        "rotation": 0.132552,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 40.102,
+        "y": 0
+      },
+      "name": "Left Hand",
+      "parentId": "left-forearm",
+      "childrenIds": [
+        "left-thumb-1",
+        "left-pinky-1",
+        "left-ring-1",
+        "left-middle-1",
+        "left-index-1"
+      ]
+    },
+    {
+      "id": "right-arm",
+      "length": 56.07,
+      "local": {
+        "rotation": 3.264775,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 108.65,
+        "y": -44.52
+      },
+      "name": "Right Arm",
+      "parentId": "spine",
+      "childrenIds": [
+        "right-forearm"
+      ]
+    },
+    {
+      "id": "right-forearm",
+      "length": 40.1,
+      "local": {
+        "rotation": 0.009369,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 56.075,
+        "y": 0
+      },
+      "name": "Right Forearm",
+      "parentId": "right-arm",
+      "childrenIds": [
+        "right-hand"
+      ]
+    },
+    {
+      "id": "right-hand",
+      "length": 39.75,
+      "local": {
+        "rotation": -0.132552,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 40.102,
+        "y": 0
+      },
+      "name": "Right Hand",
+      "parentId": "right-forearm",
+      "childrenIds": [
+        "right-thumb-1",
+        "right-pinky-1",
+        "right-ring-1",
+        "right-middle-1",
+        "right-index-1"
+      ]
+    },
+    {
+      "id": "left-leg",
+      "length": 79.52,
+      "local": {
+        "rotation": 1.550799,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 18.02,
+        "y": 0
+      },
+      "name": "Left Leg",
+      "parentId": "root",
+      "childrenIds": [
+        "left-shin"
+      ]
+    },
+    {
+      "id": "left-shin",
+      "length": 68.93,
+      "local": {
+        "rotation": -0.010762,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 79.516,
+        "y": 0
+      },
+      "name": "Left Shin",
+      "parentId": "left-leg",
+      "childrenIds": [
+        "left-foot"
+      ]
+    },
+    {
+      "id": "left-foot",
+      "length": 16.44,
+      "local": {
+        "rotation": -0.001487,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 68.933,
+        "y": 0
+      },
+      "name": "Left Foot",
+      "parentId": "left-shin",
+      "childrenIds": []
+    },
+    {
+      "id": "right-leg",
+      "length": 79.52,
+      "local": {
+        "rotation": 1.590794,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": -18.02,
+        "y": 0
+      },
+      "name": "Right Leg",
+      "parentId": "root",
+      "childrenIds": [
+        "right-shin"
+      ]
+    },
+    {
+      "id": "right-shin",
+      "length": 68.93,
+      "local": {
+        "rotation": 0.010762,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 79.516,
+        "y": 0
+      },
+      "name": "Right Shin",
+      "parentId": "right-leg",
+      "childrenIds": [
+        "right-foot"
+      ]
+    },
+    {
+      "id": "right-foot",
+      "length": 16.44,
+      "local": {
+        "rotation": 0.001487,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 68.933,
+        "y": 0
+      },
+      "name": "Right Foot",
+      "parentId": "right-shin",
+      "childrenIds": []
+    },
+    {
+      "id": "right-thumb-1",
+      "length": 7.95,
+      "local": {
+        "rotation": -0.418927,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 7.95,
+        "y": -6.36
+      },
+      "name": "Right Thumb 1",
+      "parentId": "right-hand",
+      "childrenIds": [
+        "right-thumb-2"
+      ]
+    },
+    {
+      "id": "right-thumb-2",
+      "length": 6.36,
+      "local": {
+        "rotation": -0.209002,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 7.953,
+        "y": 0
+      },
+      "name": "Right Thumb 2",
+      "parentId": "right-thumb-1",
+      "childrenIds": []
+    },
+    {
+      "id": "right-pinky-1",
+      "length": 6.36,
+      "local": {
+        "rotation": 0.226858,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 19.08,
+        "y": 5.565
+      },
+      "name": "Right Pinky 1",
+      "parentId": "right-hand",
+      "childrenIds": [
+        "right-pinky-2"
+      ]
+    },
+    {
+      "id": "right-pinky-2",
+      "length": 5.3,
+      "local": {
+        "rotation": -0.243837,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 6.358,
+        "y": 0
+      },
+      "name": "Right Pinky 2",
+      "parentId": "right-pinky-1",
+      "childrenIds": []
+    },
+    {
+      "id": "right-ring-1",
+      "length": 7.95,
+      "local": {
+        "rotation": 0.104614,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 20.935,
+        "y": 2.12
+      },
+      "name": "Right Ring 1",
+      "parentId": "right-hand",
+      "childrenIds": [
+        "right-ring-2"
+      ]
+    },
+    {
+      "id": "right-ring-2",
+      "length": 6.62,
+      "local": {
+        "rotation": -0.243949,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 7.948,
+        "y": 0
+      },
+      "name": "Right Ring 2",
+      "parentId": "right-ring-1",
+      "childrenIds": []
+    },
+    {
+      "id": "right-middle-1",
+      "length": 8.75,
+      "local": {
+        "rotation": -0.017723,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 21.73,
+        "y": -1.325
+      },
+      "name": "Right Middle 1",
+      "parentId": "right-hand",
+      "childrenIds": [
+        "right-middle-2"
+      ]
+    },
+    {
+      "id": "right-middle-2",
+      "length": 7.15,
+      "local": {
+        "rotation": -0.24387,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 8.746,
+        "y": 0
+      },
+      "name": "Right Middle 2",
+      "parentId": "right-middle-1",
+      "childrenIds": []
+    },
+    {
+      "id": "right-index-1",
+      "length": 7.95,
+      "local": {
+        "rotation": -0.157289,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 20.67,
+        "y": -4.77
+      },
+      "name": "Right Index 1",
+      "parentId": "right-hand",
+      "childrenIds": [
+        "right-index-2"
+      ]
+    },
+    {
+      "id": "right-index-2",
+      "length": 6.63,
+      "local": {
+        "rotation": -0.24354,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 7.948,
+        "y": 0
+      },
+      "name": "Right Index 2",
+      "parentId": "right-index-1",
+      "childrenIds": []
+    },
+    {
+      "id": "left-thumb-1",
+      "length": 7.95,
+      "local": {
+        "rotation": 0.418927,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 7.95,
+        "y": 6.36
+      },
+      "name": "Left Thumb 1",
+      "parentId": "left-hand",
+      "childrenIds": [
+        "left-thumb-2"
+      ]
+    },
+    {
+      "id": "left-thumb-2",
+      "length": 6.36,
+      "local": {
+        "rotation": 0.209002,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 7.953,
+        "y": 0
+      },
+      "name": "Left Thumb 2",
+      "parentId": "left-thumb-1",
+      "childrenIds": []
+    },
+    {
+      "id": "left-pinky-1",
+      "length": 6.36,
+      "local": {
+        "rotation": -0.226858,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 19.08,
+        "y": -5.565
+      },
+      "name": "Left Pinky 1",
+      "parentId": "left-hand",
+      "childrenIds": [
+        "left-pinky-2"
+      ]
+    },
+    {
+      "id": "left-pinky-2",
+      "length": 5.3,
+      "local": {
+        "rotation": 0.243837,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 6.358,
+        "y": 0
+      },
+      "name": "Left Pinky 2",
+      "parentId": "left-pinky-1",
+      "childrenIds": []
+    },
+    {
+      "id": "left-ring-1",
+      "length": 7.95,
+      "local": {
+        "rotation": -0.104614,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 20.935,
+        "y": -2.12
+      },
+      "name": "Left Ring 1",
+      "parentId": "left-hand",
+      "childrenIds": [
+        "left-ring-2"
+      ]
+    },
+    {
+      "id": "left-ring-2",
+      "length": 6.62,
+      "local": {
+        "rotation": 0.243949,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 7.948,
+        "y": 0
+      },
+      "name": "Left Ring 2",
+      "parentId": "left-ring-1",
+      "childrenIds": []
+    },
+    {
+      "id": "left-middle-1",
+      "length": 8.75,
+      "local": {
+        "rotation": 0.017723,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 21.73,
+        "y": 1.325
+      },
+      "name": "Left Middle 1",
+      "parentId": "left-hand",
+      "childrenIds": [
+        "left-middle-2"
+      ]
+    },
+    {
+      "id": "left-middle-2",
+      "length": 7.15,
+      "local": {
+        "rotation": 0.24387,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 8.746,
+        "y": 0
+      },
+      "name": "Left Middle 2",
+      "parentId": "left-middle-1",
+      "childrenIds": []
+    },
+    {
+      "id": "left-index-1",
+      "length": 7.95,
+      "local": {
+        "rotation": 0.157289,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 20.67,
+        "y": 4.77
+      },
+      "name": "Left Index 1",
+      "parentId": "left-hand",
+      "childrenIds": [
+        "left-index-2"
+      ]
+    },
+    {
+      "id": "left-index-2",
+      "length": 6.63,
+      "local": {
+        "rotation": 0.24354,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 7.948,
+        "y": 0
+      },
+      "name": "Left Index 2",
+      "parentId": "left-index-1",
+      "childrenIds": []
+    }
+  ],
+  "layers": [
+    {
+      "boundBoneId": null,
+      "id": "girl-shadow",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Contact shadow",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#000000",
+          "id": "girl-shadow-0",
+          "kind": "ellipse",
+          "opacity": 0.12,
+          "radiusX": 76.85,
+          "radiusY": 5.83,
+          "x": 400,
+          "y": 468.4
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 0,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "head",
+      "id": "girl-jasmine",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Jasmine (malli poo)",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-0",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 342.8,
+          "y": 89.5
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-1",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 342,
+          "y": 89
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-2",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 340.1,
+          "y": 101.2
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-3",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 339.3,
+          "y": 100.6
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-4",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 339.1,
+          "y": 113.9
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-5",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 338.3,
+          "y": 113.3
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-6",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 340.6,
+          "y": 126.6
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-7",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 339.8,
+          "y": 126.1
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-8",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 344.4,
+          "y": 138.8
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-9",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 343.6,
+          "y": 138.3
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-10",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 349.1,
+          "y": 150.4
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-11",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 348.3,
+          "y": 149.9
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-12",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 354.9,
+          "y": 161.1
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-13",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 354.2,
+          "y": 160.5
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-14",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 457.2,
+          "y": 89.5
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-15",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 458,
+          "y": 89
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-16",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 459.9,
+          "y": 101.2
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-17",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 460.7,
+          "y": 100.6
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-18",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 460.9,
+          "y": 113.9
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-19",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 461.7,
+          "y": 113.3
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-20",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 459.4,
+          "y": 126.6
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-21",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 460.2,
+          "y": 126.1
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-22",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 455.6,
+          "y": 138.8
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-23",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 456.4,
+          "y": 138.3
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-24",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 450.9,
+          "y": 150.4
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-25",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 451.7,
+          "y": 149.9
+        },
+        {
+          "fill": "#FFFDF2",
+          "id": "girl-jasmine-26",
+          "kind": "ellipse",
+          "radiusX": 3.44,
+          "radiusY": 2.65,
+          "stroke": "#D8D2BC",
+          "strokeWidth": 0.8,
+          "x": 445.1,
+          "y": 161.1
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-jasmine-27",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 0.93,
+          "x": 445.8,
+          "y": 160.5
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 1,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "head",
+      "id": "girl-hair-back",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Hair back",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 400.0 22.7 C 439.8 22.7 460.4 49.8 460.9 84.2 C 461.5 105.4 458.9 121.3 453.6 134.6 C 449.3 147.8 440.8 158.4 432.9 167.4 L 367.1 167.4 C 359.2 158.4 350.7 147.8 346.4 134.6 C 341.1 121.3 338.5 105.4 339.1 84.2 C 339.6 49.8 360.2 22.7 400.0 22.7 Z",
+          "fill": "#4A2A17",
+          "id": "girl-hair-back-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#2A160C",
+          "strokeWidth": 1.99
+        },
+        {
+          "d": "M 364.5 134.6 C 368.2 147.8 371.9 158.4 376.7 167.9 L 367.1 169.0 C 362.4 158.4 360.2 147.8 359.7 137.2 Z",
+          "fill": "#4A2A17",
+          "id": "girl-hair-back-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#2A160C",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 363.4 147.8 L 367.6 151.5 L 370.9 146.8",
+          "fill": "none",
+          "id": "girl-hair-back-2",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#7A4E32",
+          "strokeWidth": 1.06
+        },
+        {
+          "d": "M 366.1 158.4 L 370.3 161.6 L 373.5 157.3",
+          "fill": "none",
+          "id": "girl-hair-back-3",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#7A4E32",
+          "strokeWidth": 1.06
+        },
+        {
+          "d": "M 435.5 134.6 C 431.8 147.8 428.1 158.4 423.3 167.9 L 432.9 169.0 C 437.6 158.4 439.8 147.8 440.3 137.2 Z",
+          "fill": "#4A2A17",
+          "id": "girl-hair-back-4",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#2A160C",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 436.6 147.8 L 432.4 151.5 L 429.1 146.8",
+          "fill": "none",
+          "id": "girl-hair-back-5",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#7A4E32",
+          "strokeWidth": 1.06
+        },
+        {
+          "d": "M 433.9 158.4 L 429.7 161.6 L 426.5 157.3",
+          "fill": "none",
+          "id": "girl-hair-back-6",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#7A4E32",
+          "strokeWidth": 1.06
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 2,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-leg",
+      "id": "girl-leg-r-thigh-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right thigh outline",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-leg-r-thigh-ink-0",
+          "kind": "ellipse",
+          "radiusX": 14.45,
+          "radiusY": 14.45,
+          "x": 382,
+          "y": 301.5
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-leg-r-thigh-ink-1",
+          "kind": "ellipse",
+          "radiusX": 12.32,
+          "radiusY": 12.32,
+          "x": 380.4,
+          "y": 381
+        },
+        {
+          "d": "M 367.6 301.2 L 368.1 380.8 L 392.7 381.2 L 396.4 301.8 Z",
+          "fill": "#3A2216",
+          "id": "girl-leg-r-thigh-ink-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 3,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-shin",
+      "id": "girl-leg-r-shin-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right shin outline",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-leg-r-shin-ink-0",
+          "kind": "ellipse",
+          "radiusX": 12.32,
+          "radiusY": 12.32,
+          "x": 380.4,
+          "y": 381
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-leg-r-shin-ink-1",
+          "kind": "ellipse",
+          "radiusX": 10.21,
+          "radiusY": 10.21,
+          "x": 378.3,
+          "y": 449.9
+        },
+        {
+          "d": "M 368.1 380.6 L 368.1 449.6 L 388.4 450.2 L 392.7 381.4 Z",
+          "fill": "#3A2216",
+          "id": "girl-leg-r-shin-ink-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 4,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-foot",
+      "id": "girl-leg-r-foot-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right sandal sole",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 358.1 462.6 L 396.8 462.6 C 399.4 464.2 398.9 469.0 395.8 470.1 L 359.7 470.1 C 356.0 469.0 355.5 464.2 358.1 462.6 Z",
+          "fill": "#6B3A1E",
+          "id": "girl-leg-r-foot-ink-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A1E10",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 364.5 447.8 L 392.1 447.8 C 395.2 456.2 394.7 463.7 390.4 465.2 L 365.6 465.2 C 361.3 463.7 360.8 456.2 364.5 447.8 Z",
+          "fill": "#3A2216",
+          "id": "girl-leg-r-foot-ink-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 4.5
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 5,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-leg",
+      "id": "girl-leg-r-thigh",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right thigh",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-leg-r-thigh-0",
+          "kind": "ellipse",
+          "radiusX": 12.19,
+          "radiusY": 12.19,
+          "x": 382,
+          "y": 301.5
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-leg-r-thigh-1",
+          "kind": "ellipse",
+          "radiusX": 10.07,
+          "radiusY": 10.07,
+          "x": 380.4,
+          "y": 381
+        },
+        {
+          "d": "M 369.8 301.2 L 370.3 380.8 L 390.4 381.2 L 394.1 301.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-leg-r-thigh-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 6,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-shin",
+      "id": "girl-leg-r-shin",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right shin",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-leg-r-shin-0",
+          "kind": "ellipse",
+          "radiusX": 10.07,
+          "radiusY": 10.07,
+          "x": 380.4,
+          "y": 381
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-leg-r-shin-1",
+          "kind": "ellipse",
+          "radiusX": 7.95,
+          "radiusY": 7.95,
+          "x": 378.3,
+          "y": 449.9
+        },
+        {
+          "d": "M 370.3 380.7 L 370.3 449.6 L 386.2 450.1 L 390.4 381.3 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-leg-r-shin-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 7,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-foot",
+      "id": "girl-leg-r-foot",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right foot",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 364.5 447.8 L 392.1 447.8 C 395.2 456.2 394.7 463.7 390.4 465.2 L 365.6 465.2 C 361.3 463.7 360.8 456.2 364.5 447.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-leg-r-foot-0",
+          "kind": "path"
+        },
+        {
+          "d": "M 367.1 462.1 L 367.6 458.9 M 371.9 462.6 L 372.1 459.4 M 376.7 462.6 L 376.7 459.4",
+          "fill": "none",
+          "id": "girl-leg-r-foot-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#DDA67E",
+          "strokeWidth": 1.06
+        },
+        {
+          "d": "M 363.9 453.1 Q 377.8 448.3 392.6 453.1",
+          "fill": "none",
+          "id": "girl-leg-r-foot-2",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#D8342A",
+          "strokeWidth": 3.44
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 8,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-leg",
+      "id": "girl-leg-l-thigh-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left thigh outline",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-leg-l-thigh-ink-0",
+          "kind": "ellipse",
+          "radiusX": 14.45,
+          "radiusY": 14.45,
+          "x": 418,
+          "y": 301.5
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-leg-l-thigh-ink-1",
+          "kind": "ellipse",
+          "radiusX": 12.32,
+          "radiusY": 12.32,
+          "x": 419.6,
+          "y": 381
+        },
+        {
+          "d": "M 432.4 301.2 L 431.9 380.8 L 407.3 381.2 L 403.6 301.8 Z",
+          "fill": "#3A2216",
+          "id": "girl-leg-l-thigh-ink-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 9,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-shin",
+      "id": "girl-leg-l-shin-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left shin outline",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-leg-l-shin-ink-0",
+          "kind": "ellipse",
+          "radiusX": 12.32,
+          "radiusY": 12.32,
+          "x": 419.6,
+          "y": 381
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-leg-l-shin-ink-1",
+          "kind": "ellipse",
+          "radiusX": 10.21,
+          "radiusY": 10.21,
+          "x": 421.7,
+          "y": 449.9
+        },
+        {
+          "d": "M 431.9 380.6 L 431.9 449.6 L 411.6 450.2 L 407.3 381.4 Z",
+          "fill": "#3A2216",
+          "id": "girl-leg-l-shin-ink-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 10,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-foot",
+      "id": "girl-leg-l-foot-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left sandal sole",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 441.9 462.6 L 403.2 462.6 C 400.6 464.2 401.1 469.0 404.2 470.1 L 440.3 470.1 C 444.0 469.0 444.5 464.2 441.9 462.6 Z",
+          "fill": "#6B3A1E",
+          "id": "girl-leg-l-foot-ink-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A1E10",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 435.5 447.8 L 407.9 447.8 C 404.8 456.2 405.3 463.7 409.6 465.2 L 434.4 465.2 C 438.7 463.7 439.2 456.2 435.5 447.8 Z",
+          "fill": "#3A2216",
+          "id": "girl-leg-l-foot-ink-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 4.5
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 11,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-leg",
+      "id": "girl-leg-l-thigh",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left thigh",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-leg-l-thigh-0",
+          "kind": "ellipse",
+          "radiusX": 12.19,
+          "radiusY": 12.19,
+          "x": 418,
+          "y": 301.5
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-leg-l-thigh-1",
+          "kind": "ellipse",
+          "radiusX": 10.07,
+          "radiusY": 10.07,
+          "x": 419.6,
+          "y": 381
+        },
+        {
+          "d": "M 430.2 301.2 L 429.7 380.8 L 409.6 381.2 L 405.9 301.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-leg-l-thigh-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 12,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-shin",
+      "id": "girl-leg-l-shin",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left shin",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-leg-l-shin-0",
+          "kind": "ellipse",
+          "radiusX": 10.07,
+          "radiusY": 10.07,
+          "x": 419.6,
+          "y": 381
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-leg-l-shin-1",
+          "kind": "ellipse",
+          "radiusX": 7.95,
+          "radiusY": 7.95,
+          "x": 421.7,
+          "y": 449.9
+        },
+        {
+          "d": "M 429.7 380.7 L 429.7 449.6 L 413.8 450.1 L 409.6 381.3 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-leg-l-shin-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 13,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-foot",
+      "id": "girl-leg-l-foot",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left foot",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 435.5 447.8 L 407.9 447.8 C 404.8 456.2 405.3 463.7 409.6 465.2 L 434.4 465.2 C 438.7 463.7 439.2 456.2 435.5 447.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-leg-l-foot-0",
+          "kind": "path"
+        },
+        {
+          "d": "M 432.9 462.1 L 432.4 458.9 M 428.1 462.6 L 427.8 459.4 M 423.3 462.6 L 423.3 459.4",
+          "fill": "none",
+          "id": "girl-leg-l-foot-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#DDA67E",
+          "strokeWidth": 1.06
+        },
+        {
+          "d": "M 436.1 453.1 Q 422.2 448.3 407.4 453.1",
+          "fill": "none",
+          "id": "girl-leg-l-foot-2",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#D8342A",
+          "strokeWidth": 3.44
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 14,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "root",
+      "id": "girl-skirt",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Skirt (pavadai)",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 357.6 282.9 L 442.4 282.9 C 453.0 333.3 463.1 391.6 471.0 447.2 Q 400.0 454.1 329.0 447.2 C 336.9 391.6 347.0 333.3 357.6 282.9 Z",
+          "fill": "#1F9A4E",
+          "id": "girl-skirt-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99
+        },
+        {
+          "d": "M 332.1 423.4 Q 400.0 429.8 467.9 423.4 L 471.0 447.2 Q 400.0 454.1 329.0 447.2 Z",
+          "fill": "#F2C230",
+          "id": "girl-skirt-1",
+          "kind": "path"
+        },
+        {
+          "d": "M 332.1 423.4 Q 400.0 429.8 467.9 423.4",
+          "fill": "none",
+          "id": "girl-skirt-2",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#A07A14",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 330.6 437.7 Q 400.0 444.6 469.4 437.7",
+          "fill": "none",
+          "id": "girl-skirt-3",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#D8342A",
+          "strokeWidth": 1.85
+        },
+        {
+          "d": "M 329.0 447.2 Q 400.0 454.1 471.0 447.2",
+          "fill": "none",
+          "id": "girl-skirt-4",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99
+        },
+        {
+          "d": "M 370.9 287.2 L 357.6 421.3",
+          "fill": "none",
+          "id": "girl-skirt-5",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#157A3B",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 385.4 287.2 L 378.8 421.3",
+          "fill": "none",
+          "id": "girl-skirt-6",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#157A3B",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 400.0 287.2 L 400.0 421.3",
+          "fill": "none",
+          "id": "girl-skirt-7",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#157A3B",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 414.6 287.2 L 421.2 421.3",
+          "fill": "none",
+          "id": "girl-skirt-8",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#157A3B",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 429.1 287.2 L 442.4 421.3",
+          "fill": "none",
+          "id": "girl-skirt-9",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#157A3B",
+          "strokeWidth": 1.32
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-10",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 340.6,
+          "y": 430.8
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-11",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 352.3,
+          "y": 430.6
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-12",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 364,
+          "y": 430.5
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-13",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 375.6,
+          "y": 430.4
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-14",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 387.3,
+          "y": 430.3
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-15",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 398.9,
+          "y": 430.3
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-16",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 410.6,
+          "y": 430.3
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-17",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 422.3,
+          "y": 430.4
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-18",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 433.9,
+          "y": 430.5
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-19",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 445.6,
+          "y": 430.6
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-skirt-20",
+          "kind": "ellipse",
+          "radiusX": 1.59,
+          "radiusY": 1.46,
+          "x": 457.2,
+          "y": 430.8
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 15,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "neck",
+      "id": "girl-neck",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Neck",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 387.8 145.2 L 412.2 145.2 L 413.2 171.7 Q 400.0 174.8 386.8 171.7 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-neck-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99
+        },
+        {
+          "d": "M 388.4 150.4 Q 400.0 160.0 411.6 150.4 L 411.6 156.3 Q 400.0 165.8 388.4 156.3 Z",
+          "fill": "#DDA67E",
+          "id": "girl-neck-1",
+          "kind": "path",
+          "opacity": 0.55
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 16,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "spine",
+      "id": "girl-torso",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Blouse",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 357.6 182.2 C 358.6 171.1 365.6 167.4 376.7 165.8 Q 400.0 177.5 423.3 165.8 C 434.4 167.4 441.4 171.1 442.4 182.2 L 442.4 284.3 Q 400.0 288.2 357.6 284.3 Z",
+          "fill": "#F6BE2C",
+          "id": "girl-torso-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99
+        },
+        {
+          "d": "M 375.6 165.3 Q 400.0 176.9 424.4 165.3 L 425.4 169.6 Q 400.0 182.2 374.6 169.6 Z",
+          "fill": "#D8342A",
+          "id": "girl-torso-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#8E1E18",
+          "strokeWidth": 1.2
+        },
+        {
+          "d": "M 368.2 195.5 Q 367.1 237.9 369.2 277.6",
+          "fill": "none",
+          "id": "girl-torso-2",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#D99A1E",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 431.8 195.5 Q 432.9 237.9 430.8 277.6",
+          "fill": "none",
+          "id": "girl-torso-3",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#D99A1E",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 358.1 284.6 Q 400.0 288.2 441.9 284.6",
+          "fill": "none",
+          "id": "girl-torso-4",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 17,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "spine",
+      "id": "girl-necklace",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Necklace",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 381.4 173.2 Q 400.0 196.6 418.6 173.2",
+          "fill": "none",
+          "id": "girl-necklace-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#A07A14",
+          "strokeWidth": 1.06
+        },
+        {
+          "fill": "#F2C230",
+          "id": "girl-necklace-1",
+          "kind": "ellipse",
+          "radiusX": 2.92,
+          "radiusY": 3.44,
+          "stroke": "#A07A14",
+          "strokeWidth": 0.93,
+          "x": 400,
+          "y": 195
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 18,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-arm",
+      "id": "girl-arm-r-upper-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right upper arm outline",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-upper-ink-0",
+          "kind": "ellipse",
+          "radiusX": 10.21,
+          "radiusY": 10.21,
+          "x": 355.5,
+          "y": 192.8
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-upper-ink-1",
+          "kind": "ellipse",
+          "radiusX": 9.41,
+          "radiusY": 9.41,
+          "x": 348.6,
+          "y": 248.5
+        },
+        {
+          "d": "M 345.4 191.6 L 339.2 247.3 L 357.9 249.7 L 365.6 194.1 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-upper-ink-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 19,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-forearm",
+      "id": "girl-arm-r-fore-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right forearm outline",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-fore-ink-0",
+          "kind": "ellipse",
+          "radiusX": 9.41,
+          "radiusY": 9.41,
+          "x": 348.6,
+          "y": 248.5
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-fore-ink-1",
+          "kind": "ellipse",
+          "radiusX": 8.35,
+          "radiusY": 8.35,
+          "x": 343.3,
+          "y": 288.2
+        },
+        {
+          "d": "M 339.2 247.2 L 335.0 287.1 L 351.6 289.4 L 357.9 249.8 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-fore-ink-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 20,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-arm",
+      "id": "girl-arm-r-upper",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right upper arm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-upper-0",
+          "kind": "ellipse",
+          "radiusX": 7.95,
+          "radiusY": 7.95,
+          "x": 355.5,
+          "y": 192.8
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-upper-1",
+          "kind": "ellipse",
+          "radiusX": 7.16,
+          "radiusY": 7.16,
+          "x": 348.6,
+          "y": 248.5
+        },
+        {
+          "d": "M 347.6 191.8 L 341.5 247.7 L 355.7 249.3 L 363.4 193.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-upper-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 22,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-forearm",
+      "id": "girl-arm-r-fore",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right forearm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-fore-0",
+          "kind": "ellipse",
+          "radiusX": 7.16,
+          "radiusY": 7.16,
+          "x": 348.6,
+          "y": 248.5
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-fore-1",
+          "kind": "ellipse",
+          "radiusX": 6.09,
+          "radiusY": 6.09,
+          "x": 343.3,
+          "y": 288.2
+        },
+        {
+          "d": "M 341.5 247.6 L 337.2 287.4 L 349.4 289.1 L 355.7 249.4 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-fore-2",
+          "kind": "path"
+        },
+        {
+          "d": "M 333.8 282.4 Q 343.3 286.1 352.9 282.4 L 352.9 287.2 Q 343.3 290.9 333.8 287.2 Z",
+          "fill": "#D8342A",
+          "id": "girl-arm-r-fore-3",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#8E1E18",
+          "strokeWidth": 1.2
+        },
+        {
+          "d": "M 333.8 287.2 Q 343.3 290.9 352.9 287.2 L 352.9 290.9 Q 343.3 294.6 333.8 290.9 Z",
+          "fill": "#F2C230",
+          "id": "girl-arm-r-fore-4",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#A07A14",
+          "strokeWidth": 1.06
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 23,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "right-arm",
+      "id": "girl-arm-r-sleeve",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Right sleeve",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 371.9 167.4 C 357.6 166.9 344.9 172.2 340.6 185.4 C 338.0 193.9 338.5 204.0 340.6 213.5 Q 352.9 218.3 365.6 214.6 L 369.2 192.8 Z",
+          "fill": "#F6BE2C",
+          "id": "girl-arm-r-sleeve-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99
+        },
+        {
+          "d": "M 340.1 208.8 Q 352.9 213.0 365.6 209.8 L 365.0 218.3 Q 352.9 221.4 340.6 217.2 Z",
+          "fill": "#D8342A",
+          "id": "girl-arm-r-sleeve-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#8E1E18",
+          "strokeWidth": 1.2
+        },
+        {
+          "d": "M 349.6 176.9 Q 346.4 192.8 348.6 207.7",
+          "fill": "none",
+          "id": "girl-arm-r-sleeve-2",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#D99A1E",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 359.7 173.2 Q 357.1 190.2 358.6 208.8",
+          "fill": "none",
+          "id": "girl-arm-r-sleeve-3",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#D99A1E",
+          "strokeWidth": 1.32
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 45,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-arm",
+      "id": "girl-arm-l-upper-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left upper arm outline",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-upper-ink-0",
+          "kind": "ellipse",
+          "radiusX": 10.21,
+          "radiusY": 10.21,
+          "x": 444.5,
+          "y": 192.8
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-upper-ink-1",
+          "kind": "ellipse",
+          "radiusX": 9.41,
+          "radiusY": 9.41,
+          "x": 451.4,
+          "y": 248.5
+        },
+        {
+          "d": "M 454.6 191.6 L 460.8 247.3 L 442.1 249.7 L 434.4 194.1 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-upper-ink-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 46,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-forearm",
+      "id": "girl-arm-l-fore-ink",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left forearm outline",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-fore-ink-0",
+          "kind": "ellipse",
+          "radiusX": 9.41,
+          "radiusY": 9.41,
+          "x": 451.4,
+          "y": 248.5
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-fore-ink-1",
+          "kind": "ellipse",
+          "radiusX": 8.35,
+          "radiusY": 8.35,
+          "x": 456.7,
+          "y": 288.2
+        },
+        {
+          "d": "M 460.8 247.2 L 465.0 287.1 L 448.4 289.4 L 442.1 249.8 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-fore-ink-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 47,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-arm",
+      "id": "girl-arm-l-upper",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left upper arm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-upper-0",
+          "kind": "ellipse",
+          "radiusX": 7.95,
+          "radiusY": 7.95,
+          "x": 444.5,
+          "y": 192.8
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-upper-1",
+          "kind": "ellipse",
+          "radiusX": 7.16,
+          "radiusY": 7.16,
+          "x": 451.4,
+          "y": 248.5
+        },
+        {
+          "d": "M 452.4 191.8 L 458.5 247.7 L 444.3 249.3 L 436.6 193.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-upper-2",
+          "kind": "path"
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 49,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-forearm",
+      "id": "girl-arm-l-fore",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left forearm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-fore-0",
+          "kind": "ellipse",
+          "radiusX": 7.16,
+          "radiusY": 7.16,
+          "x": 451.4,
+          "y": 248.5
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-fore-1",
+          "kind": "ellipse",
+          "radiusX": 6.09,
+          "radiusY": 6.09,
+          "x": 456.7,
+          "y": 288.2
+        },
+        {
+          "d": "M 458.5 247.6 L 462.8 287.4 L 450.6 289.1 L 444.3 249.4 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-fore-2",
+          "kind": "path"
+        },
+        {
+          "d": "M 466.2 282.4 Q 456.7 286.1 447.1 282.4 L 447.1 287.2 Q 456.7 290.9 466.2 287.2 Z",
+          "fill": "#D8342A",
+          "id": "girl-arm-l-fore-3",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#8E1E18",
+          "strokeWidth": 1.2
+        },
+        {
+          "d": "M 466.2 287.2 Q 456.7 290.9 447.1 287.2 L 447.1 290.9 Q 456.7 294.6 466.2 290.9 Z",
+          "fill": "#F2C230",
+          "id": "girl-arm-l-fore-4",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#A07A14",
+          "strokeWidth": 1.06
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 50,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "left-arm",
+      "id": "girl-arm-l-sleeve",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Left sleeve",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 428.1 167.4 C 442.4 166.9 455.1 172.2 459.4 185.4 C 462.0 193.9 461.5 204.0 459.4 213.5 Q 447.1 218.3 434.4 214.6 L 430.8 192.8 Z",
+          "fill": "#F6BE2C",
+          "id": "girl-arm-l-sleeve-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99
+        },
+        {
+          "d": "M 459.9 208.8 Q 447.1 213.0 434.4 209.8 L 435.0 218.3 Q 447.1 221.4 459.4 217.2 Z",
+          "fill": "#D8342A",
+          "id": "girl-arm-l-sleeve-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#8E1E18",
+          "strokeWidth": 1.2
+        },
+        {
+          "d": "M 450.4 176.9 Q 453.6 192.8 451.4 207.7",
+          "fill": "none",
+          "id": "girl-arm-l-sleeve-2",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#D99A1E",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 440.3 173.2 Q 442.9 190.2 441.4 208.8",
+          "fill": "none",
+          "id": "girl-arm-l-sleeve-3",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#D99A1E",
+          "strokeWidth": 1.32
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 72,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "head",
+      "id": "girl-head",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Head",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-head-0",
+          "kind": "ellipse",
+          "radiusX": 9.01,
+          "radiusY": 14.31,
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99,
+          "x": 347.5,
+          "y": 109.6
+        },
+        {
+          "d": "M 350.7 101.7 Q 344.9 109.7 349.6 118.1",
+          "fill": "none",
+          "id": "girl-head-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#DDA67E",
+          "strokeWidth": 1.59
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-head-2",
+          "kind": "ellipse",
+          "radiusX": 9.01,
+          "radiusY": 14.31,
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99,
+          "x": 452.5,
+          "y": 109.6
+        },
+        {
+          "d": "M 449.3 101.7 Q 455.1 109.7 450.4 118.1",
+          "fill": "none",
+          "id": "girl-head-3",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#DDA67E",
+          "strokeWidth": 1.59
+        },
+        {
+          "d": "M 400.0 59.3 C 424.4 59.3 445.6 71.5 447.7 94.8 C 449.3 116.5 442.9 134.0 432.4 144.6 C 422.2 153.1 411.6 155.8 400.0 155.8 C 388.4 155.8 377.8 153.1 367.6 144.6 C 357.1 134.0 350.7 116.5 352.3 94.8 C 354.4 71.5 375.6 59.3 400.0 59.3 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-head-4",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.99
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 73,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "head",
+      "id": "girl-face",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Face",
+      "opacity": 1,
+      "shapes": [
+        {
+          "fill": "#F2A4A0",
+          "id": "girl-face-0",
+          "kind": "ellipse",
+          "opacity": 0.55,
+          "radiusX": 8.48,
+          "radiusY": 5.3,
+          "x": 369.3,
+          "y": 124.5
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-face-1",
+          "kind": "ellipse",
+          "radiusX": 12.19,
+          "radiusY": 12.72,
+          "stroke": "#3A2216",
+          "strokeWidth": 1.06,
+          "x": 375.1,
+          "y": 102.2
+        },
+        {
+          "fill": "#5A3018",
+          "id": "girl-face-2",
+          "kind": "ellipse",
+          "radiusX": 9.54,
+          "radiusY": 10.6,
+          "x": 376.1,
+          "y": 103.3
+        },
+        {
+          "fill": "#1E100A",
+          "id": "girl-face-3",
+          "kind": "ellipse",
+          "radiusX": 5.3,
+          "radiusY": 6.36,
+          "x": 376.7,
+          "y": 103.8
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-face-4",
+          "kind": "ellipse",
+          "radiusX": 2.65,
+          "radiusY": 2.65,
+          "x": 380.4,
+          "y": 98.5
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-face-5",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 1.32,
+          "x": 372.4,
+          "y": 108
+        },
+        {
+          "d": "M 362.9 98.5 Q 375.1 86.8 387.3 97.5",
+          "fill": "none",
+          "id": "girl-face-6",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#1E100A",
+          "strokeWidth": 2.12
+        },
+        {
+          "d": "M 363.9 96.9 L 359.2 93.8 M 366.1 94.2 L 362.4 90.5",
+          "fill": "none",
+          "id": "girl-face-7",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#1E100A",
+          "strokeWidth": 1.46
+        },
+        {
+          "d": "M 364.5 81.0 Q 374.6 75.7 384.6 79.5",
+          "fill": "none",
+          "id": "girl-face-8",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.2
+        },
+        {
+          "fill": "#F2C230",
+          "id": "girl-face-9",
+          "kind": "ellipse",
+          "radiusX": 2.38,
+          "radiusY": 2.38,
+          "stroke": "#A07A14",
+          "strokeWidth": 0.93,
+          "x": 351.8,
+          "y": 126.1
+        },
+        {
+          "d": "M 347.0 129.2 Q 352.3 126.0 357.6 129.2 L 361.3 143.1 Q 352.3 146.8 343.3 143.1 Z",
+          "fill": "#F2C230",
+          "id": "girl-face-10",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#A07A14",
+          "strokeWidth": 1.06
+        },
+        {
+          "d": "M 346.4 139.3 Q 352.3 141.4 358.1 139.3",
+          "fill": "none",
+          "id": "girl-face-11",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#A07A14",
+          "strokeWidth": 0.8
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-12",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 344.9,
+          "y": 145.7
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-13",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 348.6,
+          "y": 147.3
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-14",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 352.3,
+          "y": 147.8
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-15",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 356,
+          "y": 147.3
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-16",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 359.7,
+          "y": 145.7
+        },
+        {
+          "fill": "#F2A4A0",
+          "id": "girl-face-17",
+          "kind": "ellipse",
+          "opacity": 0.55,
+          "radiusX": 8.48,
+          "radiusY": 5.3,
+          "x": 430.7,
+          "y": 124.5
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-face-18",
+          "kind": "ellipse",
+          "radiusX": 12.19,
+          "radiusY": 12.72,
+          "stroke": "#3A2216",
+          "strokeWidth": 1.06,
+          "x": 424.9,
+          "y": 102.2
+        },
+        {
+          "fill": "#5A3018",
+          "id": "girl-face-19",
+          "kind": "ellipse",
+          "radiusX": 9.54,
+          "radiusY": 10.6,
+          "x": 423.9,
+          "y": 103.3
+        },
+        {
+          "fill": "#1E100A",
+          "id": "girl-face-20",
+          "kind": "ellipse",
+          "radiusX": 5.3,
+          "radiusY": 6.36,
+          "x": 423.3,
+          "y": 103.8
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-face-21",
+          "kind": "ellipse",
+          "radiusX": 2.65,
+          "radiusY": 2.65,
+          "x": 419.6,
+          "y": 98.5
+        },
+        {
+          "fill": "#FFFFFF",
+          "id": "girl-face-22",
+          "kind": "ellipse",
+          "radiusX": 1.32,
+          "radiusY": 1.32,
+          "x": 427.6,
+          "y": 108
+        },
+        {
+          "d": "M 437.1 98.5 Q 424.9 86.8 412.7 97.5",
+          "fill": "none",
+          "id": "girl-face-23",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#1E100A",
+          "strokeWidth": 2.12
+        },
+        {
+          "d": "M 436.1 96.9 L 440.8 93.8 M 433.9 94.2 L 437.6 90.5",
+          "fill": "none",
+          "id": "girl-face-24",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#1E100A",
+          "strokeWidth": 1.46
+        },
+        {
+          "d": "M 435.5 81.0 Q 425.4 75.7 415.4 79.5",
+          "fill": "none",
+          "id": "girl-face-25",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.2
+        },
+        {
+          "fill": "#F2C230",
+          "id": "girl-face-26",
+          "kind": "ellipse",
+          "radiusX": 2.38,
+          "radiusY": 2.38,
+          "stroke": "#A07A14",
+          "strokeWidth": 0.93,
+          "x": 448.2,
+          "y": 126.1
+        },
+        {
+          "d": "M 453.0 129.2 Q 447.7 126.0 442.4 129.2 L 438.7 143.1 Q 447.7 146.8 456.7 143.1 Z",
+          "fill": "#F2C230",
+          "id": "girl-face-27",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#A07A14",
+          "strokeWidth": 1.06
+        },
+        {
+          "d": "M 453.6 139.3 Q 447.7 141.4 441.9 139.3",
+          "fill": "none",
+          "id": "girl-face-28",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#A07A14",
+          "strokeWidth": 0.8
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-29",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 455.1,
+          "y": 145.7
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-30",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 451.4,
+          "y": 147.3
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-31",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 447.7,
+          "y": 147.8
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-32",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 444,
+          "y": 147.3
+        },
+        {
+          "fill": "#A07A14",
+          "id": "girl-face-33",
+          "kind": "ellipse",
+          "radiusX": 1.2,
+          "radiusY": 1.2,
+          "x": 440.3,
+          "y": 145.7
+        },
+        {
+          "fill": "#D8342A",
+          "id": "girl-face-34",
+          "kind": "ellipse",
+          "radiusX": 2.38,
+          "radiusY": 2.38,
+          "x": 400,
+          "y": 81
+        },
+        {
+          "d": "M 397.4 118.7 Q 400.0 121.3 402.6 118.7",
+          "fill": "none",
+          "id": "girl-face-35",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#C08560",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 389.9 129.8 Q 400.0 138.8 410.1 129.8 Q 400.0 132.9 389.9 129.8 Z",
+          "fill": "#D9545A",
+          "id": "girl-face-36",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#8E2E2E",
+          "strokeWidth": 0.93
+        },
+        {
+          "d": "M 388.4 128.7 Q 400.0 134.6 411.6 128.7",
+          "fill": "none",
+          "id": "girl-face-37",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#8E2E2E",
+          "strokeWidth": 1.06
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 74,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "boundBoneId": "head",
+      "id": "girl-hair-front",
+      "local": {
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "x": 0,
+        "y": 0
+      },
+      "locked": false,
+      "name": "Hair front",
+      "opacity": 1,
+      "shapes": [
+        {
+          "d": "M 400.0 22.2 C 437.6 22.2 458.3 48.7 457.2 89.5 C 452.4 79.5 442.4 69.9 429.1 65.7 C 419.1 62.5 408.5 61.4 400.0 62.5 C 391.5 61.4 380.9 62.5 370.9 65.7 C 357.6 69.9 347.6 79.5 342.8 89.5 C 341.7 48.7 362.4 22.2 400.0 22.2 Z",
+          "fill": "#4A2A17",
+          "id": "girl-hair-front-0",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#2A160C",
+          "strokeWidth": 1.99
+        },
+        {
+          "d": "M 400.0 23.8 L 400.0 62.0",
+          "fill": "none",
+          "id": "girl-hair-front-1",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#2A160C",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 394.7 28.6 Q 373.5 33.9 360.2 49.8",
+          "fill": "none",
+          "id": "girl-hair-front-2",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#7A4E32",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 405.3 28.6 Q 426.5 33.9 439.8 49.8",
+          "fill": "none",
+          "id": "girl-hair-front-3",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#7A4E32",
+          "strokeWidth": 1.32
+        },
+        {
+          "d": "M 391.0 44.5 Q 376.1 49.8 367.1 62.0",
+          "fill": "none",
+          "id": "girl-hair-front-4",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#7A4E32",
+          "strokeWidth": 1.06
+        },
+        {
+          "d": "M 409.0 44.5 Q 423.9 49.8 432.9 62.0",
+          "fill": "none",
+          "id": "girl-hair-front-5",
+          "kind": "path",
+          "lineCap": "round",
+          "lineJoin": "round",
+          "stroke": "#7A4E32",
+          "strokeWidth": 1.06
+        }
+      ],
+      "type": "vector",
+      "visible": true,
+      "zIndex": 75,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "girl-arm-r-palm-ink",
+      "name": "Right palm outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 21,
+      "boundBoneId": "right-hand",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "d": "M 335.9 288.2 L 350.7 288.2 C 352.9 294.1 353.6 301.5 352.6 308.9 Q 343.8 312.1 335.4 309.4 C 333.5 302.1 333.8 294.6 335.9 288.2 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-palm-ink-0",
+          "kind": "path",
+          "stroke": "#3A2216",
+          "strokeWidth": 4.5
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-thumb-1-ink",
+      "name": "Right thumb base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 24,
+      "boundBoneId": "right-thumb-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-thumb-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 4.4,
+          "radiusY": 4.4,
+          "x": 349.6,
+          "y": 296.2
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-thumb-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 4,
+          "radiusY": 4,
+          "x": 352.9,
+          "y": 303.5
+        },
+        {
+          "d": "M 345.6 298.0 L 349.2 305.1 L 356.6 301.9 L 353.7 294.4 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-thumb-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-thumb-2-ink",
+      "name": "Right thumb tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 25,
+      "boundBoneId": "right-thumb-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-thumb-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 4,
+          "radiusY": 4,
+          "x": 352.9,
+          "y": 303.5
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-thumb-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.6,
+          "radiusY": 3.6,
+          "x": 356.6,
+          "y": 308.6
+        },
+        {
+          "d": "M 349.6 305.8 L 353.7 310.7 L 359.6 306.5 L 356.1 301.1 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-thumb-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-pinky-1-ink",
+      "name": "Right pinky base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 26,
+      "boundBoneId": "right-pinky-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-pinky-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 337.7,
+          "y": 307.3
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-pinky-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.3,
+          "radiusY": 3.3,
+          "x": 336.3,
+          "y": 313.5
+        },
+        {
+          "d": "M 334.4 306.6 L 333.1 312.8 L 339.4 314.2 L 341.1 308.1 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-pinky-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-pinky-2-ink",
+      "name": "Right pinky tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 27,
+      "boundBoneId": "right-pinky-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-pinky-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.3,
+          "radiusY": 3.3,
+          "x": 336.3,
+          "y": 313.5
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-pinky-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3,
+          "radiusY": 3,
+          "x": 336.4,
+          "y": 318.8
+        },
+        {
+          "d": "M 333.1 313.6 L 333.4 318.9 L 339.4 318.8 L 339.6 313.5 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-pinky-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-pinky-1",
+      "name": "Right pinky base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 28,
+      "boundBoneId": "right-pinky-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-pinky-1-0",
+          "kind": "ellipse",
+          "radiusX": 2.1,
+          "radiusY": 2.1,
+          "x": 337.7,
+          "y": 307.3
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-pinky-1-1",
+          "kind": "ellipse",
+          "radiusX": 1.9,
+          "radiusY": 1.9,
+          "x": 336.3,
+          "y": 313.5
+        },
+        {
+          "d": "M 335.6 306.9 L 334.4 313.1 L 338.1 313.9 L 339.8 307.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-pinky-1-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-pinky-2",
+      "name": "Right pinky tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 29,
+      "boundBoneId": "right-pinky-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-pinky-2-0",
+          "kind": "ellipse",
+          "radiusX": 1.9,
+          "radiusY": 1.9,
+          "x": 336.3,
+          "y": 313.5
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-pinky-2-1",
+          "kind": "ellipse",
+          "radiusX": 1.7,
+          "radiusY": 1.7,
+          "x": 336.4,
+          "y": 318.8
+        },
+        {
+          "d": "M 334.4 313.6 L 334.7 318.9 L 338.1 318.8 L 338.2 313.5 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-pinky-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-r-pinky-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 0.8,
+          "radiusY": 0.6,
+          "x": 335.9,
+          "y": 317.8
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-ring-1-ink",
+      "name": "Right ring base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 30,
+      "boundBoneId": "right-ring-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-ring-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.7,
+          "radiusY": 3.7,
+          "x": 341.2,
+          "y": 309.2
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-ring-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 340.3,
+          "y": 317.1
+        },
+        {
+          "d": "M 337.5 308.8 L 336.9 316.8 L 343.8 317.4 L 344.9 309.6 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-ring-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-ring-2-ink",
+      "name": "Right ring tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 31,
+      "boundBoneId": "right-ring-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-ring-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 340.3,
+          "y": 317.1
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-ring-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.2,
+          "radiusY": 3.2,
+          "x": 341.3,
+          "y": 323.6
+        },
+        {
+          "d": "M 336.9 317.6 L 338.1 324.1 L 344.4 323.2 L 343.8 316.6 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-ring-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-ring-1",
+      "name": "Right ring base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 32,
+      "boundBoneId": "right-ring-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-ring-1-0",
+          "kind": "ellipse",
+          "radiusX": 2.3,
+          "radiusY": 2.3,
+          "x": 341.2,
+          "y": 309.2
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-ring-1-1",
+          "kind": "ellipse",
+          "radiusX": 2.1,
+          "radiusY": 2.1,
+          "x": 340.3,
+          "y": 317.1
+        },
+        {
+          "d": "M 338.9 308.9 L 338.2 316.9 L 342.4 317.3 L 343.5 309.4 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-ring-1-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-ring-2",
+      "name": "Right ring tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 33,
+      "boundBoneId": "right-ring-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-ring-2-0",
+          "kind": "ellipse",
+          "radiusX": 2.1,
+          "radiusY": 2.1,
+          "x": 340.3,
+          "y": 317.1
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-ring-2-1",
+          "kind": "ellipse",
+          "radiusX": 1.9,
+          "radiusY": 1.9,
+          "x": 341.3,
+          "y": 323.6
+        },
+        {
+          "d": "M 338.2 317.4 L 339.4 323.9 L 343.1 323.4 L 342.4 316.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-ring-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-r-ring-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 0.8,
+          "radiusY": 0.6,
+          "x": 340.6,
+          "y": 322.6
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-middle-1-ink",
+      "name": "Right middle base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 34,
+      "boundBoneId": "right-middle-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-middle-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.8,
+          "radiusY": 3.8,
+          "x": 344.6,
+          "y": 310
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-middle-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.6,
+          "radiusY": 3.6,
+          "x": 344.8,
+          "y": 318.7
+        },
+        {
+          "d": "M 340.9 310.1 L 341.2 318.8 L 348.4 318.6 L 348.4 309.9 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-middle-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-middle-2-ink",
+      "name": "Right middle tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 35,
+      "boundBoneId": "right-middle-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-middle-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.6,
+          "radiusY": 3.6,
+          "x": 344.8,
+          "y": 318.7
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-middle-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.3,
+          "radiusY": 3.3,
+          "x": 346.6,
+          "y": 325.6
+        },
+        {
+          "d": "M 341.3 319.6 L 343.4 326.5 L 349.8 324.8 L 348.2 317.8 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-middle-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-middle-1",
+      "name": "Right middle base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 36,
+      "boundBoneId": "right-middle-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-middle-1-0",
+          "kind": "ellipse",
+          "radiusX": 2.4,
+          "radiusY": 2.4,
+          "x": 344.6,
+          "y": 310
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-middle-1-1",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 344.8,
+          "y": 318.7
+        },
+        {
+          "d": "M 342.2 310.1 L 342.6 318.8 L 347.0 318.6 L 347.1 309.9 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-middle-1-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-middle-2",
+      "name": "Right middle tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 37,
+      "boundBoneId": "right-middle-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-middle-2-0",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 344.8,
+          "y": 318.7
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-middle-2-1",
+          "kind": "ellipse",
+          "radiusX": 2,
+          "radiusY": 2,
+          "x": 346.6,
+          "y": 325.6
+        },
+        {
+          "d": "M 342.6 319.3 L 344.7 326.1 L 348.5 325.1 L 346.9 318.1 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-middle-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-r-middle-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 0.9,
+          "radiusY": 0.6,
+          "x": 345.8,
+          "y": 324.6
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-index-1-ink",
+      "name": "Right index base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 38,
+      "boundBoneId": "right-index-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-index-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.7,
+          "radiusY": 3.7,
+          "x": 348.1,
+          "y": 308.9
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-index-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 349.3,
+          "y": 316.8
+        },
+        {
+          "d": "M 344.4 309.5 L 345.9 317.3 L 352.8 316.2 L 351.8 308.4 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-index-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-index-2-ink",
+      "name": "Right index tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 39,
+      "boundBoneId": "right-index-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-index-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 349.3,
+          "y": 316.8
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-r-index-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.3,
+          "radiusY": 3.3,
+          "x": 351.9,
+          "y": 322.9
+        },
+        {
+          "d": "M 346.1 318.1 L 348.9 324.1 L 354.9 321.6 L 352.6 315.4 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-r-index-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-index-1",
+      "name": "Right index base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 40,
+      "boundBoneId": "right-index-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-index-1-0",
+          "kind": "ellipse",
+          "radiusX": 2.4,
+          "radiusY": 2.4,
+          "x": 348.1,
+          "y": 308.9
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-index-1-1",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 349.3,
+          "y": 316.8
+        },
+        {
+          "d": "M 345.7 309.3 L 347.1 317.1 L 351.4 316.4 L 350.4 308.6 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-index-1-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-index-2",
+      "name": "Right index tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 41,
+      "boundBoneId": "right-index-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-index-2-0",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 349.3,
+          "y": 316.8
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-index-2-1",
+          "kind": "ellipse",
+          "radiusX": 1.9,
+          "radiusY": 1.9,
+          "x": 351.9,
+          "y": 322.9
+        },
+        {
+          "d": "M 347.3 317.6 L 350.1 323.6 L 353.6 322.1 L 351.3 315.9 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-index-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-r-index-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 0.9,
+          "radiusY": 0.6,
+          "x": 351,
+          "y": 322
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-palm",
+      "name": "Right palm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 42,
+      "boundBoneId": "right-hand",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "d": "M 335.9 288.2 L 350.7 288.2 C 352.9 294.1 353.6 301.5 352.6 308.9 Q 343.8 312.1 335.4 309.4 C 333.5 302.1 333.8 294.6 335.9 288.2 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-palm-0",
+          "kind": "path"
+        },
+        {
+          "d": "M 337.4 304.7 Q 343.3 306.8 349.6 304.1",
+          "fill": "none",
+          "id": "girl-arm-r-palm-1",
+          "kind": "path",
+          "stroke": "#DDA67E",
+          "strokeWidth": 0.9
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-thumb-1",
+      "name": "Right thumb base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 43,
+      "boundBoneId": "right-thumb-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-thumb-1-0",
+          "kind": "ellipse",
+          "radiusX": 3,
+          "radiusY": 3,
+          "x": 349.6,
+          "y": 296.2
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-thumb-1-1",
+          "kind": "ellipse",
+          "radiusX": 2.6,
+          "radiusY": 2.6,
+          "x": 352.9,
+          "y": 303.5
+        },
+        {
+          "d": "M 346.9 297.4 L 350.4 304.6 L 355.3 302.4 L 352.4 294.9 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-thumb-1-2",
+          "kind": "path"
+        },
+        {
+          "d": "M 347.2 294.6 Q 348.1 298.9 350.8 304.0",
+          "fill": "none",
+          "id": "girl-arm-r-thumb-1-3",
+          "kind": "path",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.1
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-r-thumb-2",
+      "name": "Right thumb tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 44,
+      "boundBoneId": "right-thumb-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-thumb-2-0",
+          "kind": "ellipse",
+          "radiusX": 2.6,
+          "radiusY": 2.6,
+          "x": 352.9,
+          "y": 303.5
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-thumb-2-1",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 356.6,
+          "y": 308.6
+        },
+        {
+          "d": "M 350.8 305.0 L 354.8 309.9 L 358.4 307.3 L 355.1 301.9 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-r-thumb-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-r-thumb-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 1,
+          "radiusY": 0.7,
+          "x": 355.4,
+          "y": 307.8
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-palm-ink",
+      "name": "Left palm outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 48,
+      "boundBoneId": "left-hand",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "d": "M 464.1 288.2 L 449.3 288.2 C 447.1 294.1 446.4 301.5 447.4 308.9 Q 456.2 312.1 464.6 309.4 C 466.5 302.1 466.2 294.6 464.1 288.2 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-palm-ink-0",
+          "kind": "path",
+          "stroke": "#3A2216",
+          "strokeWidth": 4.5
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-thumb-1-ink",
+      "name": "Left thumb base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 51,
+      "boundBoneId": "left-thumb-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-thumb-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 4.4,
+          "radiusY": 4.4,
+          "x": 450.4,
+          "y": 296.2
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-thumb-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 4,
+          "radiusY": 4,
+          "x": 447.1,
+          "y": 303.5
+        },
+        {
+          "d": "M 454.4 298.0 L 450.8 305.1 L 443.4 301.9 L 446.3 294.4 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-thumb-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-thumb-2-ink",
+      "name": "Left thumb tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 52,
+      "boundBoneId": "left-thumb-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-thumb-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 4,
+          "radiusY": 4,
+          "x": 447.1,
+          "y": 303.5
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-thumb-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.6,
+          "radiusY": 3.6,
+          "x": 443.4,
+          "y": 308.6
+        },
+        {
+          "d": "M 450.4 305.8 L 446.3 310.7 L 440.4 306.5 L 443.9 301.1 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-thumb-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-pinky-1-ink",
+      "name": "Left pinky base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 53,
+      "boundBoneId": "left-pinky-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-pinky-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 462.3,
+          "y": 307.3
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-pinky-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.3,
+          "radiusY": 3.3,
+          "x": 463.7,
+          "y": 313.5
+        },
+        {
+          "d": "M 465.6 306.6 L 466.9 312.8 L 460.6 314.2 L 458.9 308.1 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-pinky-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-pinky-2-ink",
+      "name": "Left pinky tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 54,
+      "boundBoneId": "left-pinky-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-pinky-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.3,
+          "radiusY": 3.3,
+          "x": 463.7,
+          "y": 313.5
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-pinky-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3,
+          "radiusY": 3,
+          "x": 463.6,
+          "y": 318.8
+        },
+        {
+          "d": "M 466.9 313.6 L 466.6 318.9 L 460.6 318.8 L 460.4 313.5 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-pinky-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-pinky-1",
+      "name": "Left pinky base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 55,
+      "boundBoneId": "left-pinky-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-pinky-1-0",
+          "kind": "ellipse",
+          "radiusX": 2.1,
+          "radiusY": 2.1,
+          "x": 462.3,
+          "y": 307.3
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-pinky-1-1",
+          "kind": "ellipse",
+          "radiusX": 1.9,
+          "radiusY": 1.9,
+          "x": 463.7,
+          "y": 313.5
+        },
+        {
+          "d": "M 464.4 306.9 L 465.6 313.1 L 461.9 313.9 L 460.2 307.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-pinky-1-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-pinky-2",
+      "name": "Left pinky tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 56,
+      "boundBoneId": "left-pinky-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-pinky-2-0",
+          "kind": "ellipse",
+          "radiusX": 1.9,
+          "radiusY": 1.9,
+          "x": 463.7,
+          "y": 313.5
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-pinky-2-1",
+          "kind": "ellipse",
+          "radiusX": 1.7,
+          "radiusY": 1.7,
+          "x": 463.6,
+          "y": 318.8
+        },
+        {
+          "d": "M 465.6 313.6 L 465.3 318.9 L 461.9 318.8 L 461.8 313.5 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-pinky-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-l-pinky-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 0.8,
+          "radiusY": 0.6,
+          "x": 464.1,
+          "y": 317.8
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-ring-1-ink",
+      "name": "Left ring base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 57,
+      "boundBoneId": "left-ring-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-ring-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.7,
+          "radiusY": 3.7,
+          "x": 458.8,
+          "y": 309.2
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-ring-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 459.7,
+          "y": 317.1
+        },
+        {
+          "d": "M 462.5 308.8 L 463.1 316.8 L 456.2 317.4 L 455.1 309.6 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-ring-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-ring-2-ink",
+      "name": "Left ring tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 58,
+      "boundBoneId": "left-ring-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-ring-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 459.7,
+          "y": 317.1
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-ring-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.2,
+          "radiusY": 3.2,
+          "x": 458.7,
+          "y": 323.6
+        },
+        {
+          "d": "M 463.1 317.6 L 461.9 324.1 L 455.6 323.2 L 456.2 316.6 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-ring-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-ring-1",
+      "name": "Left ring base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 59,
+      "boundBoneId": "left-ring-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-ring-1-0",
+          "kind": "ellipse",
+          "radiusX": 2.3,
+          "radiusY": 2.3,
+          "x": 458.8,
+          "y": 309.2
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-ring-1-1",
+          "kind": "ellipse",
+          "radiusX": 2.1,
+          "radiusY": 2.1,
+          "x": 459.7,
+          "y": 317.1
+        },
+        {
+          "d": "M 461.1 308.9 L 461.8 316.9 L 457.6 317.3 L 456.5 309.4 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-ring-1-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-ring-2",
+      "name": "Left ring tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 60,
+      "boundBoneId": "left-ring-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-ring-2-0",
+          "kind": "ellipse",
+          "radiusX": 2.1,
+          "radiusY": 2.1,
+          "x": 459.7,
+          "y": 317.1
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-ring-2-1",
+          "kind": "ellipse",
+          "radiusX": 1.9,
+          "radiusY": 1.9,
+          "x": 458.7,
+          "y": 323.6
+        },
+        {
+          "d": "M 461.8 317.4 L 460.6 323.9 L 456.9 323.4 L 457.6 316.8 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-ring-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-l-ring-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 0.8,
+          "radiusY": 0.6,
+          "x": 459.4,
+          "y": 322.6
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-middle-1-ink",
+      "name": "Left middle base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 61,
+      "boundBoneId": "left-middle-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-middle-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.8,
+          "radiusY": 3.8,
+          "x": 455.4,
+          "y": 310
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-middle-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.6,
+          "radiusY": 3.6,
+          "x": 455.2,
+          "y": 318.7
+        },
+        {
+          "d": "M 459.1 310.1 L 458.8 318.8 L 451.6 318.6 L 451.6 309.9 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-middle-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-middle-2-ink",
+      "name": "Left middle tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 62,
+      "boundBoneId": "left-middle-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-middle-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.6,
+          "radiusY": 3.6,
+          "x": 455.2,
+          "y": 318.7
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-middle-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.3,
+          "radiusY": 3.3,
+          "x": 453.4,
+          "y": 325.6
+        },
+        {
+          "d": "M 458.7 319.6 L 456.6 326.5 L 450.2 324.8 L 451.8 317.8 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-middle-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-middle-1",
+      "name": "Left middle base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 63,
+      "boundBoneId": "left-middle-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-middle-1-0",
+          "kind": "ellipse",
+          "radiusX": 2.4,
+          "radiusY": 2.4,
+          "x": 455.4,
+          "y": 310
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-middle-1-1",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 455.2,
+          "y": 318.7
+        },
+        {
+          "d": "M 457.8 310.1 L 457.4 318.8 L 453.0 318.6 L 452.9 309.9 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-middle-1-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-middle-2",
+      "name": "Left middle tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 64,
+      "boundBoneId": "left-middle-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-middle-2-0",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 455.2,
+          "y": 318.7
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-middle-2-1",
+          "kind": "ellipse",
+          "radiusX": 2,
+          "radiusY": 2,
+          "x": 453.4,
+          "y": 325.6
+        },
+        {
+          "d": "M 457.4 319.3 L 455.3 326.1 L 451.5 325.1 L 453.1 318.1 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-middle-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-l-middle-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 0.9,
+          "radiusY": 0.6,
+          "x": 454.2,
+          "y": 324.6
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-index-1-ink",
+      "name": "Left index base outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 65,
+      "boundBoneId": "left-index-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-index-1-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.7,
+          "radiusY": 3.7,
+          "x": 451.9,
+          "y": 308.9
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-index-1-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 450.7,
+          "y": 316.8
+        },
+        {
+          "d": "M 455.6 309.5 L 454.1 317.3 L 447.2 316.2 L 448.2 308.4 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-index-1-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-index-2-ink",
+      "name": "Left index tip outline",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 66,
+      "boundBoneId": "left-index-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-index-2-ink-0",
+          "kind": "ellipse",
+          "radiusX": 3.5,
+          "radiusY": 3.5,
+          "x": 450.7,
+          "y": 316.8
+        },
+        {
+          "fill": "#3A2216",
+          "id": "girl-arm-l-index-2-ink-1",
+          "kind": "ellipse",
+          "radiusX": 3.3,
+          "radiusY": 3.3,
+          "x": 448.1,
+          "y": 322.9
+        },
+        {
+          "d": "M 453.9 318.1 L 451.1 324.1 L 445.1 321.6 L 447.4 315.4 Z",
+          "fill": "#3A2216",
+          "id": "girl-arm-l-index-2-ink-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-index-1",
+      "name": "Left index base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 67,
+      "boundBoneId": "left-index-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-index-1-0",
+          "kind": "ellipse",
+          "radiusX": 2.4,
+          "radiusY": 2.4,
+          "x": 451.9,
+          "y": 308.9
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-index-1-1",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 450.7,
+          "y": 316.8
+        },
+        {
+          "d": "M 454.3 309.3 L 452.9 317.1 L 448.6 316.4 L 449.6 308.6 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-index-1-2",
+          "kind": "path"
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-index-2",
+      "name": "Left index tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 68,
+      "boundBoneId": "left-index-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-index-2-0",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 450.7,
+          "y": 316.8
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-index-2-1",
+          "kind": "ellipse",
+          "radiusX": 1.9,
+          "radiusY": 1.9,
+          "x": 448.1,
+          "y": 322.9
+        },
+        {
+          "d": "M 452.7 317.6 L 449.9 323.6 L 446.4 322.1 L 448.7 315.9 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-index-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-l-index-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 0.9,
+          "radiusY": 0.6,
+          "x": 449,
+          "y": 322
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-palm",
+      "name": "Left palm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 69,
+      "boundBoneId": "left-hand",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "d": "M 464.1 288.2 L 449.3 288.2 C 447.1 294.1 446.4 301.5 447.4 308.9 Q 456.2 312.1 464.6 309.4 C 466.5 302.1 466.2 294.6 464.1 288.2 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-palm-0",
+          "kind": "path"
+        },
+        {
+          "d": "M 462.6 304.7 Q 456.7 306.8 450.4 304.1",
+          "fill": "none",
+          "id": "girl-arm-l-palm-1",
+          "kind": "path",
+          "stroke": "#DDA67E",
+          "strokeWidth": 0.9
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-thumb-1",
+      "name": "Left thumb base",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 70,
+      "boundBoneId": "left-thumb-1",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-thumb-1-0",
+          "kind": "ellipse",
+          "radiusX": 3,
+          "radiusY": 3,
+          "x": 450.4,
+          "y": 296.2
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-thumb-1-1",
+          "kind": "ellipse",
+          "radiusX": 2.6,
+          "radiusY": 2.6,
+          "x": 447.1,
+          "y": 303.5
+        },
+        {
+          "d": "M 453.1 297.4 L 449.6 304.6 L 444.7 302.4 L 447.6 294.9 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-thumb-1-2",
+          "kind": "path"
+        },
+        {
+          "d": "M 452.8 294.6 Q 451.9 298.9 449.2 304.0",
+          "fill": "none",
+          "id": "girl-arm-l-thumb-1-3",
+          "kind": "path",
+          "stroke": "#3A2216",
+          "strokeWidth": 1.1
+        }
+      ]
+    },
+    {
+      "id": "girl-arm-l-thumb-2",
+      "name": "Left thumb tip",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 71,
+      "boundBoneId": "left-thumb-2",
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-thumb-2-0",
+          "kind": "ellipse",
+          "radiusX": 2.6,
+          "radiusY": 2.6,
+          "x": 447.1,
+          "y": 303.5
+        },
+        {
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-thumb-2-1",
+          "kind": "ellipse",
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "x": 443.4,
+          "y": 308.6
+        },
+        {
+          "d": "M 449.2 305.0 L 445.2 309.9 L 441.6 307.3 L 444.9 301.9 Z",
+          "fill": "#F3C9A2",
+          "id": "girl-arm-l-thumb-2-2",
+          "kind": "path"
+        },
+        {
+          "fill": "#FBE3CF",
+          "id": "girl-arm-l-thumb-2-3",
+          "kind": "ellipse",
+          "opacity": 0.9,
+          "radiusX": 1,
+          "radiusY": 0.7,
+          "x": 444.6,
+          "y": 307.8
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "id": "binding-mvy465cr-2i",
+      "layerId": "girl-jasmine",
+      "imageId": "girl-jasmine",
+      "boneId": "head",
+      "bindOffset": {
+        "x": 147.79986928202527,
+        "y": -400.0000985286399,
+        "rotation": 1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465ct-2j",
+      "layerId": "girl-hair-back",
+      "imageId": "girl-hair-back",
+      "boneId": "head",
+      "bindOffset": {
+        "x": 147.79986928202527,
+        "y": -400.0000985286399,
+        "rotation": 1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465cv-2k",
+      "layerId": "girl-leg-r-thigh-ink",
+      "imageId": "girl-leg-r-thigh-ink",
+      "boneId": "right-leg",
+      "bindOffset": {
+        "x": -293.8015139466591,
+        "y": 387.9325209397262,
+        "rotation": -1.590794,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465cw-2l",
+      "layerId": "girl-leg-r-shin-ink",
+      "imageId": "girl-leg-r-shin-ink",
+      "boneId": "right-shin",
+      "bindOffset": {
+        "x": -369.1210460175668,
+        "y": 391.9276213905603,
+        "rotation": -1.601556,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465cy-2m",
+      "layerId": "girl-leg-r-foot-ink",
+      "imageId": "girl-leg-r-foot-ink",
+      "boneId": "right-foot",
+      "bindOffset": {
+        "x": -437.47076555366175,
+        "y": 392.5785742079108,
+        "rotation": -1.603043,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465cz-2n",
+      "layerId": "girl-leg-r-thigh",
+      "imageId": "girl-leg-r-thigh",
+      "boneId": "right-leg",
+      "bindOffset": {
+        "x": -293.8015139466591,
+        "y": 387.9325209397262,
+        "rotation": -1.590794,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465d0-2o",
+      "layerId": "girl-leg-r-shin",
+      "imageId": "girl-leg-r-shin",
+      "boneId": "right-shin",
+      "bindOffset": {
+        "x": -369.1210460175668,
+        "y": 391.9276213905603,
+        "rotation": -1.601556,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465d7-2p",
+      "layerId": "girl-leg-r-foot",
+      "imageId": "girl-leg-r-foot",
+      "boneId": "right-foot",
+      "bindOffset": {
+        "x": -437.47076555366175,
+        "y": 392.5785742079108,
+        "rotation": -1.603043,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465d8-2q",
+      "layerId": "girl-leg-l-thigh-ink",
+      "imageId": "girl-leg-l-thigh-ink",
+      "boneId": "left-leg",
+      "bindOffset": {
+        "x": -309.79844354865145,
+        "y": 411.907628934975,
+        "rotation": -1.550799,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465da-2r",
+      "layerId": "girl-leg-l-shin-ink",
+      "imageId": "girl-leg-l-shin-ink",
+      "boneId": "left-shin",
+      "bindOffset": {
+        "x": -393.72476277337483,
+        "y": 407.6940542974337,
+        "rotation": -1.540037,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465de-2s",
+      "layerId": "girl-leg-l-foot-ink",
+      "imageId": "girl-leg-l-foot-ink",
+      "boneId": "left-foot",
+      "bindOffset": {
+        "x": -463.2634921015412,
+        "y": 407.0056317175826,
+        "rotation": -1.53855,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465df-2t",
+      "layerId": "girl-leg-l-thigh",
+      "imageId": "girl-leg-l-thigh",
+      "boneId": "left-leg",
+      "bindOffset": {
+        "x": -309.79844354865145,
+        "y": 411.907628934975,
+        "rotation": -1.550799,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465dg-2u",
+      "layerId": "girl-leg-l-shin",
+      "imageId": "girl-leg-l-shin",
+      "boneId": "left-shin",
+      "bindOffset": {
+        "x": -393.72476277337483,
+        "y": 407.6940542974337,
+        "rotation": -1.540037,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465dh-2v",
+      "layerId": "girl-leg-l-foot",
+      "imageId": "girl-leg-l-foot",
+      "boneId": "left-foot",
+      "bindOffset": {
+        "x": -463.2634921015412,
+        "y": 407.0056317175826,
+        "rotation": -1.53855,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465di-2w",
+      "layerId": "girl-skirt",
+      "imageId": "girl-skirt",
+      "boneId": "root",
+      "bindOffset": {
+        "x": -400,
+        "y": -301.5,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465e2-2x",
+      "layerId": "girl-neck",
+      "imageId": "girl-neck",
+      "boneId": "neck",
+      "bindOffset": {
+        "x": 167.40986928202528,
+        "y": -400.0000985286399,
+        "rotation": 1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465e4-2y",
+      "layerId": "girl-torso",
+      "imageId": "girl-torso",
+      "boneId": "spine",
+      "bindOffset": {
+        "x": 301.4998692820253,
+        "y": -400.0000985286399,
+        "rotation": 1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465e5-2z",
+      "layerId": "girl-necklace",
+      "imageId": "girl-necklace",
+      "boneId": "spine",
+      "bindOffset": {
+        "x": 301.4998692820253,
+        "y": -400.0000985286399,
+        "rotation": 1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465e5-30",
+      "layerId": "girl-arm-r-upper-ink",
+      "imageId": "girl-arm-r-upper-ink",
+      "boneId": "right-arm",
+      "bindOffset": {
+        "x": -147.71036171107727,
+        "y": 376.48216634418225,
+        "rotation": -1.6939790000000001,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465e7-31",
+      "layerId": "girl-arm-r-fore-ink",
+      "imageId": "girl-arm-r-fore-ink",
+      "boneId": "right-forearm",
+      "bindOffset": {
+        "x": -200.24920801040417,
+        "y": 378.3748801309741,
+        "rotation": -1.703348,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465eb-33",
+      "layerId": "girl-arm-r-upper",
+      "imageId": "girl-arm-r-upper",
+      "boneId": "right-arm",
+      "bindOffset": {
+        "x": -147.71036171107727,
+        "y": 376.48216634418225,
+        "rotation": -1.6939790000000001,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465ed-34",
+      "layerId": "girl-arm-r-fore",
+      "imageId": "girl-arm-r-fore",
+      "boneId": "right-forearm",
+      "bindOffset": {
+        "x": -200.24920801040417,
+        "y": 378.3748801309741,
+        "rotation": -1.703348,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465eh-36",
+      "layerId": "girl-arm-r-sleeve",
+      "imageId": "girl-arm-r-sleeve",
+      "boneId": "right-arm",
+      "bindOffset": {
+        "x": -147.71036171107727,
+        "y": 376.48216634418225,
+        "rotation": -1.6939790000000001,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465eh-37",
+      "layerId": "girl-arm-l-upper-ink",
+      "imageId": "girl-arm-l-upper-ink",
+      "boneId": "left-arm",
+      "bindOffset": {
+        "x": -246.00735957571897,
+        "y": 417.4560684821684,
+        "rotation": -1.4476139999999997,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465ei-38",
+      "layerId": "girl-arm-l-fore-ink",
+      "imageId": "girl-arm-l-fore-ink",
+      "boneId": "left-forearm",
+      "bindOffset": {
+        "x": -305.98019024269746,
+        "y": 414.6075786312469,
+        "rotation": -1.4382449999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465ej-3a",
+      "layerId": "girl-arm-l-upper",
+      "imageId": "girl-arm-l-upper",
+      "boneId": "left-arm",
+      "bindOffset": {
+        "x": -246.00735957571897,
+        "y": 417.4560684821684,
+        "rotation": -1.4476139999999997,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465ej-3b",
+      "layerId": "girl-arm-l-fore",
+      "imageId": "girl-arm-l-fore",
+      "boneId": "left-forearm",
+      "bindOffset": {
+        "x": -305.98019024269746,
+        "y": 414.6075786312469,
+        "rotation": -1.4382449999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465ek-3d",
+      "layerId": "girl-arm-l-sleeve",
+      "imageId": "girl-arm-l-sleeve",
+      "boneId": "left-arm",
+      "bindOffset": {
+        "x": -246.00735957571897,
+        "y": 417.4560684821684,
+        "rotation": -1.4476139999999997,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465el-3e",
+      "layerId": "girl-head",
+      "imageId": "girl-head",
+      "boneId": "head",
+      "bindOffset": {
+        "x": 147.79986928202527,
+        "y": -400.0000985286399,
+        "rotation": 1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465el-3f",
+      "layerId": "girl-face",
+      "imageId": "girl-face",
+      "boneId": "head",
+      "bindOffset": {
+        "x": 147.79986928202527,
+        "y": -400.0000985286399,
+        "rotation": 1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mvy465em-3g",
+      "layerId": "girl-hair-front",
+      "imageId": "girl-hair-front",
+      "boneId": "head",
+      "bindOffset": {
+        "x": 147.79986928202527,
+        "y": -400.0000985286399,
+        "rotation": 1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbej-2z",
+      "layerId": "girl-arm-r-palm-ink",
+      "imageId": "girl-arm-r-palm-ink",
+      "boneId": "right-hand",
+      "bindOffset": {
+        "x": -288.2504156476472,
+        "y": 343.28989350860326,
+        "rotation": -1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbem-31",
+      "layerId": "girl-arm-r-thumb-1-ink",
+      "imageId": "girl-arm-r-thumb-1-ink",
+      "boneId": "right-thumb-1",
+      "bindOffset": {
+        "x": -412.8175130394163,
+        "y": 198.92570268411242,
+        "rotation": -1.151869,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utben-33",
+      "layerId": "girl-arm-r-thumb-2-ink",
+      "imageId": "girl-arm-r-thumb-2-ink",
+      "boneId": "right-thumb-2",
+      "bindOffset": {
+        "x": -452.88774821619995,
+        "y": 107.29374328208252,
+        "rotation": -0.942867,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbeo-35",
+      "layerId": "girl-arm-r-pinky-1-ink",
+      "imageId": "girl-arm-r-pinky-1-ink",
+      "boneId": "right-pinky-1",
+      "bindOffset": {
+        "x": -223.4958445713355,
+        "y": 398.19554936852126,
+        "rotation": -1.797654,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbep-37",
+      "layerId": "girl-arm-r-pinky-2-ink",
+      "imageId": "girl-arm-r-pinky-2-ink",
+      "boneId": "right-pinky-2",
+      "bindOffset": {
+        "x": -319.1899950577198,
+        "y": 330.9233029814838,
+        "rotation": -1.553817,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbeq-39",
+      "layerId": "girl-arm-r-pinky-1",
+      "imageId": "girl-arm-r-pinky-1",
+      "boneId": "right-pinky-1",
+      "bindOffset": {
+        "x": -223.4958445713355,
+        "y": 398.19554936852126,
+        "rotation": -1.797654,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utber-3b",
+      "layerId": "girl-arm-r-pinky-2",
+      "imageId": "girl-arm-r-pinky-2",
+      "boneId": "right-pinky-2",
+      "bindOffset": {
+        "x": -319.1899950577198,
+        "y": 330.9233029814838,
+        "rotation": -1.553817,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbes-3d",
+      "layerId": "girl-arm-r-ring-1-ink",
+      "imageId": "girl-arm-r-ring-1-ink",
+      "boneId": "right-ring-1",
+      "bindOffset": {
+        "x": -271.86900006416477,
+        "y": 371.59085603657053,
+        "rotation": -1.67541,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbet-3f",
+      "layerId": "girl-arm-r-ring-2-ink",
+      "imageId": "girl-arm-r-ring-2-ink",
+      "boneId": "right-ring-2",
+      "bindOffset": {
+        "x": -361.28488210075267,
+        "y": 293.00264807736,
+        "rotation": -1.431461,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbeu-3h",
+      "layerId": "girl-arm-r-ring-1",
+      "imageId": "girl-arm-r-ring-1",
+      "boneId": "right-ring-1",
+      "bindOffset": {
+        "x": -271.86900006416477,
+        "y": 371.59085603657053,
+        "rotation": -1.67541,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbev-3j",
+      "layerId": "girl-arm-r-ring-2",
+      "imageId": "girl-arm-r-ring-2",
+      "boneId": "right-ring-2",
+      "bindOffset": {
+        "x": -361.28488210075267,
+        "y": 293.00264807736,
+        "rotation": -1.431461,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbew-3l",
+      "layerId": "girl-arm-r-middle-1-ink",
+      "imageId": "girl-arm-r-middle-1-ink",
+      "boneId": "right-middle-1",
+      "bindOffset": {
+        "x": -316.0390237891984,
+        "y": 339.0672770342261,
+        "rotation": -1.5530730000000001,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbez-3n",
+      "layerId": "girl-arm-r-middle-2-ink",
+      "imageId": "girl-arm-r-middle-2-ink",
+      "boneId": "right-middle-2",
+      "bindOffset": {
+        "x": -397.04604875887804,
+        "y": 250.61198135387997,
+        "rotation": -1.3092030000000001,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbez-3p",
+      "layerId": "girl-arm-r-middle-1",
+      "imageId": "girl-arm-r-middle-1",
+      "boneId": "right-middle-1",
+      "bindOffset": {
+        "x": -316.0390237891984,
+        "y": 339.0672770342261,
+        "rotation": -1.5530730000000001,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbf1-3r",
+      "layerId": "girl-arm-r-middle-2",
+      "imageId": "girl-arm-r-middle-2",
+      "boneId": "right-middle-2",
+      "bindOffset": {
+        "x": -397.04604875887804,
+        "y": 250.61198135387997,
+        "rotation": -1.3092030000000001,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbf3-3t",
+      "layerId": "girl-arm-r-index-1-ink",
+      "imageId": "girl-arm-r-index-1-ink",
+      "boneId": "right-index-1",
+      "bindOffset": {
+        "x": -359.6275054130548,
+        "y": 295.3736109125503,
+        "rotation": -1.413507,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbf4-3v",
+      "layerId": "girl-arm-r-index-2-ink",
+      "imageId": "girl-arm-r-index-2-ink",
+      "boneId": "right-index-2",
+      "bindOffset": {
+        "x": -427.9548017363757,
+        "y": 198.02022592139593,
+        "rotation": -1.169967,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbf5-3x",
+      "layerId": "girl-arm-r-index-1",
+      "imageId": "girl-arm-r-index-1",
+      "boneId": "right-index-1",
+      "bindOffset": {
+        "x": -359.6275054130548,
+        "y": 295.3736109125503,
+        "rotation": -1.413507,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbf6-3z",
+      "layerId": "girl-arm-r-index-2",
+      "imageId": "girl-arm-r-index-2",
+      "boneId": "right-index-2",
+      "bindOffset": {
+        "x": -427.9548017363757,
+        "y": 198.02022592139593,
+        "rotation": -1.169967,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbf8-41",
+      "layerId": "girl-arm-r-palm",
+      "imageId": "girl-arm-r-palm",
+      "boneId": "right-hand",
+      "bindOffset": {
+        "x": -288.2504156476472,
+        "y": 343.28989350860326,
+        "rotation": -1.570796,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbf9-43",
+      "layerId": "girl-arm-r-thumb-1",
+      "imageId": "girl-arm-r-thumb-1",
+      "boneId": "right-thumb-1",
+      "bindOffset": {
+        "x": -412.8175130394163,
+        "y": 198.92570268411242,
+        "rotation": -1.151869,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfa-45",
+      "layerId": "girl-arm-r-thumb-2",
+      "imageId": "girl-arm-r-thumb-2",
+      "boneId": "right-thumb-2",
+      "bindOffset": {
+        "x": -452.88774821619995,
+        "y": 107.29374328208252,
+        "rotation": -0.942867,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfb-47",
+      "layerId": "girl-arm-l-palm-ink",
+      "imageId": "girl-arm-l-palm-ink",
+      "boneId": "left-hand",
+      "bindOffset": {
+        "x": -288.25002932321365,
+        "y": 456.7102443090309,
+        "rotation": -1.5707969999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfc-49",
+      "layerId": "girl-arm-l-thumb-1-ink",
+      "imageId": "girl-arm-l-thumb-1-ink",
+      "boneId": "left-thumb-1",
+      "bindOffset": {
+        "x": -87.3927247953645,
+        "y": 531.8950193159532,
+        "rotation": -1.9897239999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfe-4b",
+      "layerId": "girl-arm-l-thumb-2-ink",
+      "imageId": "girl-arm-l-thumb-2-ink",
+      "boneId": "left-thumb-2",
+      "bindOffset": {
+        "x": 17.08870196797821,
+        "y": 540.1028560144088,
+        "rotation": -2.1987259999999997,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbff-4d",
+      "layerId": "girl-arm-l-pinky-1-ink",
+      "imageId": "girl-arm-l-pinky-1-ink",
+      "boneId": "left-pinky-1",
+      "bindOffset": {
+        "x": -403.4292138955687,
+        "y": 381.30698629894664,
+        "rotation": -1.3439389999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfh-4f",
+      "layerId": "girl-arm-l-pinky-2-ink",
+      "imageId": "girl-arm-l-pinky-2-ink",
+      "boneId": "left-pinky-2",
+      "bindOffset": {
+        "x": -305.60705908173463,
+        "y": 468.9615164510738,
+        "rotation": -1.5877759999999999,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfi-4h",
+      "layerId": "girl-arm-l-pinky-1",
+      "imageId": "girl-arm-l-pinky-1",
+      "boneId": "left-pinky-1",
+      "bindOffset": {
+        "x": -403.4292138955687,
+        "y": 381.30698629894664,
+        "rotation": -1.3439389999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfk-4j",
+      "layerId": "girl-arm-l-pinky-2",
+      "imageId": "girl-arm-l-pinky-2",
+      "boneId": "left-pinky-2",
+      "bindOffset": {
+        "x": -305.60705908173463,
+        "y": 468.9615164510738,
+        "rotation": -1.5877759999999999,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfl-4l",
+      "layerId": "girl-arm-l-ring-1-ink",
+      "imageId": "girl-arm-l-ring-1-ink",
+      "boneId": "left-ring-1",
+      "bindOffset": {
+        "x": -355.4072597641746,
+        "y": 424.035676750438,
+        "rotation": -1.4661829999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfn-4n",
+      "layerId": "girl-arm-l-ring-2-ink",
+      "imageId": "girl-arm-l-ring-2-ink",
+      "boneId": "left-ring-2",
+      "bindOffset": {
+        "x": -250.17680821915803,
+        "y": 499.2442934924419,
+        "rotation": -1.7101319999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfo-4p",
+      "layerId": "girl-arm-l-ring-1",
+      "imageId": "girl-arm-l-ring-1",
+      "boneId": "left-ring-1",
+      "bindOffset": {
+        "x": -355.4072597641746,
+        "y": 424.035676750438,
+        "rotation": -1.4661829999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfq-4r",
+      "layerId": "girl-arm-l-ring-2",
+      "imageId": "girl-arm-l-ring-2",
+      "boneId": "left-ring-2",
+      "bindOffset": {
+        "x": -250.17680821915803,
+        "y": 499.2442934924419,
+        "rotation": -1.7101319999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfs-4t",
+      "layerId": "girl-arm-l-middle-1-ink",
+      "imageId": "girl-arm-l-middle-1-ink",
+      "boneId": "left-middle-1",
+      "bindOffset": {
+        "x": -301.8609773217802,
+        "y": 460.80721531238623,
+        "rotation": -1.5885199999999997,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfu-4v",
+      "layerId": "girl-arm-l-middle-2-ink",
+      "imageId": "girl-arm-l-middle-2-ink",
+      "boneId": "left-middle-2",
+      "bindOffset": {
+        "x": -190.14989250619806,
+        "y": 522.1714301116158,
+        "rotation": -1.8323899999999997,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbfw-4x",
+      "layerId": "girl-arm-l-middle-1",
+      "imageId": "girl-arm-l-middle-1",
+      "boneId": "left-middle-1",
+      "bindOffset": {
+        "x": -301.8609773217802,
+        "y": 460.80721531238623,
+        "rotation": -1.5885199999999997,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbg1-4z",
+      "layerId": "girl-arm-l-middle-2",
+      "imageId": "girl-arm-l-middle-2",
+      "boneId": "left-middle-2",
+      "bindOffset": {
+        "x": -190.14989250619806,
+        "y": 522.1714301116158,
+        "rotation": -1.8323899999999997,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbg5-51",
+      "layerId": "girl-arm-l-index-1-ink",
+      "imageId": "girl-arm-l-index-1-ink",
+      "boneId": "left-index-1",
+      "bindOffset": {
+        "x": -234.31410125248044,
+        "y": 494.75091803593864,
+        "rotation": -1.7280859999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbg6-53",
+      "layerId": "girl-arm-l-index-2-ink",
+      "imageId": "girl-arm-l-index-2-ink",
+      "boneId": "left-index-2",
+      "bindOffset": {
+        "x": -115.80897788043694,
+        "y": 538.5700300266991,
+        "rotation": -1.9716259999999999,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbg9-55",
+      "layerId": "girl-arm-l-index-1",
+      "imageId": "girl-arm-l-index-1",
+      "boneId": "left-index-1",
+      "bindOffset": {
+        "x": -234.31410125248044,
+        "y": 494.75091803593864,
+        "rotation": -1.7280859999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbga-57",
+      "layerId": "girl-arm-l-index-2",
+      "imageId": "girl-arm-l-index-2",
+      "boneId": "left-index-2",
+      "bindOffset": {
+        "x": -115.80897788043694,
+        "y": 538.5700300266991,
+        "rotation": -1.9716259999999999,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbgc-59",
+      "layerId": "girl-arm-l-palm",
+      "imageId": "girl-arm-l-palm",
+      "boneId": "left-hand",
+      "bindOffset": {
+        "x": -288.25002932321365,
+        "y": 456.7102443090309,
+        "rotation": -1.5707969999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbge-5b",
+      "layerId": "girl-arm-l-thumb-1",
+      "imageId": "girl-arm-l-thumb-1",
+      "boneId": "left-thumb-1",
+      "bindOffset": {
+        "x": -87.3927247953645,
+        "y": 531.8950193159532,
+        "rotation": -1.9897239999999998,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-mw7utbgf-5d",
+      "layerId": "girl-arm-l-thumb-2",
+      "imageId": "girl-arm-l-thumb-2",
+      "boneId": "left-thumb-2",
+      "bindOffset": {
+        "x": 17.08870196797821,
+        "y": 540.1028560144088,
+        "rotation": -2.1987259999999997,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    }
+  ],
+  "animations": [
+    {
+      "endFrame": 120,
+      "fps": 24,
+      "id": "main",
+      "name": "Main",
+      "startFrame": 0,
+      "tracks": []
+    }
+  ],
+  "smartActions": [],
+  "actionLibrary": [],
+  "controllers": [],
+  "controllerInstances": [],
+  "lipSyncTracks": [],
+  "stage2d": {
+    "enabled": false,
+    "cameraX": 0,
+    "cameraY": 0,
+    "zoom": 1,
+    "perspective": 0,
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "projection": "perspective"
+  },
+  "cameras": [],
+  "characterViews": [],
+  "motionPaths": [],
+  "facialProfiles": [],
+  "headCreators": [],
+  "constraints": [],
+  "dynamics": {
+    "enabled": false,
+    "startFrame": 0,
+    "endFrame": 120,
+    "fps": 24,
+    "substeps": 4,
+    "gravityX": 0,
+    "gravityY": 420,
+    "windX": 0,
+    "windY": 0,
+    "windNoise": 0,
+    "seed": 1,
+    "bones": [],
+    "bodies": [],
+    "meshes": [],
+    "emitters": []
+  },
+  "cameraProduction": {
+    "stageMode": false,
+    "liveControl": {
+      "enabled": false,
+      "source": "pointer",
+      "sensitivity": 1,
+      "smoothing": 0.8
+    },
+    "shake": {
+      "enabled": false,
+      "amplitude": 0,
+      "frequency": 12,
+      "rotation": 0,
+      "seed": 1
+    },
+    "bookmarks": [],
+    "transitionPresets": [
+      {
+        "id": "cut",
+        "name": "Hard cut",
+        "duration": 0,
+        "easing": "step",
+        "kind": "cut"
+      },
+      {
+        "id": "dissolve",
+        "name": "Dissolve 12f",
+        "duration": 12,
+        "easing": "smooth",
+        "kind": "dissolve"
+      },
+      {
+        "id": "push",
+        "name": "Push 18f",
+        "duration": 18,
+        "easing": "ease-in-out",
+        "kind": "push"
+      },
+      {
+        "id": "whip",
+        "name": "Whip 8f",
+        "duration": 8,
+        "easing": "overshoot",
+        "kind": "whip"
+      },
+      {
+        "id": "zoom",
+        "name": "Zoom 12f",
+        "duration": 12,
+        "easing": "ease-in-out",
+        "kind": "zoom"
+      }
+    ],
+    "cameraRigs": [],
+    "defaultTransitionPresetId": "cut"
+  },
+  "groups": [],
+  "smartActionFolders": [],
+  "cameraView": "preview",
+  "timeline": {
+    "currentFrame": 0,
+    "currentTime": 0,
+    "isPlaying": false,
+    "loop": true,
+    "fps": 24,
+    "startFrame": 0,
+    "endFrame": 120,
+    "activeAnimationId": "main"
+  },
+  "metadata": {
+    "characterType": "humanoid vector character",
+    "createdBy": "design-mcp",
+    "rigPreset": "full"
+  }
+}

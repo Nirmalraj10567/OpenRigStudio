@@ -76,3 +76,26 @@ test('HTTP transport rejects unauthorized remote-style requests', async () => {
     await rm(workspace, { recursive: true, force: true });
   }
 });
+
+test('HTTP transport accepts the bearer token from the query string', async () => {
+  const workspace = await mkdtemp(join(tmpdir(), 'character-studio-query-token-'));
+  const server = await createMcpHttpServer({ workspaceRoot: workspace, host: '127.0.0.1', port: 0, authToken: 'test-token' });
+  await server.listen();
+  try {
+    const base = server.url.replace(/\/mcp$/, '');
+    const denied = await jsonFetch(`${base}/mcp`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: {} }) });
+    assert.equal(denied.response.status, 401);
+
+    const allowed = await jsonFetch(`${base}/mcp?token=test-token`, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json, text/event-stream' }, body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'query-token', version: '1.0.0' } } }) });
+    assert.equal(allowed.response.status, 200);
+    assert.equal(allowed.body.result.serverInfo.name, 'character-studio-mcp-http');
+    assert.ok(allowed.response.headers.get('mcp-session-id'), 'query-token initialize must establish an MCP session');
+
+    const listed = await jsonFetch(`${base}/mcp?token=test-token`, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json, text/event-stream' }, body: JSON.stringify({ jsonrpc: '2.0', id: 2, method: 'tools/list' }) });
+    assert.equal(listed.response.status, 200);
+    assert.ok(listed.body.result.tools.length > 0);
+  } finally {
+    await server.close();
+    await rm(workspace, { recursive: true, force: true });
+  }
+});

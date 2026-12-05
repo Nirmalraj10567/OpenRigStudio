@@ -1,0 +1,1169 @@
+{
+  "schemaVersion": 1,
+  "id": "project-boy-riding-a-boat-in-a-mountain-river",
+  "name": "Boy Riding a Boat Through the Mountain River",
+  "canvas": {
+    "width": 960,
+    "height": 540,
+    "background": "#a9dff0"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "name": "Root",
+      "length": 84,
+      "parentId": null,
+      "local": {
+        "x": 430,
+        "y": 330,
+        "rotation": 0,
+        "scaleX": 0.8,
+        "scaleY": 0.8
+      },
+      "childrenIds": [
+        "head-bone",
+        "left-arm-bone",
+        "right-arm-bone",
+        "left-leg-bone",
+        "right-leg-bone"
+      ]
+    },
+    {
+      "id": "head-bone",
+      "name": "Head",
+      "length": 72,
+      "parentId": "root",
+      "local": {
+        "x": 0,
+        "y": -110,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "left-arm-bone",
+      "name": "Left Arm",
+      "length": 120,
+      "parentId": "root",
+      "local": {
+        "x": -52,
+        "y": -32,
+        "rotation": 1.95,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "right-arm-bone",
+      "name": "Right Arm",
+      "length": 120,
+      "parentId": "root",
+      "local": {
+        "x": 52,
+        "y": -32,
+        "rotation": 1.18,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "left-leg-bone",
+      "name": "Left Leg",
+      "length": 77,
+      "parentId": "root",
+      "local": {
+        "x": -28,
+        "y": 55,
+        "rotation": 2.85,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "right-leg-bone",
+      "name": "Right Leg",
+      "length": 77,
+      "parentId": "root",
+      "local": {
+        "x": 28,
+        "y": 55,
+        "rotation": 2.35,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    }
+  ],
+  "layers": [
+    {
+      "id": "character-ground",
+      "name": "Ground",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": true,
+      "zIndex": 3,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "ground",
+          "kind": "rect",
+          "x": 0,
+          "y": 438,
+          "width": 800,
+          "height": 82,
+          "fill": "#1d3441"
+        },
+        {
+          "id": "ground-edge",
+          "kind": "rect",
+          "x": 0,
+          "y": 438,
+          "width": 800,
+          "height": 4,
+          "fill": "#8ae6d0"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-shadow",
+      "name": "Character shadow",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": true,
+      "zIndex": 4,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "shadow",
+          "kind": "ellipse",
+          "x": 400,
+          "y": 438,
+          "radiusX": 96,
+          "radiusY": 12,
+          "fill": "#000000",
+          "opacity": 0.3
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-left-leg",
+      "name": "Left leg",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 0.55,
+        "scaleY": 0.55
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 6,
+      "boundBoneId": "left-leg-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "left-leg",
+          "kind": "rect",
+          "x": -14,
+          "y": 0,
+          "width": 28,
+          "height": 80,
+          "fill": "#426a82"
+        },
+        {
+          "id": "left-shoe",
+          "kind": "ellipse",
+          "x": -10,
+          "y": 77,
+          "radiusX": 38,
+          "radiusY": 13,
+          "fill": "#f2b84b"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-right-leg",
+      "name": "Right leg",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 0.55,
+        "scaleY": 0.55
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 7,
+      "boundBoneId": "right-leg-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "right-leg",
+          "kind": "rect",
+          "x": -14,
+          "y": 0,
+          "width": 28,
+          "height": 80,
+          "fill": "#426a82"
+        },
+        {
+          "id": "right-shoe",
+          "kind": "ellipse",
+          "x": 10,
+          "y": 77,
+          "radiusX": 38,
+          "radiusY": 13,
+          "fill": "#f2b84b"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-body",
+      "name": "Body",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 0.7,
+        "scaleY": 0.7
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 8,
+      "boundBoneId": "root",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "torso",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 104,
+          "radiusY": 112,
+          "fill": "#2b82c9",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "chest",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 12,
+          "radiusX": 52,
+          "radiusY": 40,
+          "fill": "#f2b84b",
+          "opacity": 0.9
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-left-arm",
+      "name": "Left arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 0.55,
+        "scaleY": 0.55
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 9,
+      "boundBoneId": "left-arm-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "left-arm",
+          "kind": "rect",
+          "x": -15,
+          "y": 0,
+          "width": 30,
+          "height": 118,
+          "fill": "#2b82c9",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "left-hand",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 120,
+          "radiusX": 22,
+          "radiusY": 17,
+          "fill": "#f2b84b"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-right-arm",
+      "name": "Right arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 0.55,
+        "scaleY": 0.55
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 10,
+      "boundBoneId": "right-arm-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "right-arm",
+          "kind": "rect",
+          "x": -15,
+          "y": 0,
+          "width": 30,
+          "height": 118,
+          "fill": "#2b82c9",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "right-hand",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 120,
+          "radiusX": 22,
+          "radiusY": 17,
+          "fill": "#f2b84b"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-head",
+      "name": "Head",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 0.62,
+        "scaleY": 0.62
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 11,
+      "boundBoneId": "head-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "head",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -56,
+          "radiusX": 96,
+          "radiusY": 82,
+          "fill": "#2b82c9",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "ear-left",
+          "kind": "ellipse",
+          "x": -96,
+          "y": -56,
+          "radiusX": 20,
+          "radiusY": 30,
+          "fill": "#f2b84b"
+        },
+        {
+          "id": "ear-right",
+          "kind": "ellipse",
+          "x": 96,
+          "y": -56,
+          "radiusX": 20,
+          "radiusY": 30,
+          "fill": "#f2b84b"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-face",
+      "name": "Face",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 0.62,
+        "scaleY": 0.62
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 12,
+      "boundBoneId": "head-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "left-eye",
+          "kind": "ellipse",
+          "x": -35,
+          "y": -66,
+          "radiusX": 16,
+          "radiusY": 22,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "right-eye",
+          "kind": "ellipse",
+          "x": 35,
+          "y": -66,
+          "radiusX": 16,
+          "radiusY": 22,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "left-pupil",
+          "kind": "ellipse",
+          "x": -32,
+          "y": -62,
+          "radiusX": 7,
+          "radiusY": 11,
+          "fill": "#162431"
+        },
+        {
+          "id": "right-pupil",
+          "kind": "ellipse",
+          "x": 38,
+          "y": -62,
+          "radiusX": 7,
+          "radiusY": 11,
+          "fill": "#162431"
+        },
+        {
+          "id": "smile",
+          "kind": "path",
+          "d": "M -35 -19 Q 0 11 35 -19",
+          "fill": "none",
+          "stroke": "#162431",
+          "strokeWidth": 7
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "far-mountains",
+      "name": "Far blue mountains",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 0,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "far-mtn-left",
+          "kind": "path",
+          "d": "M 0 280 L 120 85 L 235 220 L 330 100 L 475 260 Z",
+          "fill": "#91b9c9"
+        },
+        {
+          "id": "far-mtn-right",
+          "kind": "path",
+          "d": "M 310 260 L 475 68 L 620 220 L 755 90 L 960 275 Z",
+          "fill": "#91b9c9"
+        },
+        {
+          "id": "snow-left",
+          "kind": "path",
+          "d": "M 84 143 L 120 85 L 154 126 L 128 117 L 116 138 L 102 125 Z",
+          "fill": "#eefaff"
+        },
+        {
+          "id": "snow-mid",
+          "kind": "path",
+          "d": "M 424 128 L 475 68 L 523 134 L 490 119 L 474 103 L 455 127 Z",
+          "fill": "#eefaff"
+        },
+        {
+          "id": "snow-right",
+          "kind": "path",
+          "d": "M 708 143 L 755 90 L 797 145 L 768 126 L 751 111 L 736 137 Z",
+          "fill": "#eefaff"
+        }
+      ]
+    },
+    {
+      "id": "near-mountains",
+      "name": "Forest mountain slopes",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 1,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "slope-left",
+          "kind": "path",
+          "d": "M 0 330 L 80 215 L 150 280 L 235 190 L 340 340 Z",
+          "fill": "#467f79"
+        },
+        {
+          "id": "slope-right",
+          "kind": "path",
+          "d": "M 575 340 L 700 205 L 770 275 L 855 190 L 960 320 L 960 405 L 575 405 Z",
+          "fill": "#467f79"
+        },
+        {
+          "id": "tree1",
+          "kind": "path",
+          "d": "M 45 334 L 65 280 L 84 334 Z",
+          "fill": "#245d51"
+        },
+        {
+          "id": "tree2",
+          "kind": "path",
+          "d": "M 90 338 L 112 276 L 133 338 Z",
+          "fill": "#245d51"
+        },
+        {
+          "id": "tree3",
+          "kind": "path",
+          "d": "M 820 333 L 845 268 L 870 333 Z",
+          "fill": "#245d51"
+        },
+        {
+          "id": "tree4",
+          "kind": "path",
+          "d": "M 880 336 L 903 279 L 926 336 Z",
+          "fill": "#245d51"
+        }
+      ]
+    },
+    {
+      "id": "river-water",
+      "name": "Blue river",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 2,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "river",
+          "kind": "path",
+          "d": "M 0 310 Q 200 286 365 334 Q 570 388 760 330 Q 850 310 960 325 L 960 540 L 0 540 Z",
+          "fill": "#258eb5"
+        },
+        {
+          "id": "river-glint-1",
+          "kind": "path",
+          "d": "M 22 374 Q 82 360 142 374",
+          "fill": "none",
+          "stroke": "#b4f4f5",
+          "strokeWidth": 4
+        },
+        {
+          "id": "river-glint-2",
+          "kind": "path",
+          "d": "M 250 408 Q 310 393 372 408",
+          "fill": "none",
+          "stroke": "#b4f4f5",
+          "strokeWidth": 4
+        },
+        {
+          "id": "river-glint-3",
+          "kind": "path",
+          "d": "M 700 383 Q 760 368 820 383",
+          "fill": "none",
+          "stroke": "#b4f4f5",
+          "strokeWidth": 4
+        },
+        {
+          "id": "river-glint-4",
+          "kind": "path",
+          "d": "M 560 455 Q 620 440 677 455",
+          "fill": "none",
+          "stroke": "#b4f4f5",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "boat",
+      "name": "Wooden boat",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 5,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "boat-hull",
+          "kind": "path",
+          "d": "M 250 360 Q 420 394 610 360 L 566 416 Q 424 447 292 416 Z",
+          "fill": "#8f4b2d",
+          "stroke": "#f3c078",
+          "strokeWidth": 5
+        },
+        {
+          "id": "boat-inner",
+          "kind": "path",
+          "d": "M 295 369 Q 425 390 568 369 L 548 389 Q 420 409 315 389 Z",
+          "fill": "#d99b59"
+        },
+        {
+          "id": "boat-rim",
+          "kind": "path",
+          "d": "M 250 360 Q 420 394 610 360",
+          "fill": "none",
+          "stroke": "#f7d49a",
+          "strokeWidth": 7
+        },
+        {
+          "id": "boat-seat",
+          "kind": "rect",
+          "x": 390,
+          "y": 365,
+          "width": 80,
+          "height": 12,
+          "fill": "#6f3925"
+        },
+        {
+          "id": "wake-left",
+          "kind": "path",
+          "d": "M 236 389 Q 210 403 198 417",
+          "fill": "none",
+          "stroke": "#c4f5f2",
+          "strokeWidth": 5
+        },
+        {
+          "id": "wake-right",
+          "kind": "path",
+          "d": "M 622 389 Q 652 405 665 420",
+          "fill": "none",
+          "stroke": "#c4f5f2",
+          "strokeWidth": 5
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "id": "binding-character-left-leg",
+      "layerId": "character-left-leg",
+      "imageId": "character-left-leg",
+      "boneId": "left-leg-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-right-leg",
+      "layerId": "character-right-leg",
+      "imageId": "character-right-leg",
+      "boneId": "right-leg-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-body",
+      "layerId": "character-body",
+      "imageId": "character-body",
+      "boneId": "root",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-left-arm",
+      "layerId": "character-left-arm",
+      "imageId": "character-left-arm",
+      "boneId": "left-arm-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-right-arm",
+      "layerId": "character-right-arm",
+      "imageId": "character-right-arm",
+      "boneId": "right-arm-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-head",
+      "layerId": "character-head",
+      "imageId": "character-head",
+      "boneId": "head-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-face",
+      "layerId": "character-face",
+      "imageId": "character-face",
+      "boneId": "head-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    }
+  ],
+  "animations": [
+    {
+      "id": "boat-ride",
+      "name": "Gentle Boat Ride",
+      "fps": 24,
+      "startFrame": 0,
+      "endFrame": 191,
+      "tracks": [
+        {
+          "id": "track-root-transform-0",
+          "targetId": "root",
+          "property": "transform",
+          "keyframes": [
+            {
+              "id": "key-mvhgdrzc-17",
+              "frame": 0,
+              "value": {
+                "x": 390,
+                "y": 330,
+                "rotation": 0,
+                "scaleX": 0.8,
+                "scaleY": 0.8
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "key-mvhgdrzc-18",
+              "frame": 48,
+              "value": {
+                "x": 430,
+                "y": 325,
+                "rotation": 0.025,
+                "scaleX": 0.8,
+                "scaleY": 0.8
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "key-mvhgdrzc-19",
+              "frame": 96,
+              "value": {
+                "x": 470,
+                "y": 331,
+                "rotation": -0.02,
+                "scaleX": 0.8,
+                "scaleY": 0.8
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "key-mvhgdrzc-1a",
+              "frame": 144,
+              "value": {
+                "x": 430,
+                "y": 326,
+                "rotation": 0.025,
+                "scaleX": 0.8,
+                "scaleY": 0.8
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "key-mvhgdrzc-1b",
+              "frame": 191,
+              "value": {
+                "x": 390,
+                "y": 330,
+                "rotation": 0,
+                "scaleX": 0.8,
+                "scaleY": 0.8
+              },
+              "easing": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "track-boat-transform-1",
+          "targetId": "boat",
+          "property": "transform",
+          "keyframes": [
+            {
+              "id": "key-mvhg5p0s-o",
+              "frame": 0,
+              "value": {
+                "x": -30,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "key-mvhg5p0s-p",
+              "frame": 48,
+              "value": {
+                "x": 0,
+                "y": -5,
+                "rotation": -0.015,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "key-mvhg5p0s-q",
+              "frame": 96,
+              "value": {
+                "x": 30,
+                "y": 1,
+                "rotation": 0.02,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "key-mvhg5p0s-r",
+              "frame": 144,
+              "value": {
+                "x": 0,
+                "y": -4,
+                "rotation": -0.015,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "key-mvhg5p0s-s",
+              "frame": 191,
+              "value": {
+                "x": -30,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "track-river-water-transform-2",
+          "targetId": "river-water",
+          "property": "transform",
+          "keyframes": [
+            {
+              "id": "key-mvhg5p0t-t",
+              "frame": 0,
+              "value": {
+                "x": 0,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "linear"
+            },
+            {
+              "id": "key-mvhg5p0t-u",
+              "frame": 191,
+              "value": {
+                "x": -100,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "track-far-mountains-transform-3",
+          "targetId": "far-mountains",
+          "property": "transform",
+          "keyframes": [
+            {
+              "id": "key-mvhg5p0t-v",
+              "frame": 0,
+              "value": {
+                "x": 0,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "linear"
+            },
+            {
+              "id": "key-mvhg5p0t-w",
+              "frame": 191,
+              "value": {
+                "x": -18,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "linear"
+            }
+          ]
+        },
+        {
+          "id": "track-near-mountains-transform-4",
+          "targetId": "near-mountains",
+          "property": "transform",
+          "keyframes": [
+            {
+              "id": "key-mvhg5p0u-x",
+              "frame": 0,
+              "value": {
+                "x": 0,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "linear"
+            },
+            {
+              "id": "key-mvhg5p0u-y",
+              "frame": 191,
+              "value": {
+                "x": -38,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "linear"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "smartActions": [],
+  "actionLibrary": [],
+  "controllers": [],
+  "controllerInstances": [],
+  "lipSyncTracks": [],
+  "stage2d": {
+    "enabled": false,
+    "cameraX": 0,
+    "cameraY": 0,
+    "zoom": 1,
+    "perspective": 0,
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "projection": "perspective"
+  },
+  "cameras": [],
+  "characterViews": [],
+  "motionPaths": [],
+  "facialProfiles": [],
+  "headCreators": [],
+  "constraints": [],
+  "dynamics": {
+    "enabled": false,
+    "startFrame": 0,
+    "endFrame": 120,
+    "fps": 24,
+    "substeps": 4,
+    "gravityX": 0,
+    "gravityY": 420,
+    "windX": 0,
+    "windY": 0,
+    "windNoise": 0,
+    "seed": 1,
+    "bones": [],
+    "bodies": [],
+    "meshes": [],
+    "emitters": []
+  },
+  "cameraProduction": {
+    "stageMode": false,
+    "liveControl": {
+      "enabled": false,
+      "source": "pointer",
+      "sensitivity": 1,
+      "smoothing": 0.8
+    },
+    "shake": {
+      "enabled": false,
+      "amplitude": 0,
+      "frequency": 12,
+      "rotation": 0,
+      "seed": 1
+    },
+    "bookmarks": [],
+    "transitionPresets": [
+      {
+        "id": "cut",
+        "name": "Hard cut",
+        "duration": 0,
+        "easing": "step",
+        "kind": "cut"
+      },
+      {
+        "id": "dissolve",
+        "name": "Dissolve 12f",
+        "duration": 12,
+        "easing": "smooth",
+        "kind": "dissolve"
+      },
+      {
+        "id": "push",
+        "name": "Push 18f",
+        "duration": 18,
+        "easing": "ease-in-out",
+        "kind": "push"
+      },
+      {
+        "id": "whip",
+        "name": "Whip 8f",
+        "duration": 8,
+        "easing": "overshoot",
+        "kind": "whip"
+      },
+      {
+        "id": "zoom",
+        "name": "Zoom 12f",
+        "duration": 12,
+        "easing": "ease-in-out",
+        "kind": "zoom"
+      }
+    ],
+    "cameraRigs": [],
+    "defaultTransitionPresetId": "cut"
+  },
+  "groups": [],
+  "smartActionFolders": [],
+  "cameraView": "preview",
+  "timeline": {
+    "currentFrame": 0,
+    "currentTime": 0,
+    "isPlaying": false,
+    "loop": true,
+    "fps": 24,
+    "startFrame": 0,
+    "endFrame": 191,
+    "activeAnimationId": "boat-ride"
+  },
+  "metadata": {
+    "createdBy": "character-studio-mcp",
+    "characterType": "rigid-bound vector character"
+  }
+}

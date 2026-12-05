@@ -1,0 +1,1148 @@
+{
+  "schemaVersion": 1,
+  "id": "project-small-fish-swims-and-big-fish-eats-it",
+  "name": "Underwater: Little Fish Meets a Giant Predator",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "background": "#087eaa"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "name": "Root",
+      "length": 84,
+      "parentId": null,
+      "local": {
+        "x": 310,
+        "y": 330,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": [
+        "head-bone",
+        "left-arm-bone",
+        "right-arm-bone",
+        "left-leg-bone",
+        "right-leg-bone"
+      ]
+    },
+    {
+      "id": "head-bone",
+      "name": "Head",
+      "length": 72,
+      "parentId": "root",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "left-arm-bone",
+      "name": "Left Arm",
+      "length": 120,
+      "parentId": "root",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "right-arm-bone",
+      "name": "Right Arm",
+      "length": 120,
+      "parentId": "root",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "left-leg-bone",
+      "name": "Left Leg",
+      "length": 77,
+      "parentId": "root",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "right-leg-bone",
+      "name": "Right Leg",
+      "length": 77,
+      "parentId": "root",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    }
+  ],
+  "layers": [
+    {
+      "id": "character-ground",
+      "name": "Ocean floor and sand",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": true,
+      "zIndex": 0,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "sand-bed",
+          "kind": "rect",
+          "x": 0,
+          "y": 640,
+          "width": 1280,
+          "height": 80,
+          "fill": "#d8b36a"
+        },
+        {
+          "id": "sand-top",
+          "kind": "rect",
+          "x": 0,
+          "y": 640,
+          "width": 1280,
+          "height": 5,
+          "fill": "#ffe4a1"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-shadow",
+      "name": "Seaweed and bubbles",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": true,
+      "zIndex": 1,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "seaweed1",
+          "kind": "path",
+          "d": "M 90 650 Q 55 580 95 520 Q 45 470 78 420",
+          "fill": "none",
+          "stroke": "#21b573",
+          "strokeWidth": 18
+        },
+        {
+          "id": "seaweed2",
+          "kind": "path",
+          "d": "M 140 650 Q 175 580 140 535 Q 190 480 166 445",
+          "fill": "none",
+          "stroke": "#42d392",
+          "strokeWidth": 13
+        },
+        {
+          "id": "seaweed3",
+          "kind": "path",
+          "d": "M 1160 650 Q 1120 590 1165 530 Q 1120 485 1148 430",
+          "fill": "none",
+          "stroke": "#21b573",
+          "strokeWidth": 18
+        },
+        {
+          "id": "bubble1",
+          "kind": "ellipse",
+          "x": 220,
+          "y": 270,
+          "radiusX": 8,
+          "radiusY": 8,
+          "fill": "#b9f5ff",
+          "opacity": 0.7
+        },
+        {
+          "id": "bubble2",
+          "kind": "ellipse",
+          "x": 245,
+          "y": 220,
+          "radiusX": 5,
+          "radiusY": 5,
+          "fill": "#b9f5ff",
+          "opacity": 0.7
+        },
+        {
+          "id": "bubble3",
+          "kind": "ellipse",
+          "x": 1010,
+          "y": 330,
+          "radiusX": 7,
+          "radiusY": 7,
+          "fill": "#b9f5ff",
+          "opacity": 0.65
+        },
+        {
+          "id": "bubble4",
+          "kind": "ellipse",
+          "x": 1040,
+          "y": 280,
+          "radiusX": 4,
+          "radiusY": 4,
+          "fill": "#b9f5ff",
+          "opacity": 0.7
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-left-leg",
+      "name": "Small fish fins",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 11,
+      "boundBoneId": "left-leg-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "small-tail",
+          "kind": "path",
+          "d": "M 0 0 L -55 -35 L -48 0 L -55 35 Z",
+          "fill": "#ffbd59",
+          "stroke": "#fff0be",
+          "strokeWidth": 3
+        },
+        {
+          "id": "small-fin-top",
+          "kind": "path",
+          "d": "M -4 -12 L 8 -48 L 38 -20 Z",
+          "fill": "#ff9b45"
+        },
+        {
+          "id": "small-fin-bottom",
+          "kind": "path",
+          "d": "M -4 12 L 8 40 L 35 20 Z",
+          "fill": "#ff9b45"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-right-leg",
+      "name": "Giant fish tail and fins",
+      "type": "vector",
+      "local": {
+        "x": 870,
+        "y": 350,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 19,
+      "boundBoneId": "right-leg-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "giant-tail",
+          "kind": "path",
+          "d": "M 0 0 L -120 -78 L -108 0 L -120 78 Z",
+          "fill": "#2855a6",
+          "stroke": "#9bcaff",
+          "strokeWidth": 5
+        },
+        {
+          "id": "giant-top-fin",
+          "kind": "path",
+          "d": "M -20 -28 L 20 -105 L 95 -50 Z",
+          "fill": "#23488d",
+          "stroke": "#9bcaff",
+          "strokeWidth": 4
+        },
+        {
+          "id": "giant-bottom-fin",
+          "kind": "path",
+          "d": "M -10 25 L 25 100 L 85 45 Z",
+          "fill": "#23488d",
+          "stroke": "#9bcaff",
+          "strokeWidth": 4
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-body",
+      "name": "Small fish body",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 12,
+      "boundBoneId": "root",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "small-body",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 68,
+          "radiusY": 40,
+          "fill": "#ff9f43",
+          "stroke": "#fff0be",
+          "strokeWidth": 4
+        },
+        {
+          "id": "small-belly",
+          "kind": "ellipse",
+          "x": 5,
+          "y": 13,
+          "radiusX": 43,
+          "radiusY": 21,
+          "fill": "#ffe0a3"
+        },
+        {
+          "id": "small-eye",
+          "kind": "ellipse",
+          "x": 38,
+          "y": -10,
+          "radiusX": 10,
+          "radiusY": 11,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "small-pupil",
+          "kind": "ellipse",
+          "x": 42,
+          "y": -10,
+          "radiusX": 4,
+          "radiusY": 5,
+          "fill": "#172b45"
+        },
+        {
+          "id": "small-gill",
+          "kind": "path",
+          "d": "M 15 -18 Q 32 0 15 18",
+          "fill": "none",
+          "stroke": "#c86b36",
+          "strokeWidth": 3
+        },
+        {
+          "id": "small-mouth",
+          "kind": "path",
+          "d": "M 58 4 L 72 10",
+          "fill": "none",
+          "stroke": "#8b3b2b",
+          "strokeWidth": 3
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-left-arm",
+      "name": "Giant fish body",
+      "type": "vector",
+      "local": {
+        "x": 1050,
+        "y": 350,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 20,
+      "boundBoneId": "left-arm-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "giant-body",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 180,
+          "radiusY": 112,
+          "fill": "#3575c9",
+          "stroke": "#b7dcff",
+          "strokeWidth": 6
+        },
+        {
+          "id": "giant-belly",
+          "kind": "ellipse",
+          "x": 28,
+          "y": 40,
+          "radiusX": 118,
+          "radiusY": 57,
+          "fill": "#d9efff"
+        },
+        {
+          "id": "giant-eye",
+          "kind": "ellipse",
+          "x": 108,
+          "y": -30,
+          "radiusX": 19,
+          "radiusY": 21,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "giant-pupil",
+          "kind": "ellipse",
+          "x": 116,
+          "y": -29,
+          "radiusX": 8,
+          "radiusY": 10,
+          "fill": "#172b45"
+        },
+        {
+          "id": "giant-gill",
+          "kind": "path",
+          "d": "M 65 -55 Q 95 0 65 55",
+          "fill": "none",
+          "stroke": "#23488d",
+          "strokeWidth": 7
+        },
+        {
+          "id": "giant-mouth",
+          "kind": "path",
+          "d": "M 145 5 Q 175 35 202 4",
+          "fill": "none",
+          "stroke": "#172b45",
+          "strokeWidth": 9
+        },
+        {
+          "id": "giant-tooth1",
+          "kind": "path",
+          "d": "M 157 10 L 166 27 L 174 12 Z",
+          "fill": "#ffffff"
+        },
+        {
+          "id": "giant-tooth2",
+          "kind": "path",
+          "d": "M 179 12 L 188 28 L 195 8 Z",
+          "fill": "#ffffff"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-right-arm",
+      "name": "Ocean light rays",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 2,
+      "boundBoneId": "right-arm-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "ray1",
+          "kind": "path",
+          "d": "M 180 0 L 330 0 L 520 640 L 440 640 Z",
+          "fill": "#8ce8ff",
+          "opacity": 0.12
+        },
+        {
+          "id": "ray2",
+          "kind": "path",
+          "d": "M 520 0 L 610 0 L 760 640 L 690 640 Z",
+          "fill": "#8ce8ff",
+          "opacity": 0.1
+        },
+        {
+          "id": "ray3",
+          "kind": "path",
+          "d": "M 950 0 L 1040 0 L 1120 500 L 1060 500 Z",
+          "fill": "#8ce8ff",
+          "opacity": 0.1
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-head",
+      "name": "Foreground bubbles",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 30,
+      "boundBoneId": "head-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "bubble5",
+          "kind": "ellipse",
+          "x": 540,
+          "y": 450,
+          "radiusX": 11,
+          "radiusY": 11,
+          "fill": "#b9f5ff",
+          "opacity": 0.5
+        },
+        {
+          "id": "bubble6",
+          "kind": "ellipse",
+          "x": 565,
+          "y": 405,
+          "radiusX": 6,
+          "radiusY": 6,
+          "fill": "#b9f5ff",
+          "opacity": 0.65
+        },
+        {
+          "id": "bubble7",
+          "kind": "ellipse",
+          "x": 590,
+          "y": 370,
+          "radiusX": 4,
+          "radiusY": 4,
+          "fill": "#b9f5ff",
+          "opacity": 0.7
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-face",
+      "name": "Ocean background depth",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 0,
+      "boundBoneId": "head-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "water-gradient-band",
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720,
+          "fill": "#087eaa",
+          "opacity": 0.14
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    }
+  ],
+  "bindings": [
+    {
+      "id": "binding-character-left-leg",
+      "layerId": "character-left-leg",
+      "imageId": "character-left-leg",
+      "boneId": "left-leg-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-right-leg",
+      "layerId": "character-right-leg",
+      "imageId": "character-right-leg",
+      "boneId": "right-leg-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-body",
+      "layerId": "character-body",
+      "imageId": "character-body",
+      "boneId": "root",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-left-arm",
+      "layerId": "character-left-arm",
+      "imageId": "character-left-arm",
+      "boneId": "left-arm-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-right-arm",
+      "layerId": "character-right-arm",
+      "imageId": "character-right-arm",
+      "boneId": "right-arm-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-head",
+      "layerId": "character-head",
+      "imageId": "character-head",
+      "boneId": "head-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-face",
+      "layerId": "character-face",
+      "imageId": "character-face",
+      "boneId": "head-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    }
+  ],
+  "animations": [
+    {
+      "id": "fish-eaten",
+      "name": "Little Fish Swims — Giant Fish Eats It",
+      "fps": 24,
+      "startFrame": 0,
+      "endFrame": 120,
+      "tracks": [
+        {
+          "id": "mcp-character-left-leg-x",
+          "targetId": "character-left-leg",
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 310,
+              "easing": "linear",
+              "id": "mcp-character-left-leg-x-0"
+            },
+            {
+              "frame": 24,
+              "value": 470,
+              "easing": "smooth",
+              "id": "mcp-character-left-leg-x-1"
+            },
+            {
+              "frame": 48,
+              "value": 650,
+              "easing": "ease-in",
+              "id": "mcp-character-left-leg-x-2"
+            },
+            {
+              "frame": 60,
+              "value": 800,
+              "easing": "ease-in",
+              "id": "mcp-character-left-leg-x-3"
+            },
+            {
+              "frame": 120,
+              "value": 800,
+              "easing": "linear",
+              "id": "mcp-character-left-leg-x-4"
+            }
+          ]
+        },
+        {
+          "id": "mcp-root-x",
+          "targetId": "root",
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 310,
+              "easing": "linear",
+              "id": "mcp-root-x-0"
+            },
+            {
+              "frame": 18,
+              "value": 350,
+              "easing": "smooth",
+              "id": "mcp-root-x-1"
+            },
+            {
+              "frame": 36,
+              "value": 410,
+              "easing": "smooth",
+              "id": "mcp-root-x-2"
+            },
+            {
+              "frame": 48,
+              "value": 460,
+              "easing": "ease-in",
+              "id": "mcp-root-x-3"
+            },
+            {
+              "frame": 58,
+              "value": 500,
+              "easing": "ease-in",
+              "id": "mcp-root-x-4"
+            },
+            {
+              "frame": 64,
+              "value": 500,
+              "easing": "step",
+              "id": "mcp-root-x-5"
+            },
+            {
+              "frame": 120,
+              "value": 500,
+              "easing": "linear",
+              "id": "mcp-root-x-6"
+            }
+          ]
+        },
+        {
+          "id": "mcp-character-left-arm-x",
+          "targetId": "character-left-arm",
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 1050,
+              "easing": "linear",
+              "id": "mcp-character-left-arm-x-0"
+            },
+            {
+              "frame": 18,
+              "value": 930,
+              "easing": "smooth",
+              "id": "mcp-character-left-arm-x-1"
+            },
+            {
+              "frame": 36,
+              "value": 790,
+              "easing": "smooth",
+              "id": "mcp-character-left-arm-x-2"
+            },
+            {
+              "frame": 48,
+              "value": 650,
+              "easing": "ease-in",
+              "id": "mcp-character-left-arm-x-3"
+            },
+            {
+              "frame": 58,
+              "value": 560,
+              "easing": "ease-in",
+              "id": "mcp-character-left-arm-x-4"
+            },
+            {
+              "frame": 64,
+              "value": 540,
+              "easing": "ease-out",
+              "id": "mcp-character-left-arm-x-5"
+            },
+            {
+              "frame": 84,
+              "value": 540,
+              "easing": "smooth",
+              "id": "mcp-character-left-arm-x-6"
+            },
+            {
+              "frame": 120,
+              "value": 1050,
+              "easing": "ease-in",
+              "id": "mcp-character-left-arm-x-7"
+            }
+          ]
+        },
+        {
+          "id": "mcp-character-right-leg-x",
+          "targetId": "character-right-leg",
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 870,
+              "easing": "linear",
+              "id": "mcp-character-right-leg-x-0"
+            },
+            {
+              "frame": 18,
+              "value": 750,
+              "easing": "smooth",
+              "id": "mcp-character-right-leg-x-1"
+            },
+            {
+              "frame": 36,
+              "value": 610,
+              "easing": "smooth",
+              "id": "mcp-character-right-leg-x-2"
+            },
+            {
+              "frame": 48,
+              "value": 470,
+              "easing": "ease-in",
+              "id": "mcp-character-right-leg-x-3"
+            },
+            {
+              "frame": 58,
+              "value": 380,
+              "easing": "ease-in",
+              "id": "mcp-character-right-leg-x-4"
+            },
+            {
+              "frame": 64,
+              "value": 360,
+              "easing": "ease-out",
+              "id": "mcp-character-right-leg-x-5"
+            },
+            {
+              "frame": 84,
+              "value": 360,
+              "easing": "smooth",
+              "id": "mcp-character-right-leg-x-6"
+            },
+            {
+              "frame": 120,
+              "value": 870,
+              "easing": "ease-in",
+              "id": "mcp-character-right-leg-x-7"
+            }
+          ]
+        },
+        {
+          "id": "mcp-character-body-x",
+          "targetId": "character-body",
+          "property": "x",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 0,
+              "easing": "linear",
+              "id": "mcp-character-body-x-0"
+            },
+            {
+              "frame": 120,
+              "value": 0,
+              "easing": "linear",
+              "id": "mcp-character-body-x-1"
+            }
+          ]
+        },
+        {
+          "id": "mcp-character-body-opacity",
+          "targetId": "character-body",
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 1,
+              "easing": "linear",
+              "id": "mcp-character-body-opacity-0"
+            },
+            {
+              "frame": 52,
+              "value": 1,
+              "easing": "smooth",
+              "id": "mcp-character-body-opacity-1"
+            },
+            {
+              "frame": 60,
+              "value": 0,
+              "easing": "ease-in",
+              "id": "mcp-character-body-opacity-2"
+            },
+            {
+              "frame": 120,
+              "value": 0,
+              "easing": "linear",
+              "id": "mcp-character-body-opacity-3"
+            }
+          ]
+        },
+        {
+          "id": "mcp-character-left-leg-opacity",
+          "targetId": "character-left-leg",
+          "property": "opacity",
+          "keyframes": [
+            {
+              "frame": 0,
+              "value": 1,
+              "easing": "linear",
+              "id": "mcp-character-left-leg-opacity-0"
+            },
+            {
+              "frame": 52,
+              "value": 1,
+              "easing": "smooth",
+              "id": "mcp-character-left-leg-opacity-1"
+            },
+            {
+              "frame": 60,
+              "value": 0,
+              "easing": "ease-in",
+              "id": "mcp-character-left-leg-opacity-2"
+            },
+            {
+              "frame": 120,
+              "value": 0,
+              "easing": "linear",
+              "id": "mcp-character-left-leg-opacity-3"
+            }
+          ]
+        }
+      ],
+      "setupPose": {
+        "character-body": {
+          "local": {
+            "x": 310,
+            "y": 330,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "visible": true,
+          "opacity": 1
+        },
+        "character-left-arm": {
+          "local": {
+            "x": 1050,
+            "y": 350,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "visible": true,
+          "opacity": 1
+        },
+        "character-right-leg": {
+          "local": {
+            "x": 1050,
+            "y": 350,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "visible": true,
+          "opacity": 1
+        },
+        "character-left-leg": {
+          "local": {
+            "x": 310,
+            "y": 330,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1
+          },
+          "visible": true,
+          "opacity": 1
+        },
+        "root": {
+          "local": {
+            "x": 310,
+            "y": 330,
+            "rotation": 0,
+            "scaleX": 1,
+            "scaleY": 1
+          }
+        }
+      }
+    }
+  ],
+  "smartActions": [],
+  "actionLibrary": [],
+  "controllers": [],
+  "controllerInstances": [],
+  "lipSyncTracks": [],
+  "stage2d": {
+    "enabled": false,
+    "cameraX": 0,
+    "cameraY": 0,
+    "zoom": 1,
+    "perspective": 0,
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "projection": "perspective"
+  },
+  "cameras": [],
+  "characterViews": [],
+  "motionPaths": [],
+  "facialProfiles": [],
+  "headCreators": [],
+  "constraints": [],
+  "dynamics": {
+    "enabled": false,
+    "startFrame": 0,
+    "endFrame": 120,
+    "fps": 24,
+    "substeps": 4,
+    "gravityX": 0,
+    "gravityY": 420,
+    "windX": 0,
+    "windY": 0,
+    "windNoise": 0,
+    "seed": 1,
+    "bones": [],
+    "bodies": [],
+    "meshes": [],
+    "emitters": []
+  },
+  "cameraProduction": {
+    "stageMode": false,
+    "liveControl": {
+      "enabled": false,
+      "source": "pointer",
+      "sensitivity": 1,
+      "smoothing": 0.8
+    },
+    "shake": {
+      "enabled": false,
+      "amplitude": 0,
+      "frequency": 12,
+      "rotation": 0,
+      "seed": 1
+    },
+    "bookmarks": [],
+    "transitionPresets": [
+      {
+        "id": "cut",
+        "name": "Hard cut",
+        "duration": 0,
+        "easing": "step",
+        "kind": "cut"
+      },
+      {
+        "id": "dissolve",
+        "name": "Dissolve 12f",
+        "duration": 12,
+        "easing": "smooth",
+        "kind": "dissolve"
+      },
+      {
+        "id": "push",
+        "name": "Push 18f",
+        "duration": 18,
+        "easing": "ease-in-out",
+        "kind": "push"
+      },
+      {
+        "id": "whip",
+        "name": "Whip 8f",
+        "duration": 8,
+        "easing": "overshoot",
+        "kind": "whip"
+      },
+      {
+        "id": "zoom",
+        "name": "Zoom 12f",
+        "duration": 12,
+        "easing": "ease-in-out",
+        "kind": "zoom"
+      }
+    ],
+    "cameraRigs": [],
+    "defaultTransitionPresetId": "cut"
+  },
+  "groups": [],
+  "smartActionFolders": [],
+  "cameraView": "preview",
+  "timeline": {
+    "currentFrame": 0,
+    "currentTime": 0,
+    "isPlaying": false,
+    "loop": true,
+    "fps": 24,
+    "startFrame": 0,
+    "endFrame": 120,
+    "activeAnimationId": "fish-eaten"
+  },
+  "metadata": {
+    "createdBy": "character-studio-mcp",
+    "characterType": "rigid-bound vector character"
+  }
+}

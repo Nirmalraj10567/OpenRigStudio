@@ -1,0 +1,1501 @@
+{
+  "schemaVersion": 1,
+  "id": "project-anime-boy-profile",
+  "name": "Anime Boy Profile",
+  "canvas": {
+    "width": 800,
+    "height": 520,
+    "background": "#0d1826"
+  },
+  "layers": [
+    {
+      "id": "anime-boy-profile-ground",
+      "name": "Ground",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": true,
+      "zIndex": 0,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "anime-boy-profile-g1",
+          "kind": "rect",
+          "x": 0,
+          "y": 438,
+          "width": 800,
+          "height": 82,
+          "fill": "#1d3441"
+        },
+        {
+          "id": "anime-boy-profile-g2",
+          "kind": "rect",
+          "x": 0,
+          "y": 438,
+          "width": 800,
+          "height": 4,
+          "fill": "#8ae6d0"
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-shadow",
+      "name": "Contact shadow",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": true,
+      "zIndex": 1,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "anime-boy-profile-sh",
+          "kind": "ellipse",
+          "x": 400,
+          "y": 438,
+          "radiusX": 96,
+          "radiusY": 12,
+          "fill": "#000000",
+          "opacity": 0.3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-torso",
+      "name": "Torso",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 2,
+      "boundBoneId": "spine",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-torso",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -43,
+          "radiusX": 52.5,
+          "radiusY": 51,
+          "fill": "#ffffff",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-belly",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -12,
+          "radiusX": 35.7,
+          "radiusY": 14,
+          "fill": "#c7c7c7",
+          "opacity": 0.6
+        },
+        {
+          "id": "dsg-collar",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -81.1,
+          "radiusX": 14,
+          "radiusY": 7,
+          "fill": "#d1d1d1",
+          "stroke": "#0b2436",
+          "strokeWidth": 2.5
+        },
+        {
+          "id": "dsg-shine",
+          "kind": "ellipse",
+          "x": -22,
+          "y": -53.4,
+          "radiusX": 11,
+          "radiusY": 17.2,
+          "fill": "#ffffff",
+          "opacity": 0.85
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-neck",
+      "name": "Neck",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 3,
+      "boundBoneId": "neck",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-trap",
+          "kind": "path",
+          "d": "M -22 10 L -11 -25.1 L 11 -25.1 L 22 10 Z",
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-neckshade",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -3,
+          "radiusX": 9,
+          "radiusY": 5,
+          "fill": "#ceb196",
+          "opacity": 0.6
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-left-thigh",
+      "name": "Left thigh",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 4,
+      "boundBoneId": "left-leg",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-th",
+          "kind": "ellipse",
+          "x": 60.4,
+          "y": 0,
+          "radiusX": 70.5,
+          "radiusY": 25.2,
+          "fill": "#1b1f2e",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-th-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 25.2,
+          "radiusY": 25.2,
+          "fill": "#1b1f2e",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-th-tip",
+          "kind": "ellipse",
+          "x": 120.7,
+          "y": 0,
+          "radiusX": 23.2,
+          "radiusY": 23.2,
+          "fill": "#1b1f2e",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-cuff",
+          "kind": "ellipse",
+          "x": 117.7,
+          "y": 0,
+          "radiusX": 24.7,
+          "radiusY": 9,
+          "fill": "#131621",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-left-shin",
+      "name": "Left shin",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 5,
+      "boundBoneId": "left-shin",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-sh",
+          "kind": "ellipse",
+          "x": 55.5,
+          "y": 0,
+          "radiusX": 63.1,
+          "radiusY": 18.9,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-sh-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 18.9,
+          "radiusY": 18.9,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-sh-tip",
+          "kind": "ellipse",
+          "x": 111.1,
+          "y": 0,
+          "radiusX": 17.4,
+          "radiusY": 17.4,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-left-foot",
+      "name": "Left foot",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 6,
+      "boundBoneId": "left-foot",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-shoe",
+          "kind": "path",
+          "d": "M -8 -11 L 26 -11 Q 47 -11 47 1 L 47 3 Q 36 8 0 7 L -8 5 Z",
+          "fill": "#d62839",
+          "stroke": "#0b2436",
+          "strokeWidth": 3,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-left-shoe-sole",
+          "kind": "path",
+          "d": "M -8 1 L 47 1 L 47 3 Q 36 8 0 7 L -8 5 Z",
+          "fill": "#a71f2c",
+          "stroke": "#0b2436",
+          "strokeWidth": 2,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-left-shoe-lace1",
+          "kind": "path",
+          "d": "M 14.7 -11 L 12.6 -4",
+          "fill": "none",
+          "stroke": "#0b2436",
+          "strokeWidth": 2.5,
+          "lineCap": "round"
+        },
+        {
+          "id": "dsg-left-shoe-lace2",
+          "kind": "path",
+          "d": "M 21.8 -11 L 19.7 -4",
+          "fill": "none",
+          "stroke": "#0b2436",
+          "strokeWidth": 2.5,
+          "lineCap": "round"
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-left-upperarm",
+      "name": "Left upper arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 7,
+      "boundBoneId": "left-arm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-ua",
+          "kind": "ellipse",
+          "x": 41.1,
+          "y": 0,
+          "radiusX": 49.8,
+          "radiusY": 21.84,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-ua-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 21.84,
+          "radiusY": 21.84,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-ua-tip",
+          "kind": "ellipse",
+          "x": 82.1,
+          "y": 0,
+          "radiusX": 20.1,
+          "radiusY": 20.1,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-sleeve",
+          "kind": "ellipse",
+          "x": 2,
+          "y": -2,
+          "radiusX": 28.8,
+          "radiusY": 28.8,
+          "fill": "#ffffff",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-left-forearm",
+      "name": "Left forearm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 8,
+      "boundBoneId": "left-forearm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-fa",
+          "kind": "ellipse",
+          "x": 38.6,
+          "y": 0,
+          "radiusX": 45.7,
+          "radiusY": 17.64,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-fa-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 17.64,
+          "radiusY": 17.64,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-fa-tip",
+          "kind": "ellipse",
+          "x": 77.3,
+          "y": 0,
+          "radiusX": 16.2,
+          "radiusY": 16.2,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-band",
+          "kind": "ellipse",
+          "x": 71.3,
+          "y": 0,
+          "radiusX": 7,
+          "radiusY": 19.6,
+          "fill": "#ffffff",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-left-hand",
+      "name": "Left hand",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 9,
+      "boundBoneId": "left-hand",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-palm",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 21.7,
+          "radiusX": 11,
+          "radiusY": 24.7,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-left-thumb",
+          "kind": "ellipse",
+          "x": 8,
+          "y": 13.9,
+          "radiusX": 6,
+          "radiusY": 6.5,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-right-thigh",
+      "name": "Right thigh",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 10,
+      "boundBoneId": "right-leg",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-th",
+          "kind": "ellipse",
+          "x": 60.4,
+          "y": 0,
+          "radiusX": 70.5,
+          "radiusY": 25.2,
+          "fill": "#1b1f2e",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-th-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 25.2,
+          "radiusY": 25.2,
+          "fill": "#1b1f2e",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-th-tip",
+          "kind": "ellipse",
+          "x": 120.7,
+          "y": 0,
+          "radiusX": 23.2,
+          "radiusY": 23.2,
+          "fill": "#1b1f2e",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-cuff",
+          "kind": "ellipse",
+          "x": 117.7,
+          "y": 0,
+          "radiusX": 24.7,
+          "radiusY": 9,
+          "fill": "#131621",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-right-shin",
+      "name": "Right shin",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 11,
+      "boundBoneId": "right-shin",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-sh",
+          "kind": "ellipse",
+          "x": 55.5,
+          "y": 0,
+          "radiusX": 63.1,
+          "radiusY": 18.9,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-sh-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 18.9,
+          "radiusY": 18.9,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-sh-tip",
+          "kind": "ellipse",
+          "x": 111.1,
+          "y": 0,
+          "radiusX": 17.4,
+          "radiusY": 17.4,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-right-foot",
+      "name": "Right foot",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 12,
+      "boundBoneId": "right-foot",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-shoe",
+          "kind": "path",
+          "d": "M -8 -11 L 26 -11 Q 47 -11 47 1 L 47 3 Q 36 8 0 7 L -8 5 Z",
+          "fill": "#d62839",
+          "stroke": "#0b2436",
+          "strokeWidth": 3,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-right-shoe-sole",
+          "kind": "path",
+          "d": "M -8 1 L 47 1 L 47 3 Q 36 8 0 7 L -8 5 Z",
+          "fill": "#a71f2c",
+          "stroke": "#0b2436",
+          "strokeWidth": 2,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-right-shoe-lace1",
+          "kind": "path",
+          "d": "M 14.7 -11 L 12.6 -4",
+          "fill": "none",
+          "stroke": "#0b2436",
+          "strokeWidth": 2.5,
+          "lineCap": "round"
+        },
+        {
+          "id": "dsg-right-shoe-lace2",
+          "kind": "path",
+          "d": "M 21.8 -11 L 19.7 -4",
+          "fill": "none",
+          "stroke": "#0b2436",
+          "strokeWidth": 2.5,
+          "lineCap": "round"
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-right-upperarm",
+      "name": "Right upper arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 13,
+      "boundBoneId": "right-arm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-ua",
+          "kind": "ellipse",
+          "x": 41.1,
+          "y": 0,
+          "radiusX": 49.8,
+          "radiusY": 21.84,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-ua-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 21.84,
+          "radiusY": 21.84,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-ua-tip",
+          "kind": "ellipse",
+          "x": 82.1,
+          "y": 0,
+          "radiusX": 20.1,
+          "radiusY": 20.1,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-sleeve",
+          "kind": "ellipse",
+          "x": 2,
+          "y": -2,
+          "radiusX": 28.8,
+          "radiusY": 28.8,
+          "fill": "#ffffff",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-right-forearm",
+      "name": "Right forearm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 14,
+      "boundBoneId": "right-forearm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-fa",
+          "kind": "ellipse",
+          "x": 38.6,
+          "y": 0,
+          "radiusX": 45.7,
+          "radiusY": 17.64,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-fa-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 17.64,
+          "radiusY": 17.64,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-fa-tip",
+          "kind": "ellipse",
+          "x": 77.3,
+          "y": 0,
+          "radiusX": 16.2,
+          "radiusY": 16.2,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-band",
+          "kind": "ellipse",
+          "x": 71.3,
+          "y": 0,
+          "radiusX": 7,
+          "radiusY": 19.6,
+          "fill": "#ffffff",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-right-hand",
+      "name": "Right hand",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 15,
+      "boundBoneId": "right-hand",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-palm",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 21.7,
+          "radiusX": 11,
+          "radiusY": 24.7,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-right-thumb",
+          "kind": "ellipse",
+          "x": -8,
+          "y": 13.9,
+          "radiusX": 6,
+          "radiusY": 6.5,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-head",
+      "name": "Head",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 16,
+      "boundBoneId": "head",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-hairback",
+          "kind": "ellipse",
+          "x": -8,
+          "y": -56.4,
+          "radiusX": 60.5,
+          "radiusY": 56.4,
+          "fill": "#1e2a5a",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-head",
+          "kind": "ellipse",
+          "x": 4,
+          "y": -52.4,
+          "radiusX": 55,
+          "radiusY": 52.4,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-jaw",
+          "kind": "ellipse",
+          "x": 8,
+          "y": -12,
+          "radiusX": 32.2,
+          "radiusY": 14,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-nose",
+          "kind": "ellipse",
+          "x": 55.6,
+          "y": -42.3,
+          "radiusX": 7,
+          "radiusY": 9,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-ear",
+          "kind": "ellipse",
+          "x": -2,
+          "y": -45.4,
+          "radiusX": 8,
+          "radiusY": 12,
+          "fill": "#f2d0b1",
+          "stroke": "#0b2436",
+          "strokeWidth": 3
+        },
+        {
+          "id": "dsg-earin",
+          "kind": "ellipse",
+          "x": -2,
+          "y": -45.4,
+          "radiusX": 3.5,
+          "radiusY": 6,
+          "fill": "#ceb196",
+          "opacity": 0.8
+        },
+        {
+          "id": "dsg-fringe",
+          "kind": "path",
+          "d": "M -62.5 -82.8 Q -17.5 -58.8 29.3 -80.8 L 64.5 -96.8 L 56.5 -106.8 Q 0 -118.8 -64.5 -108.8 Z",
+          "fill": "#1e2a5a",
+          "stroke": "#0b2436",
+          "strokeWidth": 3,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-sideburn",
+          "kind": "path",
+          "d": "M -23.4 -72.8 L -5.9 -72.8 L -14.6 -50.8 Z",
+          "fill": "#1e2a5a",
+          "stroke": "#0b2436",
+          "strokeWidth": 2.5,
+          "lineJoin": "round"
+        }
+      ]
+    },
+    {
+      "id": "anime-boy-profile-face",
+      "name": "Face",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 17,
+      "boundBoneId": "head",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-brow",
+          "kind": "path",
+          "d": "M 9.5 -70.4 L 29.5 -72.4",
+          "fill": "none",
+          "stroke": "#1e2a5a",
+          "strokeWidth": 4.5,
+          "lineCap": "round"
+        },
+        {
+          "id": "dsg-eye",
+          "kind": "ellipse",
+          "x": 20.5,
+          "y": -55.4,
+          "radiusX": 10,
+          "radiusY": 12.5,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "dsg-pupil",
+          "kind": "ellipse",
+          "x": 23.5,
+          "y": -52.4,
+          "radiusX": 5,
+          "radiusY": 7,
+          "fill": "#0b2436"
+        },
+        {
+          "id": "dsg-glint",
+          "kind": "ellipse",
+          "x": 21.5,
+          "y": -55.4,
+          "radiusX": 2.4,
+          "radiusY": 2.4,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "dsg-blush",
+          "kind": "ellipse",
+          "x": 18.5,
+          "y": -37.4,
+          "radiusX": 7.5,
+          "radiusY": 5,
+          "fill": "#f0908a",
+          "opacity": 0.55
+        },
+        {
+          "id": "dsg-smile",
+          "kind": "path",
+          "d": "M 8.5 -31.4 Q 22.5 -21.4 34.5 -33.4",
+          "fill": "none",
+          "stroke": "#0b2436",
+          "strokeWidth": 3.5,
+          "lineCap": "round"
+        }
+      ]
+    }
+  ],
+  "bones": [
+    {
+      "id": "root",
+      "name": "Root",
+      "length": 0,
+      "parentId": null,
+      "local": {
+        "x": 400,
+        "y": 228,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "spine",
+      "name": "Spine",
+      "length": 86.09999999999997,
+      "parentId": "root",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "neck",
+      "name": "Neck",
+      "length": 23.1,
+      "parentId": "spine",
+      "local": {
+        "x": 86.09999999999997,
+        "y": -5.272104470329353e-15,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "head",
+      "name": "Head",
+      "length": 100.8,
+      "parentId": "neck",
+      "local": {
+        "x": 23.100000000000023,
+        "y": -1.4144670530151944e-15,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-arm",
+      "name": "Left arm",
+      "length": 82.11,
+      "parentId": "spine",
+      "local": {
+        "x": 81.89999999999998,
+        "y": 35.69999999999998,
+        "rotation": 3.231592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-forearm",
+      "name": "Left forearm",
+      "length": 77.28,
+      "parentId": "left-arm",
+      "local": {
+        "x": 82.11000000000001,
+        "y": -7.105427357601002e-15,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-hand",
+      "name": "Left hand",
+      "length": 43.46999999999999,
+      "parentId": "left-forearm",
+      "local": {
+        "x": 77.27999999999997,
+        "y": 4.440892098500626e-15,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-leg",
+      "name": "Left thigh",
+      "length": 120.74999999999999,
+      "parentId": "root",
+      "local": {
+        "x": 21,
+        "y": 0,
+        "rotation": 1.6307963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-shin",
+      "name": "Left shin",
+      "length": 111.09,
+      "parentId": "left-leg",
+      "local": {
+        "x": 120.75,
+        "y": 7.105427357601002e-15,
+        "rotation": -0.06000000000000005,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-foot",
+      "name": "Left foot",
+      "length": 42,
+      "parentId": "left-shin",
+      "local": {
+        "x": 111.09000000000003,
+        "y": 6.8023006458639754e-15,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-arm",
+      "name": "Right arm",
+      "length": 82.11,
+      "parentId": "spine",
+      "local": {
+        "x": 81.89999999999998,
+        "y": -35.699999999999996,
+        "rotation": 3.0515926535897933,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-forearm",
+      "name": "Right forearm",
+      "length": 77.28,
+      "parentId": "right-arm",
+      "local": {
+        "x": 82.11000000000001,
+        "y": 1.687538997430238e-14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-hand",
+      "name": "Right hand",
+      "length": 43.46999999999999,
+      "parentId": "right-forearm",
+      "local": {
+        "x": 77.27999999999999,
+        "y": 5.329070518200751e-15,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-leg",
+      "name": "Right thigh",
+      "length": 120.74999999999999,
+      "parentId": "root",
+      "local": {
+        "x": -21,
+        "y": 0,
+        "rotation": 1.5107963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-shin",
+      "name": "Right shin",
+      "length": 111.09,
+      "parentId": "right-leg",
+      "local": {
+        "x": 120.75,
+        "y": 7.993605777301127e-15,
+        "rotation": 0.06000000000000005,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-foot",
+      "name": "Right foot",
+      "length": 42,
+      "parentId": "right-shin",
+      "local": {
+        "x": 111.09000000000003,
+        "y": 6.8023006458639754e-15,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "id": "binding-anime-boy-profile-torso",
+      "layerId": "anime-boy-profile-torso",
+      "imageId": "anime-boy-profile-torso",
+      "boneId": "spine",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-neck",
+      "layerId": "anime-boy-profile-neck",
+      "imageId": "anime-boy-profile-neck",
+      "boneId": "neck",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-left-thigh",
+      "layerId": "anime-boy-profile-left-thigh",
+      "imageId": "anime-boy-profile-left-thigh",
+      "boneId": "left-leg",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.6307963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-left-shin",
+      "layerId": "anime-boy-profile-left-shin",
+      "imageId": "anime-boy-profile-left-shin",
+      "boneId": "left-shin",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-left-foot",
+      "layerId": "anime-boy-profile-left-foot",
+      "imageId": "anime-boy-profile-left-foot",
+      "boneId": "left-foot",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-left-upperarm",
+      "layerId": "anime-boy-profile-left-upperarm",
+      "imageId": "anime-boy-profile-left-upperarm",
+      "boneId": "left-arm",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.6607963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-left-forearm",
+      "layerId": "anime-boy-profile-left-forearm",
+      "imageId": "anime-boy-profile-left-forearm",
+      "boneId": "left-forearm",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.6607963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-left-hand",
+      "layerId": "anime-boy-profile-left-hand",
+      "imageId": "anime-boy-profile-left-hand",
+      "boneId": "left-hand",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.6607963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-right-thigh",
+      "layerId": "anime-boy-profile-right-thigh",
+      "imageId": "anime-boy-profile-right-thigh",
+      "boneId": "right-leg",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5107963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-right-shin",
+      "layerId": "anime-boy-profile-right-shin",
+      "imageId": "anime-boy-profile-right-shin",
+      "boneId": "right-shin",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-right-foot",
+      "layerId": "anime-boy-profile-right-foot",
+      "imageId": "anime-boy-profile-right-foot",
+      "boneId": "right-foot",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-right-upperarm",
+      "layerId": "anime-boy-profile-right-upperarm",
+      "imageId": "anime-boy-profile-right-upperarm",
+      "boneId": "right-arm",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.4807963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-right-forearm",
+      "layerId": "anime-boy-profile-right-forearm",
+      "imageId": "anime-boy-profile-right-forearm",
+      "boneId": "right-forearm",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.4807963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-right-hand",
+      "layerId": "anime-boy-profile-right-hand",
+      "imageId": "anime-boy-profile-right-hand",
+      "boneId": "right-hand",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.4807963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-head",
+      "layerId": "anime-boy-profile-head",
+      "imageId": "anime-boy-profile-head",
+      "boneId": "head",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-anime-boy-profile-face",
+      "layerId": "anime-boy-profile-face",
+      "imageId": "anime-boy-profile-face",
+      "boneId": "head",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    }
+  ],
+  "animations": [
+    {
+      "id": "main",
+      "name": "Main",
+      "fps": 24,
+      "startFrame": 0,
+      "endFrame": 120,
+      "tracks": []
+    }
+  ],
+  "dynamics": {
+    "enabled": false,
+    "startFrame": 0,
+    "endFrame": 120,
+    "fps": 24,
+    "substeps": 4,
+    "gravityX": 0,
+    "gravityY": 420,
+    "windX": 0,
+    "windY": 0,
+    "windNoise": 0,
+    "seed": 1,
+    "bones": [],
+    "bodies": [],
+    "meshes": [],
+    "emitters": []
+  },
+  "stage2d": {
+    "enabled": false,
+    "cameraX": 0,
+    "cameraY": 0,
+    "zoom": 1,
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "perspective": 0,
+    "projection": "perspective"
+  },
+  "cameraView": "preview",
+  "timeline": {
+    "currentFrame": 0,
+    "currentTime": 0,
+    "isPlaying": false,
+    "loop": true,
+    "fps": 24,
+    "startFrame": 0,
+    "endFrame": 120,
+    "activeAnimationId": "main"
+  },
+  "metadata": {
+    "createdBy": "design-mcp",
+    "characterType": "humanoid vector character",
+    "rigPreset": "full"
+  }
+}

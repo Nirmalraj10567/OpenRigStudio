@@ -1,0 +1,1528 @@
+{
+  "schemaVersion": 1,
+  "id": "project-gurkula-scholar-8-view-turnaround",
+  "name": "Gurkula Scholar · 8-View Turnaround",
+  "canvas": {
+    "width": 800,
+    "height": 520,
+    "background": "#111d28"
+  },
+  "layers": [
+    {
+      "id": "gurkula-scholar-8-view-turnaround-ground",
+      "name": "Ground",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": true,
+      "zIndex": 0,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "gurkula-scholar-8-view-turnaround-g1",
+          "kind": "rect",
+          "x": 0,
+          "y": 438,
+          "width": 800,
+          "height": 82,
+          "fill": "#1d3441"
+        },
+        {
+          "id": "gurkula-scholar-8-view-turnaround-g2",
+          "kind": "rect",
+          "x": 0,
+          "y": 438,
+          "width": 800,
+          "height": 4,
+          "fill": "#8ae6d0"
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-shadow",
+      "name": "Contact shadow",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": true,
+      "zIndex": 1,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "gurkula-scholar-8-view-turnaround-sh",
+          "kind": "ellipse",
+          "x": 400,
+          "y": 438,
+          "radiusX": 96,
+          "radiusY": 12,
+          "fill": "#000000",
+          "opacity": 0.3
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-torso",
+      "name": "Torso",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 2,
+      "boundBoneId": "spine",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-torso",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -43,
+          "radiusX": 52.5,
+          "radiusY": 51,
+          "fill": "#7e22ce",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-belly",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -12,
+          "radiusX": 35.7,
+          "radiusY": 14,
+          "fill": "#621ba1",
+          "opacity": 0.6
+        },
+        {
+          "id": "dsg-collar",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -81.1,
+          "radiusX": 14,
+          "radiusY": 7,
+          "fill": "#671ca9",
+          "stroke": "#162431",
+          "strokeWidth": 2.5
+        },
+        {
+          "id": "dsg-shine",
+          "kind": "ellipse",
+          "x": -22,
+          "y": -53.4,
+          "radiusX": 11,
+          "radiusY": 17.2,
+          "fill": "#ab6fdf",
+          "opacity": 0.85
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-neck",
+      "name": "Neck",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 3,
+      "boundBoneId": "neck",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-trap",
+          "kind": "path",
+          "d": "M -22 10 L -11 -25.1 L 11 -25.1 L 22 10 Z",
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 3,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-neckshade",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -3,
+          "radiusX": 9,
+          "radiusY": 5,
+          "fill": "#cf8a52",
+          "opacity": 0.6
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-left-thigh",
+      "name": "Left thigh",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 4,
+      "boundBoneId": "left-leg",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-th",
+          "kind": "ellipse",
+          "x": 49.9,
+          "y": 0,
+          "radiusX": 60,
+          "radiusY": 25.2,
+          "fill": "#f8fafc",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-th-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 25.2,
+          "radiusY": 25.2,
+          "fill": "#f8fafc",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-th-tip",
+          "kind": "ellipse",
+          "x": 99.8,
+          "y": 0,
+          "radiusX": 23.2,
+          "radiusY": 23.2,
+          "fill": "#f8fafc",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-cuff",
+          "kind": "ellipse",
+          "x": 96.8,
+          "y": 0,
+          "radiusX": 24.7,
+          "radiusY": 9,
+          "fill": "#b3b4b5",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-left-shin",
+      "name": "Left shin",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 5,
+      "boundBoneId": "left-shin",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-sh",
+          "kind": "ellipse",
+          "x": 45.9,
+          "y": 0,
+          "radiusX": 53.4,
+          "radiusY": 18.9,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-sh-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 18.9,
+          "radiusY": 18.9,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-sh-tip",
+          "kind": "ellipse",
+          "x": 91.8,
+          "y": 0,
+          "radiusX": 17.4,
+          "radiusY": 17.4,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-left-foot",
+      "name": "Left foot",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 6,
+      "boundBoneId": "left-foot",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-shoe",
+          "kind": "path",
+          "d": "M -8 -11 L 26 -11 Q 47 -11 47 1 L 47 3 Q 36 8 0 7 L -8 5 Z",
+          "fill": "#5c3a21",
+          "stroke": "#162431",
+          "strokeWidth": 3,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-left-shoe-sole",
+          "kind": "path",
+          "d": "M -8 1 L 47 1 L 47 3 Q 36 8 0 7 L -8 5 Z",
+          "fill": "#482d1a",
+          "stroke": "#162431",
+          "strokeWidth": 2,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-left-shoe-lace1",
+          "kind": "path",
+          "d": "M 14.7 -11 L 12.6 -4",
+          "fill": "none",
+          "stroke": "#162431",
+          "strokeWidth": 2.5,
+          "lineCap": "round"
+        },
+        {
+          "id": "dsg-left-shoe-lace2",
+          "kind": "path",
+          "d": "M 21.8 -11 L 19.7 -4",
+          "fill": "none",
+          "stroke": "#162431",
+          "strokeWidth": 2.5,
+          "lineCap": "round"
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-left-upperarm",
+      "name": "Left upper arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 7,
+      "boundBoneId": "left-arm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-ua",
+          "kind": "ellipse",
+          "x": 33.9,
+          "y": 0,
+          "radiusX": 42.7,
+          "radiusY": 21.84,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-ua-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 21.84,
+          "radiusY": 21.84,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-ua-tip",
+          "kind": "ellipse",
+          "x": 67.8,
+          "y": 0,
+          "radiusX": 20.1,
+          "radiusY": 20.1,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-sleeve",
+          "kind": "ellipse",
+          "x": 2,
+          "y": -2,
+          "radiusX": 28.8,
+          "radiusY": 28.8,
+          "fill": "#7e22ce",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-left-forearm",
+      "name": "Left forearm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 8,
+      "boundBoneId": "left-forearm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-fa",
+          "kind": "ellipse",
+          "x": 31.9,
+          "y": 0,
+          "radiusX": 39,
+          "radiusY": 17.64,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-fa-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 17.64,
+          "radiusY": 17.64,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-fa-tip",
+          "kind": "ellipse",
+          "x": 63.8,
+          "y": 0,
+          "radiusX": 16.2,
+          "radiusY": 16.2,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-band",
+          "kind": "ellipse",
+          "x": 57.8,
+          "y": 0,
+          "radiusX": 7,
+          "radiusY": 19.6,
+          "fill": "#7e22ce",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-left-hand",
+      "name": "Left hand",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 9,
+      "boundBoneId": "left-hand",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-left-palm",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 18,
+          "radiusX": 11,
+          "radiusY": 21,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-left-thumb",
+          "kind": "ellipse",
+          "x": 8,
+          "y": 11.5,
+          "radiusX": 6,
+          "radiusY": 6.5,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-right-thigh",
+      "name": "Right thigh",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 10,
+      "boundBoneId": "right-leg",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-th",
+          "kind": "ellipse",
+          "x": 49.9,
+          "y": 0,
+          "radiusX": 60,
+          "radiusY": 25.2,
+          "fill": "#f8fafc",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-th-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 25.2,
+          "radiusY": 25.2,
+          "fill": "#f8fafc",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-th-tip",
+          "kind": "ellipse",
+          "x": 99.8,
+          "y": 0,
+          "radiusX": 23.2,
+          "radiusY": 23.2,
+          "fill": "#f8fafc",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-cuff",
+          "kind": "ellipse",
+          "x": 96.8,
+          "y": 0,
+          "radiusX": 24.7,
+          "radiusY": 9,
+          "fill": "#b3b4b5",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-right-shin",
+      "name": "Right shin",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 11,
+      "boundBoneId": "right-shin",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-sh",
+          "kind": "ellipse",
+          "x": 45.9,
+          "y": 0,
+          "radiusX": 53.4,
+          "radiusY": 18.9,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-sh-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 18.9,
+          "radiusY": 18.9,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-sh-tip",
+          "kind": "ellipse",
+          "x": 91.8,
+          "y": 0,
+          "radiusX": 17.4,
+          "radiusY": 17.4,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-right-foot",
+      "name": "Right foot",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 12,
+      "boundBoneId": "right-foot",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-shoe",
+          "kind": "path",
+          "d": "M -8 -11 L 26 -11 Q 47 -11 47 1 L 47 3 Q 36 8 0 7 L -8 5 Z",
+          "fill": "#5c3a21",
+          "stroke": "#162431",
+          "strokeWidth": 3,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-right-shoe-sole",
+          "kind": "path",
+          "d": "M -8 1 L 47 1 L 47 3 Q 36 8 0 7 L -8 5 Z",
+          "fill": "#482d1a",
+          "stroke": "#162431",
+          "strokeWidth": 2,
+          "lineJoin": "round"
+        },
+        {
+          "id": "dsg-right-shoe-lace1",
+          "kind": "path",
+          "d": "M 14.7 -11 L 12.6 -4",
+          "fill": "none",
+          "stroke": "#162431",
+          "strokeWidth": 2.5,
+          "lineCap": "round"
+        },
+        {
+          "id": "dsg-right-shoe-lace2",
+          "kind": "path",
+          "d": "M 21.8 -11 L 19.7 -4",
+          "fill": "none",
+          "stroke": "#162431",
+          "strokeWidth": 2.5,
+          "lineCap": "round"
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-right-upperarm",
+      "name": "Right upper arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 13,
+      "boundBoneId": "right-arm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-ua",
+          "kind": "ellipse",
+          "x": 33.9,
+          "y": 0,
+          "radiusX": 42.7,
+          "radiusY": 21.84,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-ua-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 21.84,
+          "radiusY": 21.84,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-ua-tip",
+          "kind": "ellipse",
+          "x": 67.8,
+          "y": 0,
+          "radiusX": 20.1,
+          "radiusY": 20.1,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-sleeve",
+          "kind": "ellipse",
+          "x": 2,
+          "y": -2,
+          "radiusX": 28.8,
+          "radiusY": 28.8,
+          "fill": "#7e22ce",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-right-forearm",
+      "name": "Right forearm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 14,
+      "boundBoneId": "right-forearm",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-fa",
+          "kind": "ellipse",
+          "x": 31.9,
+          "y": 0,
+          "radiusX": 39,
+          "radiusY": 17.64,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-fa-base",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 17.64,
+          "radiusY": 17.64,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-fa-tip",
+          "kind": "ellipse",
+          "x": 63.8,
+          "y": 0,
+          "radiusX": 16.2,
+          "radiusY": 16.2,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-band",
+          "kind": "ellipse",
+          "x": 57.8,
+          "y": 0,
+          "radiusX": 7,
+          "radiusY": 19.6,
+          "fill": "#7e22ce",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-right-hand",
+      "name": "Right hand",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 15,
+      "boundBoneId": "right-hand",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-right-palm",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 18,
+          "radiusX": 11,
+          "radiusY": 21,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-right-thumb",
+          "kind": "ellipse",
+          "x": -8,
+          "y": 11.5,
+          "radiusX": 6,
+          "radiusY": 6.5,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-head",
+      "name": "Head",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 16,
+      "boundBoneId": "head",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-hairback",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -58.4,
+          "radiusX": 67.5,
+          "radiusY": 54.4,
+          "fill": "#2b1810",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-head",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -52.4,
+          "radiusX": 62.5,
+          "radiusY": 52.4,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-jaw",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -12,
+          "radiusX": 37.5,
+          "radiusY": 15,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-ear-l",
+          "kind": "ellipse",
+          "x": -62.5,
+          "y": -45.4,
+          "radiusX": 8,
+          "radiusY": 12,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-ear-r",
+          "kind": "ellipse",
+          "x": 62.5,
+          "y": -45.4,
+          "radiusX": 8,
+          "radiusY": 12,
+          "fill": "#f4a261",
+          "stroke": "#162431",
+          "strokeWidth": 4
+        },
+        {
+          "id": "dsg-fringe",
+          "kind": "path",
+          "d": "M -62.5 -86.8 Q -34.4 -66.8 -12.5 -84.8 Q 0 -64.8 12.5 -84.8 Q 34.4 -66.8 62.5 -86.8 L 62.5 -104.8 Q 0 -116.8 -62.5 -104.8 Z",
+          "fill": "#2b1810",
+          "stroke": "#162431",
+          "strokeWidth": 3,
+          "lineJoin": "round"
+        }
+      ]
+    },
+    {
+      "id": "gurkula-scholar-8-view-turnaround-face",
+      "name": "Face",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 17,
+      "boundBoneId": "head",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "dsg-brow-l",
+          "kind": "path",
+          "d": "M -32.5 -72.5 L -14.5 -74.5",
+          "fill": "none",
+          "stroke": "#2b1810",
+          "strokeWidth": 4,
+          "lineCap": "round"
+        },
+        {
+          "id": "dsg-brow-r",
+          "kind": "path",
+          "d": "M 14.5 -74.5 L 32.5 -72.5",
+          "fill": "none",
+          "stroke": "#2b1810",
+          "strokeWidth": 4,
+          "lineCap": "round"
+        },
+        {
+          "id": "dsg-eye-l",
+          "kind": "ellipse",
+          "x": -22.5,
+          "y": -58.5,
+          "radiusX": 9.5,
+          "radiusY": 12,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "dsg-eye-r",
+          "kind": "ellipse",
+          "x": 22.5,
+          "y": -58.5,
+          "radiusX": 9.5,
+          "radiusY": 12,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "dsg-pupil-l",
+          "kind": "ellipse",
+          "x": -20.5,
+          "y": -55.5,
+          "radiusX": 4.5,
+          "radiusY": 6.5,
+          "fill": "#162431"
+        },
+        {
+          "id": "dsg-pupil-r",
+          "kind": "ellipse",
+          "x": 24.5,
+          "y": -55.5,
+          "radiusX": 4.5,
+          "radiusY": 6.5,
+          "fill": "#162431"
+        },
+        {
+          "id": "dsg-glint-l",
+          "kind": "ellipse",
+          "x": -22,
+          "y": -58,
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "dsg-glint-r",
+          "kind": "ellipse",
+          "x": 23,
+          "y": -58,
+          "radiusX": 2.2,
+          "radiusY": 2.2,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "dsg-blush-l",
+          "kind": "ellipse",
+          "x": -36.5,
+          "y": -42.5,
+          "radiusX": 7,
+          "radiusY": 5,
+          "fill": "#f0908a",
+          "opacity": 0.55
+        },
+        {
+          "id": "dsg-blush-r",
+          "kind": "ellipse",
+          "x": 36.5,
+          "y": -42.5,
+          "radiusX": 7,
+          "radiusY": 5,
+          "fill": "#f0908a",
+          "opacity": 0.55
+        },
+        {
+          "id": "dsg-smile",
+          "kind": "path",
+          "d": "M -22.5 -32.3 Q 0 -18.2 22.5 -32.3",
+          "fill": "none",
+          "stroke": "#162431",
+          "strokeWidth": 4.5,
+          "lineCap": "round"
+        }
+      ]
+    }
+  ],
+  "bones": [
+    {
+      "id": "root",
+      "name": "Root",
+      "length": 0,
+      "parentId": null,
+      "local": {
+        "x": 400,
+        "y": 228,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "spine",
+      "name": "Spine",
+      "length": 86.09999999999997,
+      "parentId": "root",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "neck",
+      "name": "Neck",
+      "length": 23.1,
+      "parentId": "spine",
+      "local": {
+        "x": 86.09999999999997,
+        "y": -5.272104470329353e-15,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "head",
+      "name": "Head",
+      "length": 100.8,
+      "parentId": "neck",
+      "local": {
+        "x": 23.100000000000023,
+        "y": -1.4144670530151944e-15,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-arm",
+      "name": "Left arm",
+      "length": 67.83,
+      "parentId": "spine",
+      "local": {
+        "x": 81.89999999999998,
+        "y": 38.63999999999998,
+        "rotation": 3.231592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-forearm",
+      "name": "Left forearm",
+      "length": 63.839999999999996,
+      "parentId": "left-arm",
+      "local": {
+        "x": 67.83,
+        "y": -2.220446049250313e-14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-hand",
+      "name": "Left hand",
+      "length": 35.91,
+      "parentId": "left-forearm",
+      "local": {
+        "x": 63.839999999999975,
+        "y": 8.881784197001252e-15,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-leg",
+      "name": "Left thigh",
+      "length": 99.75,
+      "parentId": "root",
+      "local": {
+        "x": 21,
+        "y": 0,
+        "rotation": 1.6307963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-shin",
+      "name": "Left shin",
+      "length": 91.77000000000001,
+      "parentId": "left-leg",
+      "local": {
+        "x": 99.74999999999999,
+        "y": 1.0658141036401503e-14,
+        "rotation": -0.06000000000000005,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "left-foot",
+      "name": "Left foot",
+      "length": 42,
+      "parentId": "left-shin",
+      "local": {
+        "x": 91.77000000000004,
+        "y": 5.619291837887633e-15,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-arm",
+      "name": "Right arm",
+      "length": 67.83,
+      "parentId": "spine",
+      "local": {
+        "x": 81.89999999999998,
+        "y": -38.63999999999999,
+        "rotation": 3.0515926535897933,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-forearm",
+      "name": "Right forearm",
+      "length": 63.839999999999996,
+      "parentId": "right-arm",
+      "local": {
+        "x": 67.83000000000001,
+        "y": -2.6645352591003757e-14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-hand",
+      "name": "Right hand",
+      "length": 35.91,
+      "parentId": "right-forearm",
+      "local": {
+        "x": 63.839999999999975,
+        "y": -8.881784197001252e-16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-leg",
+      "name": "Right thigh",
+      "length": 99.75,
+      "parentId": "root",
+      "local": {
+        "x": -21,
+        "y": 0,
+        "rotation": 1.5107963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-shin",
+      "name": "Right shin",
+      "length": 91.77000000000001,
+      "parentId": "right-leg",
+      "local": {
+        "x": 99.74999999999999,
+        "y": 1.7763568394002505e-15,
+        "rotation": 0.06000000000000005,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "right-foot",
+      "name": "Right foot",
+      "length": 42,
+      "parentId": "right-shin",
+      "local": {
+        "x": 91.77000000000004,
+        "y": 5.619291837887633e-15,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-torso",
+      "layerId": "gurkula-scholar-8-view-turnaround-torso",
+      "imageId": "gurkula-scholar-8-view-turnaround-torso",
+      "boneId": "spine",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-neck",
+      "layerId": "gurkula-scholar-8-view-turnaround-neck",
+      "imageId": "gurkula-scholar-8-view-turnaround-neck",
+      "boneId": "neck",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-left-thigh",
+      "layerId": "gurkula-scholar-8-view-turnaround-left-thigh",
+      "imageId": "gurkula-scholar-8-view-turnaround-left-thigh",
+      "boneId": "left-leg",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.6307963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-left-shin",
+      "layerId": "gurkula-scholar-8-view-turnaround-left-shin",
+      "imageId": "gurkula-scholar-8-view-turnaround-left-shin",
+      "boneId": "left-shin",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-left-foot",
+      "layerId": "gurkula-scholar-8-view-turnaround-left-foot",
+      "imageId": "gurkula-scholar-8-view-turnaround-left-foot",
+      "boneId": "left-foot",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-left-upperarm",
+      "layerId": "gurkula-scholar-8-view-turnaround-left-upperarm",
+      "imageId": "gurkula-scholar-8-view-turnaround-left-upperarm",
+      "boneId": "left-arm",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.6607963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-left-forearm",
+      "layerId": "gurkula-scholar-8-view-turnaround-left-forearm",
+      "imageId": "gurkula-scholar-8-view-turnaround-left-forearm",
+      "boneId": "left-forearm",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.6607963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-left-hand",
+      "layerId": "gurkula-scholar-8-view-turnaround-left-hand",
+      "imageId": "gurkula-scholar-8-view-turnaround-left-hand",
+      "boneId": "left-hand",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.6607963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-right-thigh",
+      "layerId": "gurkula-scholar-8-view-turnaround-right-thigh",
+      "imageId": "gurkula-scholar-8-view-turnaround-right-thigh",
+      "boneId": "right-leg",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5107963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-right-shin",
+      "layerId": "gurkula-scholar-8-view-turnaround-right-shin",
+      "imageId": "gurkula-scholar-8-view-turnaround-right-shin",
+      "boneId": "right-shin",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-right-foot",
+      "layerId": "gurkula-scholar-8-view-turnaround-right-foot",
+      "imageId": "gurkula-scholar-8-view-turnaround-right-foot",
+      "boneId": "right-foot",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-right-upperarm",
+      "layerId": "gurkula-scholar-8-view-turnaround-right-upperarm",
+      "imageId": "gurkula-scholar-8-view-turnaround-right-upperarm",
+      "boneId": "right-arm",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.4807963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-right-forearm",
+      "layerId": "gurkula-scholar-8-view-turnaround-right-forearm",
+      "imageId": "gurkula-scholar-8-view-turnaround-right-forearm",
+      "boneId": "right-forearm",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.4807963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-right-hand",
+      "layerId": "gurkula-scholar-8-view-turnaround-right-hand",
+      "imageId": "gurkula-scholar-8-view-turnaround-right-hand",
+      "boneId": "right-hand",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.4807963267948965,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-head",
+      "layerId": "gurkula-scholar-8-view-turnaround-head",
+      "imageId": "gurkula-scholar-8-view-turnaround-head",
+      "boneId": "head",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-gurkula-scholar-8-view-turnaround-face",
+      "layerId": "gurkula-scholar-8-view-turnaround-face",
+      "imageId": "gurkula-scholar-8-view-turnaround-face",
+      "boneId": "head",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    }
+  ],
+  "animations": [
+    {
+      "id": "main",
+      "name": "Main",
+      "fps": 24,
+      "startFrame": 0,
+      "endFrame": 120,
+      "tracks": []
+    }
+  ],
+  "dynamics": {
+    "enabled": false,
+    "startFrame": 0,
+    "endFrame": 120,
+    "fps": 24,
+    "substeps": 4,
+    "gravityX": 0,
+    "gravityY": 420,
+    "windX": 0,
+    "windY": 0,
+    "windNoise": 0,
+    "seed": 1,
+    "bones": [],
+    "bodies": [],
+    "meshes": [],
+    "emitters": []
+  },
+  "stage2d": {
+    "enabled": false,
+    "cameraX": 0,
+    "cameraY": 0,
+    "zoom": 1,
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "perspective": 0,
+    "projection": "perspective"
+  },
+  "cameraView": "preview",
+  "timeline": {
+    "currentFrame": 0,
+    "currentTime": 0,
+    "isPlaying": false,
+    "loop": true,
+    "fps": 24,
+    "startFrame": 0,
+    "endFrame": 120,
+    "activeAnimationId": "main"
+  },
+  "metadata": {
+    "createdBy": "design-mcp",
+    "characterType": "humanoid vector character",
+    "rigPreset": "full"
+  }
+}

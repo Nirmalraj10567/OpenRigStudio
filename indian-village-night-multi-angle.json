@@ -1,0 +1,1764 @@
+{
+  "schemaVersion": 1,
+  "id": "project-indian-village-night-multi-angle-house-environment",
+  "name": "Indian Village Night · Multi-Angle Houses",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "background": "#10182b"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "name": "Root",
+      "length": 84,
+      "parentId": null,
+      "local": {
+        "x": 400,
+        "y": 318,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": [
+        "head-bone",
+        "left-arm-bone",
+        "right-arm-bone",
+        "left-leg-bone",
+        "right-leg-bone"
+      ]
+    },
+    {
+      "id": "head-bone",
+      "name": "Head",
+      "length": 72,
+      "parentId": "root",
+      "local": {
+        "x": 94,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "left-arm-bone",
+      "name": "Left Arm",
+      "length": 120,
+      "parentId": "root",
+      "local": {
+        "x": 48,
+        "y": -103,
+        "rotation": 3.141592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "right-arm-bone",
+      "name": "Right Arm",
+      "length": 120,
+      "parentId": "root",
+      "local": {
+        "x": 48,
+        "y": 103,
+        "rotation": 3.141592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "left-leg-bone",
+      "name": "Left Leg",
+      "length": 77,
+      "parentId": "root",
+      "local": {
+        "x": -30,
+        "y": -38,
+        "rotation": 3.141592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    },
+    {
+      "id": "right-leg-bone",
+      "name": "Right Leg",
+      "length": 77,
+      "parentId": "root",
+      "local": {
+        "x": -30,
+        "y": 38,
+        "rotation": 3.141592653589793,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "childrenIds": []
+    }
+  ],
+  "layers": [
+    {
+      "id": "character-ground",
+      "name": "Ground",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": true,
+      "zIndex": 0,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "ground",
+          "kind": "rect",
+          "x": 0,
+          "y": 438,
+          "width": 800,
+          "height": 82,
+          "fill": "#1d3441"
+        },
+        {
+          "id": "ground-edge",
+          "kind": "rect",
+          "x": 0,
+          "y": 438,
+          "width": 800,
+          "height": 4,
+          "fill": "#8ae6d0"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-shadow",
+      "name": "Character shadow",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": true,
+      "zIndex": 1,
+      "boundBoneId": null,
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "shadow",
+          "kind": "ellipse",
+          "x": 400,
+          "y": 438,
+          "radiusX": 96,
+          "radiusY": 12,
+          "fill": "#000000",
+          "opacity": 0.3
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-left-leg",
+      "name": "Left leg",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": false,
+      "zIndex": 2,
+      "boundBoneId": "left-leg-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "left-leg",
+          "kind": "rect",
+          "x": -14,
+          "y": 0,
+          "width": 28,
+          "height": 80,
+          "fill": "#426a82"
+        },
+        {
+          "id": "left-shoe",
+          "kind": "ellipse",
+          "x": -10,
+          "y": 77,
+          "radiusX": 38,
+          "radiusY": 13,
+          "fill": "#f9c66a"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-right-leg",
+      "name": "Right leg",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": false,
+      "zIndex": 3,
+      "boundBoneId": "right-leg-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "right-leg",
+          "kind": "rect",
+          "x": -14,
+          "y": 0,
+          "width": 28,
+          "height": 80,
+          "fill": "#426a82"
+        },
+        {
+          "id": "right-shoe",
+          "kind": "ellipse",
+          "x": 10,
+          "y": 77,
+          "radiusX": 38,
+          "radiusY": 13,
+          "fill": "#f9c66a"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-body",
+      "name": "Body",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": false,
+      "zIndex": 4,
+      "boundBoneId": "root",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "torso",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 0,
+          "radiusX": 104,
+          "radiusY": 112,
+          "fill": "#33445e",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "chest",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 12,
+          "radiusX": 52,
+          "radiusY": 40,
+          "fill": "#f9c66a",
+          "opacity": 0.9
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-left-arm",
+      "name": "Left arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": false,
+      "zIndex": 5,
+      "boundBoneId": "left-arm-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "left-arm",
+          "kind": "rect",
+          "x": -15,
+          "y": 0,
+          "width": 30,
+          "height": 118,
+          "fill": "#33445e",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "left-hand",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 120,
+          "radiusX": 22,
+          "radiusY": 17,
+          "fill": "#f9c66a"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-right-arm",
+      "name": "Right arm",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": false,
+      "zIndex": 6,
+      "boundBoneId": "right-arm-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "right-arm",
+          "kind": "rect",
+          "x": -15,
+          "y": 0,
+          "width": 30,
+          "height": 118,
+          "fill": "#33445e",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "right-hand",
+          "kind": "ellipse",
+          "x": 0,
+          "y": 120,
+          "radiusX": 22,
+          "radiusY": 17,
+          "fill": "#f9c66a"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-head",
+      "name": "Head",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": false,
+      "zIndex": 7,
+      "boundBoneId": "head-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "head",
+          "kind": "ellipse",
+          "x": 0,
+          "y": -56,
+          "radiusX": 96,
+          "radiusY": 82,
+          "fill": "#33445e",
+          "stroke": "#d5fff0",
+          "strokeWidth": 4
+        },
+        {
+          "id": "ear-left",
+          "kind": "ellipse",
+          "x": -96,
+          "y": -56,
+          "radiusX": 20,
+          "radiusY": 30,
+          "fill": "#f9c66a"
+        },
+        {
+          "id": "ear-right",
+          "kind": "ellipse",
+          "x": 96,
+          "y": -56,
+          "radiusX": 20,
+          "radiusY": 30,
+          "fill": "#f9c66a"
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "character-face",
+      "name": "Face",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": false,
+      "locked": false,
+      "zIndex": 8,
+      "boundBoneId": "head-bone",
+      "opacity": 1,
+      "shapes": [
+        {
+          "id": "left-eye",
+          "kind": "ellipse",
+          "x": -35,
+          "y": -66,
+          "radiusX": 16,
+          "radiusY": 22,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "right-eye",
+          "kind": "ellipse",
+          "x": 35,
+          "y": -66,
+          "radiusX": 16,
+          "radiusY": 22,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "left-pupil",
+          "kind": "ellipse",
+          "x": -32,
+          "y": -62,
+          "radiusX": 7,
+          "radiusY": 11,
+          "fill": "#162431"
+        },
+        {
+          "id": "right-pupil",
+          "kind": "ellipse",
+          "x": 38,
+          "y": -62,
+          "radiusX": 7,
+          "radiusY": 11,
+          "fill": "#162431"
+        },
+        {
+          "id": "smile",
+          "kind": "path",
+          "d": "M -35 -19 Q 0 11 35 -19",
+          "fill": "none",
+          "stroke": "#162431",
+          "strokeWidth": 7
+        }
+      ],
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "night-sky",
+      "name": "Midnight blue sky",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 0,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "sky-fill",
+          "kind": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720,
+          "fill": "#10182b"
+        },
+        {
+          "id": "moon-halo",
+          "kind": "ellipse",
+          "x": 1070,
+          "y": 105,
+          "radiusX": 70,
+          "radiusY": 70,
+          "fill": "#425273",
+          "opacity": 0.28
+        },
+        {
+          "id": "moon",
+          "kind": "ellipse",
+          "x": 1070,
+          "y": 105,
+          "radiusX": 43,
+          "radiusY": 43,
+          "fill": "#f5e8bd"
+        },
+        {
+          "id": "moon-shadow",
+          "kind": "ellipse",
+          "x": 1088,
+          "y": 92,
+          "radiusX": 37,
+          "radiusY": 37,
+          "fill": "#10182b"
+        },
+        {
+          "id": "star-a",
+          "kind": "ellipse",
+          "x": 140,
+          "y": 80,
+          "radiusX": 2.5,
+          "radiusY": 2.5,
+          "fill": "#fff3ce"
+        },
+        {
+          "id": "star-b",
+          "kind": "ellipse",
+          "x": 260,
+          "y": 135,
+          "radiusX": 2,
+          "radiusY": 2,
+          "fill": "#fff3ce"
+        },
+        {
+          "id": "star-c",
+          "kind": "ellipse",
+          "x": 390,
+          "y": 68,
+          "radiusX": 2.5,
+          "radiusY": 2.5,
+          "fill": "#fff3ce"
+        },
+        {
+          "id": "star-d",
+          "kind": "ellipse",
+          "x": 550,
+          "y": 125,
+          "radiusX": 2,
+          "radiusY": 2,
+          "fill": "#fff3ce"
+        },
+        {
+          "id": "star-e",
+          "kind": "ellipse",
+          "x": 720,
+          "y": 75,
+          "radiusX": 2.5,
+          "radiusY": 2.5,
+          "fill": "#fff3ce"
+        },
+        {
+          "id": "star-f",
+          "kind": "ellipse",
+          "x": 890,
+          "y": 160,
+          "radiusX": 2,
+          "radiusY": 2,
+          "fill": "#fff3ce"
+        },
+        {
+          "id": "distant-hills",
+          "kind": "path",
+          "d": "M 0 375 Q 130 280 270 350 Q 430 270 570 353 Q 750 275 930 350 Q 1100 280 1280 360 L 1280 720 L 0 720 Z",
+          "fill": "#1b2a3a"
+        }
+      ]
+    },
+    {
+      "id": "rear-left-house",
+      "name": "House A · front three-quarter angle",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 1,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "a-wall",
+          "kind": "path",
+          "d": "M 65 355 L 65 260 L 188 205 L 315 260 L 315 355 Z",
+          "fill": "#b87951",
+          "stroke": "#553b35",
+          "strokeWidth": 4
+        },
+        {
+          "id": "a-side",
+          "kind": "path",
+          "d": "M 315 260 L 385 287 L 385 375 L 315 355 Z",
+          "fill": "#80523e",
+          "stroke": "#553b35",
+          "strokeWidth": 4
+        },
+        {
+          "id": "a-roof",
+          "kind": "path",
+          "d": "M 42 260 L 185 180 L 338 258 L 314 273 L 185 211 L 67 278 Z",
+          "fill": "#4b3438",
+          "stroke": "#241f2b",
+          "strokeWidth": 5
+        },
+        {
+          "id": "a-tile-lines",
+          "kind": "path",
+          "d": "M 78 254 L 188 196 M 107 268 L 218 213 M 137 278 L 247 227 M 165 289 L 276 241",
+          "fill": "none",
+          "stroke": "#795052",
+          "strokeWidth": 3
+        },
+        {
+          "id": "a-door",
+          "kind": "path",
+          "d": "M 167 355 L 167 296 Q 189 271 211 296 L 211 355 Z",
+          "fill": "#332631",
+          "stroke": "#4c342d",
+          "strokeWidth": 3
+        },
+        {
+          "id": "a-window",
+          "kind": "rect",
+          "x": 90,
+          "y": 292,
+          "width": 42,
+          "height": 38,
+          "fill": "#ffc96c",
+          "stroke": "#432d2a",
+          "strokeWidth": 4
+        },
+        {
+          "id": "a-window-cross",
+          "kind": "path",
+          "d": "M 111 293 L 111 329 M 91 311 L 131 311",
+          "fill": "none",
+          "stroke": "#4d382e",
+          "strokeWidth": 4
+        },
+        {
+          "id": "a-side-window",
+          "kind": "rect",
+          "x": 333,
+          "y": 301,
+          "width": 31,
+          "height": 34,
+          "fill": "#eeb862",
+          "stroke": "#4a2f2b",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "rear-right-house",
+      "name": "House B · side perspective angle",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 2,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "b-wall",
+          "kind": "path",
+          "d": "M 895 338 L 895 248 L 1038 215 L 1154 255 L 1154 348 Z",
+          "fill": "#c8905f",
+          "stroke": "#49333a",
+          "strokeWidth": 4
+        },
+        {
+          "id": "b-side",
+          "kind": "path",
+          "d": "M 1154 255 L 1220 287 L 1220 374 L 1154 348 Z",
+          "fill": "#835742",
+          "stroke": "#49333a",
+          "strokeWidth": 4
+        },
+        {
+          "id": "b-roof",
+          "kind": "path",
+          "d": "M 870 248 L 1037 175 L 1182 250 L 1153 266 L 1038 211 L 897 266 Z",
+          "fill": "#433038",
+          "stroke": "#231e2a",
+          "strokeWidth": 5
+        },
+        {
+          "id": "b-roof-lines",
+          "kind": "path",
+          "d": "M 919 240 L 1037 194 M 951 250 L 1065 207 M 985 260 L 1092 221 M 1018 269 L 1120 235",
+          "fill": "none",
+          "stroke": "#765054",
+          "strokeWidth": 3
+        },
+        {
+          "id": "b-door",
+          "kind": "path",
+          "d": "M 1018 348 L 1018 292 Q 1040 266 1062 292 L 1062 348 Z",
+          "fill": "#352730",
+          "stroke": "#49333a",
+          "strokeWidth": 3
+        },
+        {
+          "id": "b-window",
+          "kind": "rect",
+          "x": 923,
+          "y": 287,
+          "width": 43,
+          "height": 36,
+          "fill": "#ffd17b",
+          "stroke": "#463039",
+          "strokeWidth": 4
+        },
+        {
+          "id": "b-window-cross",
+          "kind": "path",
+          "d": "M 944 288 L 944 322 M 924 305 L 965 305",
+          "fill": "none",
+          "stroke": "#4d382e",
+          "strokeWidth": 4
+        },
+        {
+          "id": "b-side-window",
+          "kind": "rect",
+          "x": 1170,
+          "y": 300,
+          "width": 30,
+          "height": 31,
+          "fill": "#eeb862",
+          "stroke": "#4a2f2b",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "id": "center-village-house",
+      "name": "House C · central front view",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 5,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "c-wall",
+          "kind": "path",
+          "d": "M 435 330 L 435 230 L 585 230 L 585 330 Z",
+          "fill": "#d4a070",
+          "stroke": "#47363a",
+          "strokeWidth": 4
+        },
+        {
+          "id": "c-roof",
+          "kind": "path",
+          "d": "M 410 234 L 510 155 L 610 234 L 590 246 L 510 184 L 430 246 Z",
+          "fill": "#563b42",
+          "stroke": "#241f2b",
+          "strokeWidth": 5
+        },
+        {
+          "id": "c-roof-edge",
+          "kind": "path",
+          "d": "M 425 237 L 510 176 L 595 237",
+          "fill": "none",
+          "stroke": "#987078",
+          "strokeWidth": 3
+        },
+        {
+          "id": "c-door",
+          "kind": "path",
+          "d": "M 492 330 L 492 264 Q 510 240 528 264 L 528 330 Z",
+          "fill": "#352730",
+          "stroke": "#49333a",
+          "strokeWidth": 3
+        },
+        {
+          "id": "c-door-knob",
+          "kind": "ellipse",
+          "x": 519,
+          "y": 299,
+          "radiusX": 3,
+          "radiusY": 3,
+          "fill": "#ffd98e"
+        },
+        {
+          "id": "c-window-left",
+          "kind": "rect",
+          "x": 452,
+          "y": 265,
+          "width": 28,
+          "height": 33,
+          "fill": "#ffd07a",
+          "stroke": "#4d3736",
+          "strokeWidth": 4
+        },
+        {
+          "id": "c-window-right",
+          "kind": "rect",
+          "x": 540,
+          "y": 265,
+          "width": 28,
+          "height": 33,
+          "fill": "#ffd07a",
+          "stroke": "#4d3736",
+          "strokeWidth": 4
+        },
+        {
+          "id": "c-window-bars",
+          "kind": "path",
+          "d": "M 466 266 L 466 297 M 452 281 L 480 281 M 554 266 L 554 297 M 540 281 L 568 281",
+          "fill": "none",
+          "stroke": "#4d3736",
+          "strokeWidth": 3
+        },
+        {
+          "id": "c-eaves",
+          "kind": "path",
+          "d": "M 426 240 L 594 240",
+          "fill": "none",
+          "stroke": "#392d35",
+          "strokeWidth": 7
+        }
+      ]
+    },
+    {
+      "id": "village-lane",
+      "name": "Moonlit dirt lane",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 4,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "lane",
+          "kind": "path",
+          "d": "M 472 330 L 557 330 L 770 720 L 255 720 Z",
+          "fill": "#75634f"
+        },
+        {
+          "id": "lane-edge-left",
+          "kind": "path",
+          "d": "M 472 330 L 255 720",
+          "fill": "none",
+          "stroke": "#baa17a",
+          "strokeWidth": 4,
+          "opacity": 0.7
+        },
+        {
+          "id": "lane-edge-right",
+          "kind": "path",
+          "d": "M 557 330 L 770 720",
+          "fill": "none",
+          "stroke": "#baa17a",
+          "strokeWidth": 4,
+          "opacity": 0.7
+        },
+        {
+          "id": "lane-patch-1",
+          "kind": "ellipse",
+          "x": 510,
+          "y": 390,
+          "radiusX": 27,
+          "radiusY": 6,
+          "fill": "#99866a",
+          "opacity": 0.55
+        },
+        {
+          "id": "lane-patch-2",
+          "kind": "ellipse",
+          "x": 503,
+          "y": 470,
+          "radiusX": 48,
+          "radiusY": 10,
+          "fill": "#99866a",
+          "opacity": 0.45
+        },
+        {
+          "id": "lane-patch-3",
+          "kind": "ellipse",
+          "x": 485,
+          "y": 585,
+          "radiusX": 75,
+          "radiusY": 15,
+          "fill": "#99866a",
+          "opacity": 0.38
+        }
+      ]
+    },
+    {
+      "id": "foreground-land",
+      "name": "Foreground earth and grass",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 6,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "land",
+          "kind": "rect",
+          "x": 0,
+          "y": 610,
+          "width": 1280,
+          "height": 110,
+          "fill": "#18272b"
+        },
+        {
+          "id": "grass-left",
+          "kind": "path",
+          "d": "M 0 640 L 12 610 L 20 640 L 32 616 L 41 646 L 56 619 L 63 650 L 80 623 L 92 650 L 104 618 L 115 650 L 128 626 L 138 660 L 154 630 L 167 660 L 182 628 L 193 660 L 210 633 L 224 662 L 244 630 L 256 660 Z",
+          "fill": "#273b32"
+        },
+        {
+          "id": "grass-right",
+          "kind": "path",
+          "d": "M 1010 656 L 1024 624 L 1035 657 L 1050 631 L 1061 659 L 1076 628 L 1089 662 L 1105 627 L 1118 659 L 1132 624 L 1145 657 L 1160 630 L 1174 662 L 1190 627 L 1203 659 L 1220 620 L 1230 654 L 1249 626 L 1262 657 L 1280 630 L 1280 720 L 1010 720 Z",
+          "fill": "#273b32"
+        }
+      ]
+    },
+    {
+      "id": "palm-tree-left",
+      "name": "Palm tree silhouette left",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 3,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "palm-trunk",
+          "kind": "path",
+          "d": "M 142 414 Q 151 350 140 288 L 156 281 Q 174 354 158 414 Z",
+          "fill": "#27333a"
+        },
+        {
+          "id": "palm-frond-1",
+          "kind": "path",
+          "d": "M 149 291 Q 90 245 44 267 Q 94 264 147 306 Z",
+          "fill": "#21373a"
+        },
+        {
+          "id": "palm-frond-2",
+          "kind": "path",
+          "d": "M 150 292 Q 153 227 200 203 Q 177 239 161 306 Z",
+          "fill": "#21373a"
+        },
+        {
+          "id": "palm-frond-3",
+          "kind": "path",
+          "d": "M 151 296 Q 218 260 246 289 Q 202 278 160 310 Z",
+          "fill": "#21373a"
+        },
+        {
+          "id": "palm-frond-4",
+          "kind": "path",
+          "d": "M 151 294 Q 121 237 85 221 Q 118 258 149 309 Z",
+          "fill": "#21373a"
+        }
+      ]
+    },
+    {
+      "id": "village-electric-lamp",
+      "name": "Warm village street lamp",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 7,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "lamp-post",
+          "kind": "rect",
+          "x": 777,
+          "y": 260,
+          "width": 8,
+          "height": 160,
+          "fill": "#28333b"
+        },
+        {
+          "id": "lamp-arm",
+          "kind": "path",
+          "d": "M 780 270 L 810 251 L 832 251",
+          "fill": "none",
+          "stroke": "#28333b",
+          "strokeWidth": 7
+        },
+        {
+          "id": "lamp-glow",
+          "kind": "ellipse",
+          "x": 833,
+          "y": 265,
+          "radiusX": 50,
+          "radiusY": 43,
+          "fill": "#ffc66e",
+          "opacity": 0.13
+        },
+        {
+          "id": "lamp-bulb",
+          "kind": "ellipse",
+          "x": 833,
+          "y": 251,
+          "radiusX": 10,
+          "radiusY": 12,
+          "fill": "#ffe0a0"
+        },
+        {
+          "id": "lamp-cap",
+          "kind": "path",
+          "d": "M 813 244 L 833 235 L 853 244 Z",
+          "fill": "#202a36"
+        }
+      ]
+    },
+    {
+      "id": "scene-title",
+      "name": "Village night title",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 17,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "title-panel",
+          "kind": "rect",
+          "x": 28,
+          "y": 25,
+          "width": 490,
+          "height": 60,
+          "fill": "#10182b",
+          "opacity": 0.78
+        },
+        {
+          "id": "title-rule",
+          "kind": "rect",
+          "x": 28,
+          "y": 25,
+          "width": 6,
+          "height": 60,
+          "fill": "#f5c36a"
+        },
+        {
+          "id": "subtitle-bar",
+          "kind": "rect",
+          "x": 52,
+          "y": 68,
+          "width": 210,
+          "height": 2,
+          "fill": "#f5c36a",
+          "opacity": 0.8
+        }
+      ]
+    },
+    {
+      "id": "story-title-card",
+      "name": "Opening subtitle · Once Upon a Time",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "shapes": [
+        {
+          "id": "story-title-card-shape-0",
+          "kind": "rect",
+          "x": 255,
+          "y": 560,
+          "width": 770,
+          "height": 92,
+          "fill": "#070c18",
+          "opacity": 0.72
+        },
+        {
+          "id": "story-title-card-shape-1",
+          "kind": "rect",
+          "x": 320,
+          "y": 570,
+          "width": 640,
+          "height": 2,
+          "fill": "#e9c985",
+          "opacity": 0.9
+        },
+        {
+          "id": "story-title-card-shape-2",
+          "kind": "rect",
+          "x": 320,
+          "y": 642,
+          "width": 640,
+          "height": 2,
+          "fill": "#e9c985",
+          "opacity": 0.9
+        },
+        {
+          "id": "story-title-card-shape-3",
+          "kind": "path",
+          "d": "M 298 605 L 309 594 L 320 605 L 309 616 Z",
+          "fill": "#f5d9a0"
+        },
+        {
+          "id": "story-title-card-shape-4",
+          "kind": "path",
+          "d": "M 960 605 L 971 594 L 982 605 L 971 616 Z",
+          "fill": "#f5d9a0"
+        },
+        {
+          "id": "subtitle-text-line1",
+          "kind": "path",
+          "d": "M 380 604 L 900 604",
+          "fill": "none",
+          "stroke": "#fff0c8",
+          "strokeWidth": 2
+        },
+        {
+          "id": "subtitle-text-line2",
+          "kind": "path",
+          "d": "M 455 621 L 825 621",
+          "fill": "none",
+          "stroke": "#d8b978",
+          "strokeWidth": 1
+        },
+        {
+          "id": "caption-strip",
+          "kind": "rect",
+          "x": 330,
+          "y": 584,
+          "width": 620,
+          "height": 42,
+          "fill": "#10182b",
+          "opacity": 0.96
+        },
+        {
+          "id": "caption-accent-left",
+          "kind": "rect",
+          "x": 345,
+          "y": 592,
+          "width": 4,
+          "height": 26,
+          "fill": "#f5d9a0"
+        },
+        {
+          "id": "caption-accent-right",
+          "kind": "rect",
+          "x": 931,
+          "y": 592,
+          "width": 4,
+          "height": 26,
+          "fill": "#f5d9a0"
+        }
+      ],
+      "zIndex": 18,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "boundBoneId": null,
+      "depth": 0,
+      "parallax": 1
+    },
+    {
+      "id": "story-subtitle",
+      "name": "Subtitle lettering · Once Upon a Time, Indian Village",
+      "type": "vector",
+      "local": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "visible": true,
+      "locked": false,
+      "zIndex": 19,
+      "boundBoneId": null,
+      "opacity": 1,
+      "depth": 0,
+      "parallax": 1,
+      "shapes": [
+        {
+          "id": "subtitle-plate",
+          "kind": "rect",
+          "x": 260,
+          "y": 558,
+          "width": 760,
+          "height": 90,
+          "fill": "#10182b",
+          "opacity": 0.92
+        },
+        {
+          "id": "subtitle-top-rule",
+          "kind": "path",
+          "d": "M 320 570 L 960 570",
+          "fill": "none",
+          "stroke": "#e9c985",
+          "strokeWidth": 2
+        },
+        {
+          "id": "subtitle-bottom-rule",
+          "kind": "path",
+          "d": "M 320 636 L 960 636",
+          "fill": "none",
+          "stroke": "#e9c985",
+          "strokeWidth": 2
+        },
+        {
+          "id": "subtitle-left-mark",
+          "kind": "path",
+          "d": "M 300 603 L 310 593 L 320 603 L 310 613 Z",
+          "fill": "#f5d9a0"
+        },
+        {
+          "id": "subtitle-right-mark",
+          "kind": "path",
+          "d": "M 960 603 L 970 593 L 980 603 L 970 613 Z",
+          "fill": "#f5d9a0"
+        },
+        {
+          "id": "caption-text",
+          "kind": "path",
+          "d": "M 380 604 L 900 604",
+          "fill": "none",
+          "stroke": "#fff0c8",
+          "strokeWidth": 2
+        },
+        {
+          "id": "glyph-once-O",
+          "kind": "ellipse",
+          "x": 385,
+          "y": 598,
+          "radiusX": 7,
+          "radiusY": 8,
+          "fill": "#f5d9a0"
+        },
+        {
+          "id": "glyph-once-n",
+          "kind": "rect",
+          "x": 398,
+          "y": 594,
+          "width": 4,
+          "height": 14,
+          "fill": "#f5d9a0"
+        },
+        {
+          "id": "glyph-once-c",
+          "kind": "path",
+          "d": "M 413 597 Q 405 590 402 600 Q 405 610 413 603",
+          "fill": "none",
+          "stroke": "#f5d9a0",
+          "strokeWidth": 3
+        },
+        {
+          "id": "glyph-once-e",
+          "kind": "ellipse",
+          "x": 424,
+          "y": 600,
+          "radiusX": 6,
+          "radiusY": 5,
+          "fill": "none",
+          "stroke": "#f5d9a0",
+          "strokeWidth": 2
+        },
+        {
+          "id": "glyph-time-i",
+          "kind": "rect",
+          "x": 439,
+          "y": 596,
+          "width": 3,
+          "height": 12,
+          "fill": "#f5d9a0"
+        },
+        {
+          "id": "glyph-time-m",
+          "kind": "path",
+          "d": "M 448 608 L 448 596 L 454 600 L 460 596 L 460 608",
+          "fill": "none",
+          "stroke": "#f5d9a0",
+          "strokeWidth": 2
+        },
+        {
+          "id": "glyph-time-e",
+          "kind": "ellipse",
+          "x": 470,
+          "y": 600,
+          "radiusX": 6,
+          "radiusY": 5,
+          "fill": "none",
+          "stroke": "#f5d9a0",
+          "strokeWidth": 2
+        },
+        {
+          "id": "caption-divider",
+          "kind": "path",
+          "d": "M 494 591 L 494 614",
+          "fill": "none",
+          "stroke": "#d8b978",
+          "strokeWidth": 2
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "id": "binding-character-left-leg",
+      "layerId": "character-left-leg",
+      "imageId": "character-left-leg",
+      "boneId": "left-leg-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-right-leg",
+      "layerId": "character-right-leg",
+      "imageId": "character-right-leg",
+      "boneId": "right-leg-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-body",
+      "layerId": "character-body",
+      "imageId": "character-body",
+      "boneId": "root",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-left-arm",
+      "layerId": "character-left-arm",
+      "imageId": "character-left-arm",
+      "boneId": "left-arm-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-right-arm",
+      "layerId": "character-right-arm",
+      "imageId": "character-right-arm",
+      "boneId": "right-arm-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": -1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-head",
+      "layerId": "character-head",
+      "imageId": "character-head",
+      "boneId": "head-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    },
+    {
+      "id": "binding-character-face",
+      "layerId": "character-face",
+      "imageId": "character-face",
+      "boneId": "head-bone",
+      "bindOffset": {
+        "x": 0,
+        "y": 0,
+        "rotation": 1.5707963267948966,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    }
+  ],
+  "animations": [
+    {
+      "id": "night-pan",
+      "name": "Slow Village Night Pan",
+      "fps": 24,
+      "startFrame": 0,
+      "endFrame": 191,
+      "tracks": [
+        {
+          "id": "track-house-zoom",
+          "targetId": "center-village-house",
+          "property": "transform",
+          "keyframes": [
+            {
+              "id": "house0",
+              "frame": 0,
+              "value": {
+                "x": 0,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "ease-in-out"
+            },
+            {
+              "id": "house96",
+              "frame": 96,
+              "value": {
+                "x": 0,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1.08,
+                "scaleY": 1.08
+              },
+              "easing": "ease-in-out"
+            },
+            {
+              "id": "house191",
+              "frame": 191,
+              "value": {
+                "x": 0,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1.16,
+                "scaleY": 1.16
+              },
+              "easing": "ease-in-out"
+            }
+          ]
+        },
+        {
+          "id": "track-story-card",
+          "targetId": "story-subtitle",
+          "property": "transform",
+          "keyframes": [
+            {
+              "id": "subtitle-in0",
+              "frame": 0,
+              "value": {
+                "x": 0,
+                "y": 25,
+                "rotation": 0,
+                "scaleX": 0.98,
+                "scaleY": 0.98
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "subtitle-in18",
+              "frame": 18,
+              "value": {
+                "x": 0,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "subtitle-out166",
+              "frame": 166,
+              "value": {
+                "x": 0,
+                "y": 0,
+                "rotation": 0,
+                "scaleX": 1,
+                "scaleY": 1
+              },
+              "easing": "smooth"
+            },
+            {
+              "id": "subtitle-out191",
+              "frame": 191,
+              "value": {
+                "x": 0,
+                "y": -12,
+                "rotation": 0,
+                "scaleX": 1.01,
+                "scaleY": 1.01
+              },
+              "easing": "smooth"
+            }
+          ]
+        },
+        {
+          "id": "track-story-opacity",
+          "targetId": "story-subtitle",
+          "property": "opacity",
+          "keyframes": [
+            {
+              "id": "subtitle-op0",
+              "frame": 0,
+              "value": 0,
+              "easing": "smooth"
+            },
+            {
+              "id": "subtitle-op18",
+              "frame": 18,
+              "value": 1,
+              "easing": "smooth"
+            },
+            {
+              "id": "subtitle-op166",
+              "frame": 166,
+              "value": 1,
+              "easing": "smooth"
+            },
+            {
+              "id": "subtitle-op191",
+              "frame": 191,
+              "value": 0,
+              "easing": "smooth"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "smartActions": [],
+  "actionLibrary": [],
+  "controllers": [],
+  "controllerInstances": [],
+  "lipSyncTracks": [],
+  "stage2d": {
+    "enabled": true,
+    "cameraX": 510,
+    "cameraY": 300,
+    "zoom": 1,
+    "perspective": 0,
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "projection": "perspective"
+  },
+  "cameras": [],
+  "characterViews": [],
+  "motionPaths": [],
+  "facialProfiles": [],
+  "headCreators": [],
+  "constraints": [],
+  "dynamics": {
+    "enabled": false,
+    "startFrame": 0,
+    "endFrame": 120,
+    "fps": 24,
+    "substeps": 4,
+    "gravityX": 0,
+    "gravityY": 420,
+    "windX": 0,
+    "windY": 0,
+    "windNoise": 0,
+    "seed": 1,
+    "bones": [],
+    "bodies": [],
+    "meshes": [],
+    "emitters": []
+  },
+  "cameraProduction": {
+    "stageMode": false,
+    "liveControl": {
+      "enabled": false,
+      "source": "pointer",
+      "sensitivity": 1,
+      "smoothing": 0.8
+    },
+    "shake": {
+      "enabled": false,
+      "amplitude": 0,
+      "frequency": 12,
+      "rotation": 0,
+      "seed": 1
+    },
+    "bookmarks": [],
+    "transitionPresets": [
+      {
+        "id": "cut",
+        "name": "Hard cut",
+        "duration": 0,
+        "easing": "step",
+        "kind": "cut"
+      },
+      {
+        "id": "dissolve",
+        "name": "Dissolve 12f",
+        "duration": 12,
+        "easing": "smooth",
+        "kind": "dissolve"
+      },
+      {
+        "id": "push",
+        "name": "Push 18f",
+        "duration": 18,
+        "easing": "ease-in-out",
+        "kind": "push"
+      },
+      {
+        "id": "whip",
+        "name": "Whip 8f",
+        "duration": 8,
+        "easing": "overshoot",
+        "kind": "whip"
+      },
+      {
+        "id": "zoom",
+        "name": "Zoom 12f",
+        "duration": 12,
+        "easing": "ease-in-out",
+        "kind": "zoom"
+      }
+    ],
+    "cameraRigs": [],
+    "defaultTransitionPresetId": "cut"
+  },
+  "groups": [],
+  "smartActionFolders": [],
+  "cameraView": "preview",
+  "timeline": {
+    "currentFrame": 0,
+    "currentTime": 0,
+    "isPlaying": false,
+    "loop": true,
+    "fps": 24,
+    "startFrame": 0,
+    "endFrame": 191,
+    "activeAnimationId": "night-pan"
+  },
+  "metadata": {
+    "createdBy": "character-studio-mcp",
+    "characterType": "rigid-bound vector character"
+  }
+}

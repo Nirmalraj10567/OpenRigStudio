@@ -18,3 +18,5 @@ r.mf
 .env
 .env.*
 !.env.example
+exports/
+*.png

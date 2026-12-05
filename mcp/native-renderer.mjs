@@ -17,6 +17,9 @@ export async function nativeRender(project, options) {
   if (typeof WebSocket === 'undefined') throw new Error('Native render tools require Node 22 or later');
   const { createServer } = await import('vite');
   const server = await createServer({ root, logLevel: 'silent', server: { host: '127.0.0.1', port: 0, strictPort: false, open: false } });
+  // Chrome refuses to start as root unless its sandbox is disabled. The
+  // setuid sandbox is kept whenever the process is not privileged.
+  const sandboxArgs = typeof process.getuid === 'function' && process.getuid() === 0 ? ['--no-sandbox', '--disable-setuid-sandbox'] : [];
   let browser, socket, profile;
   const pending = new Map();
   try {
@@ -24,7 +27,7 @@ export async function nativeRender(project, options) {
     await server.listen();
     const address = server.httpServer.address();
     profile = await mkdtemp(join(root, '.mcp-browser-'));
-    browser = spawn(executable, ['--headless=new', '--no-first-run', '--no-default-browser-check', '--password-store=basic', '--use-mock-keychain', '--disable-background-networking', '--disable-component-update', '--disable-sync', '--disable-extensions', '--disable-default-apps', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--remote-debugging-port=0', '--remote-debugging-address=127.0.0.1', `--user-data-dir=${profile}`, '--autoplay-policy=no-user-gesture-required', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+    browser = spawn(executable, ['--headless=new', '--no-first-run', '--no-default-browser-check', '--password-store=basic', '--use-mock-keychain', '--disable-background-networking', '--disable-component-update', '--disable-sync', '--disable-extensions', '--disable-default-apps', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--remote-debugging-port=0', '--remote-debugging-address=127.0.0.1', `--user-data-dir=${profile}`, '--autoplay-policy=no-user-gesture-required', ...sandboxArgs, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
     const endpoint = await new Promise((resolve, reject) => {
       let log = '';
       const timer = setTimeout(() => reject(new Error(`Chrome startup timed out: ${log.slice(-500)}`)), 20000);

@@ -101,6 +101,36 @@ npm run mcp:https
 
 Remote MCP clients should connect to `https://<host>:8787/mcp` and send `Authorization: Bearer <token>`. `/healthz` is a lightweight readiness endpoint. The legacy `/sse` and `/message?sessionId=...` compatibility endpoints are also available for clients that have not migrated to Streamable HTTP. See [`mcp/README.md`](mcp/README.md) for tool discovery, client configuration, TLS, CORS, and curl examples.
 
+## Live deployment
+
+| Service | URL |
+| --- | --- |
+| Studio | `https://openrigstudio.infinitrocyber.com/` |
+| MCP endpoint | `https://mcpopenrigstudio.infinitrocyber.com/mcp` |
+| MCP readiness | `https://mcpopenrigstudio.infinitrocyber.com/healthz` |
+| Published renders | `https://openrigstudio.infinitrocyber.com/exports/` |
+
+nginx terminates TLS for both hosts with a Let's Encrypt certificate that covers both names. The studio is served from `dist/` with SPA fallback; the MCP host proxies to the Node server on `127.0.0.1:8787` with buffering disabled so the Streamable HTTP event stream stays open.
+
+The MCP server runs under PM2 as the `openrigstudio-mcp` app, started from `pm2.config.cjs` and pinned to Node 22 because the native renderer needs the global `WebSocket` client. Its environment (workspace, bind address, bearer token, CORS allowlist, Chrome path, public URL) lives in `/etc/openrigstudio/mcp.env`, readable by root only:
+
+```bash
+pm2 status openrigstudio-mcp
+pm2 restart openrigstudio-mcp
+pm2 logs openrigstudio-mcp
+sudo grep CHARACTER_STUDIO_MCP_AUTH_TOKEN /etc/openrigstudio/mcp.env
+```
+
+`pm2 save` persists the process list, and the `pm2-root.service` unit resurrects it on boot.
+
+Point any MCP client at the public endpoint with the bearer token:
+
+```bash
+export CHARACTER_STUDIO_MCP_URL=https://mcpopenrigstudio.infinitrocyber.com/mcp
+export CHARACTER_STUDIO_MCP_TOKEN="$(sudo grep CHARACTER_STUDIO_MCP_AUTH_TOKEN /etc/openrigstudio/mcp.env | cut -d= -f2)"
+node mcp/call.mjs list
+```
+
 ## Build
 
 ```bash
